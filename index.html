@@ -1,144 +1,103 @@
-
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="DARKSTAR - AI automation, software development and digital technology solutions.">
-<title>DARKSTAR | Technology Beyond Limits</title>
-<style>
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{background:#090909;color:#f5f5f5;font-family:Arial,sans-serif;line-height:1.6}
-header{padding:22px 7%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #29251c;position:sticky;top:0;background:#090909;z-index:5}
-.logo{font-size:25px;font-weight:900;letter-spacing:4px}
-.logo span,h1 span,.gold{color:#d6ad55}
-nav{display:flex;gap:22px}
-nav a{color:#ddd;text-decoration:none;font-size:14px}
-nav a:hover{color:#d6ad55}
-.hero{min-height:570px;padding:120px 8%;display:flex;flex-direction:column;justify-content:center;background:radial-gradient(circle at 80% 30%,#49351544,transparent 40%)}
-.tag{color:#d6ad55;letter-spacing:4px;font-size:12px}
-h1{font-size:clamp(48px,8vw,85px);line-height:1.08;margin:20px 0}
-.hero p{color:#aaa;max-width:600px;font-size:18px}
-.btn{display:inline-block;margin-top:28px;padding:13px 23px;background:#d6ad55;color:#090909;text-decoration:none;font-weight:bold}
-section{padding:85px 8%}
-.heading{font-size:40px;margin:12px 0 35px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.card{background:#131313;border:1px solid #30291d;padding:28px;min-height:190px}
-.card h3{color:#d6ad55;margin-bottom:12px}
-.card p{color:#aaa;font-size:14px}
-.band{background:#111}
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
-.steps div{border-top:2px solid #d6ad55;padding-top:15px}
-.contact{max-width:650px}
-input,textarea,select{width:100%;padding:14px;margin:7px 0;background:#151515;border:1px solid #51452e;color:white}
-textarea{height:120px}
-button{padding:14px 25px;background:#d6ad55;border:0;font-weight:bold;cursor:pointer}
-footer{padding:30px 8%;border-top:1px solid #30291d;color:#999;font-size:13px}
-@media(max-width:750px){
- header{padding:18px 5%;flex-wrap:wrap}
- nav{width:100%;justify-content:space-between;gap:8px;margin-top:15px;flex-wrap:wrap}
- nav a{font-size:12px}
- .hero{padding:90px 6%;min-height:500px}
- section{padding:65px 6%}
- .grid{grid-template-columns:1fr}
- .steps{grid-template-columns:1fr 1fr}
-}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080808">
+  <meta name="description" content="DARKSTAR builds AI automation, custom software, SaaS products and digital growth systems for modern businesses.">
+  <title>DARKSTAR — Technology That Moves Business Forward</title>
+  <style>
+    :root{--bg:#080808;--panel:#111;--gold:#d7ad55;--gold2:#f4d58a;--muted:#aaa;--line:#292929;--white:#f7f5ef}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:Inter,Arial,sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+    header{position:sticky;top:0;z-index:10;background:#080808eF;border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}
+    .nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-size:24px;font-weight:900;letter-spacing:3px;color:var(--gold)}
+    nav{display:flex;gap:22px;align-items:center;font-size:14px;color:#ddd}nav a:hover{color:var(--gold)}.menu{display:none;background:none;color:white;border:1px solid var(--line);padding:8px 12px;border-radius:8px}
+    .hero{padding:105px 0 90px;background:radial-gradient(ellipse at 75% 25%,#5a431b35,transparent 42%),linear-gradient(180deg,#0c0b09,#080808)}
+    .eyebrow{color:var(--gold);font-size:12px;font-weight:800;letter-spacing:3px;text-transform:uppercase}
+    h1{font-size:clamp(42px,7vw,76px);line-height:1.04;max-width:850px;margin:18px 0}.gold{color:var(--gold)}
+    .hero p{max-width:650px;color:#bbb;font-size:18px}.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+    .btn{display:inline-block;padding:13px 21px;border-radius:8px;font-weight:800;border:1px solid var(--gold);background:var(--gold);color:#111}
+    .btn.secondary{background:transparent;color:var(--gold)}.section{padding:78px 0;border-top:1px solid #1d1d1d}
+    .section h2{font-size:clamp(30px,4vw,44px);margin:8px 0 12px}.intro{max-width:680px;color:var(--muted)}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px}
+    .card{background:linear-gradient(145deg,#151515,#0e0e0e);border:1px solid var(--line);border-radius:14px;padding:24px;min-height:190px}
+    .card .num{color:var(--gold);font-weight:900;font-size:13px;letter-spacing:2px}.card h3{margin:12px 0 8px}.card p{color:var(--muted);font-size:14px;margin:0}
+    .split{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center}.feature{padding:26px;border-left:2px solid var(--gold);background:#101010;color:#bbb}
+    .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:28px}.step{border-top:1px solid var(--gold);padding:18px 4px}.step b{color:var(--gold)}
+    .contact{background:linear-gradient(120deg,#17130b,#0b0b0b);border:1px solid #493a20;border-radius:16px;padding:34px}
+    footer{padding:28px 0;color:#888;border-top:1px solid var(--line);font-size:13px}
+    .chat-launch{position:fixed;right:22px;bottom:22px;z-index:30;border:0;border-radius:999px;background:var(--gold);color:#111;font-weight:900;padding:15px 20px;box-shadow:0 8px 30px #0009;cursor:pointer}
+    .chatbox{display:none;position:fixed;right:22px;bottom:84px;width:min(360px,calc(100vw - 32px));height:470px;z-index:31;background:#101010;border:1px solid #6c542b;border-radius:16px;overflow:hidden;box-shadow:0 15px 55px #000c}
+    .chatbox.open{display:flex;flex-direction:column}.chathead{padding:14px 16px;background:#1b170f;border-bottom:1px solid #45371e;display:flex;justify-content:space-between;align-items:center}
+    .chathead strong{color:var(--gold)}.chathead button{background:none;color:white;border:0;font-size:22px;cursor:pointer}
+    .messages{padding:14px;overflow:auto;flex:1;display:flex;flex-direction:column;gap:10px}.msg{padding:10px 12px;border-radius:12px;max-width:88%;font-size:14px;white-space:pre-wrap}.bot{background:#222;color:#eee;align-self:flex-start}.user{background:#5b461f;color:white;align-self:flex-end}
+    .chatform{display:flex;padding:10px;border-top:1px solid var(--line);gap:8px}.chatform input{min-width:0;flex:1;background:#080808;border:1px solid #333;border-radius:8px;padding:11px;color:white}.chatform button{background:var(--gold);border:0;border-radius:8px;padding:0 14px;font-weight:800}
+    @media(max-width:760px){nav{display:none;position:absolute;top:72px;left:0;right:0;background:#0b0b0b;padding:18px 4%;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}nav.show{display:flex}.menu{display:block}.grid{grid-template-columns:1fr}.split{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}.hero{padding:76px 0 65px}}
+  </style>
 </head>
 <body>
-<header>
-<div class="logo">DARK<span>STAR</span></div>
-<nav>
-<a href="#home">Home</a>
-<a href="#services">Services</a>
-<a href="#about">About</a>
-<a href="#process">Process</a>
-<a href="#contact">Contact</a>
-</nav>
-</header>
-
+<header><div class="wrap nav">
+  <a class="brand" href="#home">DARKSTAR</a>
+  <button class="menu" id="menuBtn" aria-label="Open menu">MENU</button>
+  <nav id="nav"><a href="#home">Home</a><a href="#services">Services</a><a href="#about">About</a><a href="#process">Process</a><a href="#contact">Contact</a></nav>
+</div></header>
 <main>
-<section class="hero" id="home">
-<div class="tag">INDEPENDENT TECHNOLOGY STUDIO</div>
-<h1>BUILD BEYOND<br><span>THE ORDINARY.</span></h1>
-<p>We turn ambitious ideas into intelligent digital products. AI automation, custom software and technology solutions for growing businesses.</p>
-<a class="btn" href="#services">EXPLORE OUR SERVICES ↗</a>
-</section>
-
-<section id="services">
-<div class="tag">WHAT WE DO</div>
-<h2 class="heading">Technology for the future.</h2>
-<div class="grid">
-<div class="card"><h3>01. AI Automation</h3><p>AI agents, business automation and intelligent workflows that reduce repetitive work.</p></div>
-<div class="card"><h3>02. Software Development</h3><p>Modern websites, web applications, custom software and business dashboards.</p></div>
-<div class="card"><h3>03. SaaS Products</h3><p>Scalable subscription-based software products and digital platforms.</p></div>
-<div class="card"><h3>04. Trading Technology</h3><p>Trading tools, research dashboards and automated strategy development.</p></div>
-<div class="card"><h3>05. Digital Marketing</h3><p>SEO foundations, content strategy and digital growth solutions.</p></div>
-<div class="card"><h3>06. Logistics Automation</h3><p>Dispatch workflows, lead management and operational automation.</p></div>
-</div>
-</section>
-
-<section class="band" id="about">
-<div class="tag">ABOUT DARKSTAR</div>
-<h2 class="heading">Ideas into intelligent solutions.</h2>
-<p style="color:#aaa;max-width:750px">DARKSTAR is a technology-focused digital studio. Our mission is to make useful technology accessible to businesses through practical software, automation and digital innovation.</p>
-</section>
-
-<section id="process">
-<div class="tag">OUR PROCESS</div>
-<h2 class="heading">How we work</h2>
-<div class="steps">
-<div><b class="gold">01</b><h3>Discover</h3><p>Understand the problem.</p></div>
-<div><b class="gold">02</b><h3>Plan</h3><p>Design the solution.</p></div>
-<div><b class="gold">03</b><h3>Build</h3><p>Develop and test.</p></div>
-<div><b class="gold">04</b><h3>Improve</h3><p>Grow and optimize.</p></div>
-</div>
-</section>
-
-<section class="band" id="contact">
-<div class="tag">LET'S CONNECT</div>
-<h2 class="heading">Start your project.</h2>
-<div class="contact">
-<form id="contactForm">
-<input id="name" placeholder="Your name" required>
-<input id="email" type="email" placeholder="Your email" required>
-<select id="service">
-<option>AI Automation</option>
-<option>Software Development</option>
-<option>SaaS Development</option>
-<option>Digital Marketing</option>
-<option>Other</option>
-</select>
-<textarea id="message" placeholder="Tell us about your project" required></textarea>
-<button type="submit">SEND ENQUIRY ↗</button>
-</form>
-<p id="status" class="gold"></p>
-</div>
-</section>
+<section class="hero" id="home"><div class="wrap">
+  <div class="eyebrow">Technology • Automation • Growth</div>
+  <h1>Build smarter.<br><span class="gold">Move faster.</span></h1>
+  <p>DARKSTAR helps businesses turn repetitive work into intelligent systems with AI automation, custom software and practical digital solutions.</p>
+  <div class="actions"><a class="btn" href="#contact">Discuss a project</a><a class="btn secondary" href="#services">Explore services</a></div>
+</div></section>
+<section class="section" id="services"><div class="wrap">
+  <div class="eyebrow">What we build</div><h2>Technology services for <span class="gold">real work.</span></h2>
+  <p class="intro">Start with one business problem. We plan a focused solution that can grow with your operation.</p>
+  <div class="grid">
+    <article class="card"><div class="num">01 / AI</div><h3>AI Automation & Agents</h3><p>Workflow automation, customer support assistants, lead handling and business process integrations.</p></article>
+    <article class="card"><div class="num">02 / SOFTWARE</div><h3>Custom Software</h3><p>Responsive websites, web applications, dashboards, internal tools and API integrations.</p></article>
+    <article class="card"><div class="num">03 / SAAS</div><h3>SaaS Products</h3><p>Plan and develop subscription-based software with clear user journeys and scalable foundations.</p></article>
+    <article class="card"><div class="num">04 / DATA</div><h3>News & Content Systems</h3><p>Research-assisted content workflows, editorial review, publishing tools and SEO foundations.</p></article>
+    <article class="card"><div class="num">05 / LOGISTICS</div><h3>Dispatch & Operations</h3><p>Lead tracking, carrier outreach support and practical workflow tools for logistics teams.</p></article>
+    <article class="card"><div class="num">06 / DIGITAL</div><h3>Digital Growth</h3><p>Landing pages, campaign assets, analytics setup and content systems for online growth.</p></article>
+  </div>
+</div></section>
+<section class="section" id="about"><div class="wrap split">
+  <div><div class="eyebrow">About DARKSTAR</div><h2>Less busywork.<br><span class="gold">More momentum.</span></h2><p class="intro">We focus on useful technology: tools that save time, improve customer experiences and make business operations easier to manage.</p></div>
+  <div class="feature">Our approach is practical and transparent: define the goal, build a small working version, test it, then improve it. Project scope, timelines and costs are agreed before work begins.</div>
+</div></section>
+<section class="section" id="process"><div class="wrap">
+  <div class="eyebrow">How we work</div><h2>A clear path from idea to <span class="gold">launch.</span></h2>
+  <div class="steps"><div class="step"><b>01</b><h3>Discover</h3><p class="intro">Understand the problem and desired result.</p></div><div class="step"><b>02</b><h3>Plan</h3><p class="intro">Agree features, scope and milestones.</p></div><div class="step"><b>03</b><h3>Build</h3><p class="intro">Develop and test the solution.</p></div><div class="step"><b>04</b><h3>Improve</h3><p class="intro">Launch, measure and refine.</p></div></div>
+</div></section>
+<section class="section" id="contact"><div class="wrap"><div class="contact">
+  <div class="eyebrow">Start a conversation</div><h2>Have a project in mind?</h2><p class="intro">Tell us what you want to improve. Use the AI chat button for general questions, or email your project details to your chosen business email once it has been configured.</p>
+  <a class="btn" href="mailto:">Email DARKSTAR (configure email first)</a>
+</div></div></section>
 </main>
+<footer><div class="wrap">© <span id="year"></span> DARKSTAR Technology. Built for practical progress.</div></footer>
 
-<footer>
-<strong>DARKSTAR</strong><br>
-Technology for what comes next.<br>
-© <span id="year"></span> DARKSTAR. All rights reserved.
-</footer>
-
+<div class="chatbox" id="chatbox" aria-label="DARKSTAR AI assistant">
+  <div class="chathead"><strong>DARKSTAR Assistant</strong><button id="closeChat" aria-label="Close chat">×</button></div>
+  <div class="messages" id="messages"><div class="msg bot">Assalam-o-alaikum! I can answer general questions about DARKSTAR services. What would you like to know?</div></div>
+  <form class="chatform" id="chatform"><input id="chatinput" maxlength="1200" placeholder="Write your question..." autocomplete="off" required><button type="submit">Send</button></form>
+</div>
+<button class="chat-launch" id="openChat">Ask DARKSTAR AI</button>
 <script>
-document.getElementById("year").textContent=new Date().getFullYear();
-document.getElementById("contactForm").addEventListener("submit",function(e){
-e.preventDefault();
-const subject=encodeURIComponent("DARKSTAR Project Enquiry");
-const body=encodeURIComponent(
-"Name: "+document.getElementById("name").value+
-"\nEmail: "+document.getElementById("email").value+
-"\nService: "+document.getElementById("service").value+
-"\nMessage: "+document.getElementById("message").value
-);
-document.getElementById("status").textContent="Opening your email application...";
-window.location.href="mailto:hello@darkstar.example?subject="+subject+"&body="+body;
-});
+  const $=id=>document.getElementById(id);
+  $('year').textContent=new Date().getFullYear();
+  $('menuBtn').addEventListener('click',()=>$('nav').classList.toggle('show'));
+  $('nav').querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>$('nav').classList.remove('show')));
+  $('openChat').addEventListener('click',()=>$('chatbox').classList.add('open'));
+  $('closeChat').addEventListener('click',()=>$('chatbox').classList.remove('open'));
+  const addMessage=(text,who)=>{const el=document.createElement('div');el.className='msg '+who;el.textContent=text;$('messages').appendChild(el);$('messages').scrollTop=$('messages').scrollHeight;return el;};
+  $('chatform').addEventListener('submit',async e=>{
+    e.preventDefault();const input=$('chatinput');const message=input.value.trim();if(!message)return;
+    addMessage(message,'user');input.value='';const pending=addMessage('Thinking...','bot');
+    try{
+      const response=await fetch('/api/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({message})});
+      const data=await response.json();if(!response.ok)throw new Error(data.error||'Chat service is not configured yet.');
+      pending.textContent=data.reply||'Sorry, I could not create a reply.';
+    }catch(err){pending.textContent='AI chat is not connected yet. The website is live, but the owner must configure the secure Gemini API key in Cloudflare Pages before this assistant can answer.';}
+  });
 </script>
-</body>
-</html>
+</body></html>
