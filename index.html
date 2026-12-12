@@ -1,1 +1,144 @@
 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="DARKSTAR - AI automation, software development and digital technology solutions.">
+<title>DARKSTAR | Technology Beyond Limits</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:#090909;color:#f5f5f5;font-family:Arial,sans-serif;line-height:1.6}
+header{padding:22px 7%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #29251c;position:sticky;top:0;background:#090909;z-index:5}
+.logo{font-size:25px;font-weight:900;letter-spacing:4px}
+.logo span,h1 span,.gold{color:#d6ad55}
+nav{display:flex;gap:22px}
+nav a{color:#ddd;text-decoration:none;font-size:14px}
+nav a:hover{color:#d6ad55}
+.hero{min-height:570px;padding:120px 8%;display:flex;flex-direction:column;justify-content:center;background:radial-gradient(circle at 80% 30%,#49351544,transparent 40%)}
+.tag{color:#d6ad55;letter-spacing:4px;font-size:12px}
+h1{font-size:clamp(48px,8vw,85px);line-height:1.08;margin:20px 0}
+.hero p{color:#aaa;max-width:600px;font-size:18px}
+.btn{display:inline-block;margin-top:28px;padding:13px 23px;background:#d6ad55;color:#090909;text-decoration:none;font-weight:bold}
+section{padding:85px 8%}
+.heading{font-size:40px;margin:12px 0 35px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:#131313;border:1px solid #30291d;padding:28px;min-height:190px}
+.card h3{color:#d6ad55;margin-bottom:12px}
+.card p{color:#aaa;font-size:14px}
+.band{background:#111}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.steps div{border-top:2px solid #d6ad55;padding-top:15px}
+.contact{max-width:650px}
+input,textarea,select{width:100%;padding:14px;margin:7px 0;background:#151515;border:1px solid #51452e;color:white}
+textarea{height:120px}
+button{padding:14px 25px;background:#d6ad55;border:0;font-weight:bold;cursor:pointer}
+footer{padding:30px 8%;border-top:1px solid #30291d;color:#999;font-size:13px}
+@media(max-width:750px){
+ header{padding:18px 5%;flex-wrap:wrap}
+ nav{width:100%;justify-content:space-between;gap:8px;margin-top:15px;flex-wrap:wrap}
+ nav a{font-size:12px}
+ .hero{padding:90px 6%;min-height:500px}
+ section{padding:65px 6%}
+ .grid{grid-template-columns:1fr}
+ .steps{grid-template-columns:1fr 1fr}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">DARK<span>STAR</span></div>
+<nav>
+<a href="#home">Home</a>
+<a href="#services">Services</a>
+<a href="#about">About</a>
+<a href="#process">Process</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+<div class="tag">INDEPENDENT TECHNOLOGY STUDIO</div>
+<h1>BUILD BEYOND<br><span>THE ORDINARY.</span></h1>
+<p>We turn ambitious ideas into intelligent digital products. AI automation, custom software and technology solutions for growing businesses.</p>
+<a class="btn" href="#services">EXPLORE OUR SERVICES ↗</a>
+</section>
+
+<section id="services">
+<div class="tag">WHAT WE DO</div>
+<h2 class="heading">Technology for the future.</h2>
+<div class="grid">
+<div class="card"><h3>01. AI Automation</h3><p>AI agents, business automation and intelligent workflows that reduce repetitive work.</p></div>
+<div class="card"><h3>02. Software Development</h3><p>Modern websites, web applications, custom software and business dashboards.</p></div>
+<div class="card"><h3>03. SaaS Products</h3><p>Scalable subscription-based software products and digital platforms.</p></div>
+<div class="card"><h3>04. Trading Technology</h3><p>Trading tools, research dashboards and automated strategy development.</p></div>
+<div class="card"><h3>05. Digital Marketing</h3><p>SEO foundations, content strategy and digital growth solutions.</p></div>
+<div class="card"><h3>06. Logistics Automation</h3><p>Dispatch workflows, lead management and operational automation.</p></div>
+</div>
+</section>
+
+<section class="band" id="about">
+<div class="tag">ABOUT DARKSTAR</div>
+<h2 class="heading">Ideas into intelligent solutions.</h2>
+<p style="color:#aaa;max-width:750px">DARKSTAR is a technology-focused digital studio. Our mission is to make useful technology accessible to businesses through practical software, automation and digital innovation.</p>
+</section>
+
+<section id="process">
+<div class="tag">OUR PROCESS</div>
+<h2 class="heading">How we work</h2>
+<div class="steps">
+<div><b class="gold">01</b><h3>Discover</h3><p>Understand the problem.</p></div>
+<div><b class="gold">02</b><h3>Plan</h3><p>Design the solution.</p></div>
+<div><b class="gold">03</b><h3>Build</h3><p>Develop and test.</p></div>
+<div><b class="gold">04</b><h3>Improve</h3><p>Grow and optimize.</p></div>
+</div>
+</section>
+
+<section class="band" id="contact">
+<div class="tag">LET'S CONNECT</div>
+<h2 class="heading">Start your project.</h2>
+<div class="contact">
+<form id="contactForm">
+<input id="name" placeholder="Your name" required>
+<input id="email" type="email" placeholder="Your email" required>
+<select id="service">
+<option>AI Automation</option>
+<option>Software Development</option>
+<option>SaaS Development</option>
+<option>Digital Marketing</option>
+<option>Other</option>
+</select>
+<textarea id="message" placeholder="Tell us about your project" required></textarea>
+<button type="submit">SEND ENQUIRY ↗</button>
+</form>
+<p id="status" class="gold"></p>
+</div>
+</section>
+</main>
+
+<footer>
+<strong>DARKSTAR</strong><br>
+Technology for what comes next.<br>
+© <span id="year"></span> DARKSTAR. All rights reserved.
+</footer>
+
+<script>
+document.getElementById("year").textContent=new Date().getFullYear();
+document.getElementById("contactForm").addEventListener("submit",function(e){
+e.preventDefault();
+const subject=encodeURIComponent("DARKSTAR Project Enquiry");
+const body=encodeURIComponent(
+"Name: "+document.getElementById("name").value+
+"\nEmail: "+document.getElementById("email").value+
+"\nService: "+document.getElementById("service").value+
+"\nMessage: "+document.getElementById("message").value
+);
+document.getElementById("status").textContent="Opening your email application...";
+window.location.href="mailto:hello@darkstar.example?subject="+subject+"&body="+body;
+});
+</script>
+</body>
+</html>
