@@ -6,10 +6,10 @@ from html import escape
 API_KEY = os.environ.get("NEWS_GEMINI_API_KEY", "")
 DATA_FILE = "news/articles.json"
 MODEL = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
-FEEDS = [
- ("Trading", "https://news.google.com/rss/search?q="+urllib.parse.quote('(trading OR stock market OR forex OR cryptocurrency OR commodities) when:2d')+"&hl=en-US&gl=US&ceid=US:en"),
- ("AI", "https://news.google.com/rss/search?q="+urllib.parse.quote('("artificial intelligence" OR AI OR machine learning OR generative AI) when:2d')+"&hl=en-US&gl=US&ceid=US:en")
-]
+FEEDS = []
+for region, hl, gl, ceid in [("US","en-US","US","US:en"),("UK","en-GB","GB","GB:en"),("India","en-IN","IN","IN:en")]:
+    FEEDS.append(("Trading", "https://news.google.com/rss/search?q="+urllib.parse.quote('(trading OR stock market OR forex OR cryptocurrency OR commodities) when:2d')+f"&hl={hl}&gl={gl}&ceid={ceid}"))
+    FEEDS.append(("AI", "https://news.google.com/rss/search?q="+urllib.parse.quote('(\"artificial intelligence\" OR AI OR machine learning OR generative AI) when:2d')+f"&hl={hl}&gl={gl}&ceid={ceid}"))
 UA = "DARKSTAR-NewsEngine/1.0 (news research; contact: site owner)"
 
 def get(url):
