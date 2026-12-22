@@ -27,7 +27,7 @@ export async function onRequestPost({ request, env }) {
     }
 
     const payload = {
-      system_instruction: {
+      systemInstruction: {
         parts: [{
           text: "You are DARKSTAR's helpful AI assistant. Explain DARKSTAR services including AI automation, custom software, SaaS, logistics and digital growth. Be professional, honest, concise and helpful. Never claim a service is completed unless confirmed. If asked about pricing or availability, explain that the team must confirm details."
         }]
@@ -94,7 +94,8 @@ export async function onRequestPost({ request, env }) {
       if (status === 429) {
         return json({ error: "The AI service is busy right now. Please wait a moment and try again." }, 429);
       }
-      return json({ error: "The AI service is temporarily unavailable. Please try again shortly." }, 502);
+      console.error("DARKSTAR Gemini API error", { httpStatus: status, providerStatus: result?.error?.status || null, providerMessage: result?.error?.message || null });
+      return json({ error: "Gemini API request failed (HTTP " + status + (result?.error?.status ? ", " + result.error.status : "") + ").", diagnostic: result?.error?.message || "No provider error message was returned." }, 502);
     }
 
     const reply = result?.candidates?.[0]?.content?.parts
