@@ -38,6 +38,15 @@
     @media(max-width:980px){nav{gap:10px;font-size:12px}.nav{gap:10px}}
     @media(max-width:760px){nav{display:none;position:absolute;top:76px;left:0;right:0;background:#fff;padding:16px 4%;flex-direction:column;align-items:stretch;border-bottom:1px solid var(--line);box-shadow:var(--shadow)}nav.show{display:flex}nav a{padding:9px 4px}.menu{display:block}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.split{grid-template-columns:1fr}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{padding:68px 0 58px}.section{padding:60px 0}}
     @media(max-width:520px){.grid{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}.stats .stat:last-child{grid-column:1/-1}h1{letter-spacing:-1.5px}.hero-meta{gap:6px 14px}.chat-launch{right:12px;bottom:12px;padding:13px 16px}.chatbox{right:10px;bottom:70px;width:calc(100vw - 20px)}}
+
+    .contact-details{display:grid;gap:8px;margin:22px 0;color:#53645a;font-size:14px}.contact-details strong{color:var(--green)}.contact-details a{color:var(--red);font-weight:750}
+    .enquiry-form{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:26px;max-width:850px}
+    .field{display:grid;gap:7px;padding:13px;border:1px solid rgba(30,60,45,.10);border-radius:11px;font-size:13px;font-weight:800;color:#26372e}
+    .field input,.field select,.field textarea{width:100%;min-width:0;border:1px solid rgba(30,60,45,.16);border-radius:8px;padding:12px;font:500 14px inherit;color:#24352c;outline:none;background:rgba(255,255,255,.78)}
+    .field input:focus,.field select:focus,.field textarea:focus{border-color:var(--green);box-shadow:0 0 0 3px rgba(22,132,91,.12)}
+    .field-name{background:#eaf3ff}.field-email{background:#eaf8ef}.field-phone{background:#fff4dc}.field-service{background:#ffeded}.field-message{background:#f2edff;grid-column:1/-1}
+    .field span{font-weight:500;color:#64736b}.field textarea{resize:vertical}.enquiry-submit{cursor:pointer;grid-column:1/-1;justify-self:start}.form-note{grid-column:1/-1;margin:0;color:var(--muted);font-size:12px}
+    @media(max-width:520px){.enquiry-form{grid-template-columns:1fr}.field-message,.enquiry-submit,.form-note{grid-column:1}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
   </style>
 </head>
@@ -82,13 +91,26 @@
 </div></section>
 <section class="section" id="contact"><div class="wrap"><div class="contact">
   <div class="eyebrow">Start a conversation</div><h2>Have a project in mind?</h2><p class="intro">Tell us what you want to improve. Contact the DARKSTAR owner directly on WhatsApp, or use the AI chat button for general questions.</p>
-  <div style="display:grid;gap:8px;margin:22px 0;color:#ddd;font-size:14px">
-    <div><strong style="color:#d7ad55">Business:</strong> DARKSTAR</div>
-    <div><strong style="color:#d7ad55">Owner:</strong> Muhammad Shakir</div>
-    <div><strong style="color:#d7ad55">WhatsApp:</strong> <a href="https://wa.me/923374232816" target="_blank" rel="noopener noreferrer" style="color:#f4d58a">+92 337 4232816</a></div>
-    <div><strong style="color:#d7ad55">Address:</strong> Ovisco Heights, PWD, Islamabad, Pakistan</div>
+  <div class="contact-details">
+    <div><strong>Business:</strong> DARKSTAR</div>
+    <div><strong>Owner:</strong> Muhammad Shakir</div>
+    <div><strong>WhatsApp:</strong> <a href="https://wa.me/923374232816" target="_blank" rel="noopener noreferrer">+92 337 4232816</a></div>
+    <div><strong>Address:</strong> Ovisco Heights, PWD, Islamabad, Pakistan</div>
   </div>
-  <a class="btn" href="https://wa.me/923374232816?text=Assalam-o-alaikum%2C%20I%20am%20contacting%20DARKSTAR%20about%20a%20project." target="_blank" rel="noopener noreferrer">Chat with DARKSTAR on WhatsApp</a>
+  <form class="enquiry-form" id="enquiryForm">
+    <label class="field field-name">Your name<input name="name" type="text" placeholder="Enter your name" maxlength="80" autocomplete="name" required></label>
+    <label class="field field-email">Email address <span>(optional)</span><input name="email" type="email" placeholder="you@example.com" maxlength="120" autocomplete="email"></label>
+    <label class="field field-phone">WhatsApp number<input name="phone" type="tel" placeholder="+92..." maxlength="25" autocomplete="tel" required></label>
+    <label class="field field-service">What do you need?
+      <select name="service" required>
+        <option value="">Select a service</option>
+        <option>AI Automation & Agents</option><option>Custom Software / Website</option><option>SaaS Product</option><option>News & Content System</option><option>Dispatch & Operations</option><option>Digital Growth</option><option>Other</option>
+      </select>
+    </label>
+    <label class="field field-message">Project details<textarea name="message" rows="5" maxlength="1500" placeholder="Briefly describe your project or problem..." required></textarea></label>
+    <button class="btn enquiry-submit" type="submit">Send enquiry on WhatsApp</button>
+    <p class="form-note">Your message will open in WhatsApp for you to review and send. This form does not store your details.</p>
+  </form>
 </div></div></section>
 </main>
 <footer><div class="wrap">© <span id="year"></span> DARKSTAR Technology. Owner: Muhammad Shakir · Islamabad, Pakistan · <a href="/terms/" style="color:var(--green)">Terms of Service</a></div></footer>
@@ -102,6 +124,20 @@
 <script>
   const $=id=>document.getElementById(id);
   $('year').textContent=new Date().getFullYear();
+  $('enquiryForm').addEventListener('submit',e=>{
+    e.preventDefault();
+    const f=new FormData(e.currentTarget);
+    const lines=[
+      'Assalam-o-alaikum DARKSTAR, I would like to discuss a project.',
+      'Name: '+f.get('name'),
+      'Email: '+(f.get('email')||'Not provided'),
+      'WhatsApp: '+f.get('phone'),
+      'Service: '+f.get('service'),
+      'Project details: '+f.get('message')
+    ];
+    window.open('https://wa.me/923374232816?text='+encodeURIComponent(lines.join('\\n')),'_blank','noopener,noreferrer');
+  });
+
   $('menuBtn').addEventListener('click',()=>$('nav').classList.toggle('show'));
   $('nav').querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>$('nav').classList.remove('show')));
   $('openChat').addEventListener('click',()=>$('chatbox').classList.add('open'));
