@@ -100,6 +100,27 @@ footer{background:#05070d;color:#7f91a8;border-top:1px solid rgba(94,231,255,.14
 @media(max-width:760px){nav{background:#08111e;border-bottom-color:rgba(94,231,255,.2)}.hero:before{width:70vw;right:-22%;top:18%;opacity:.55}.hero:after{width:78vw;right:-28%;top:12%;opacity:.55}.hero{padding-top:72px}}
 @media(prefers-reduced-motion:reduce){.hero:before{animation:none}}
 
+  
+/* SCI-FI 3D polish — CSS only; preserve all existing content and behaviour */
+body:after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.34;background-image:radial-gradient(1px 1px at 8% 18%,#b8f5ff 98%,transparent),radial-gradient(1px 1px at 22% 72%,#e8c36b 98%,transparent),radial-gradient(1px 1px at 38% 34%,#b8f5ff 98%,transparent),radial-gradient(2px 2px at 61% 16%,#b8f5ff 98%,transparent),radial-gradient(1px 1px at 77% 63%,#e8c36b 98%,transparent),radial-gradient(1px 1px at 91% 29%,#b8f5ff 98%,transparent);background-size:440px 360px}
+.hero .wrap{position:relative;z-index:1}
+.hero:before{filter:saturate(1.25);box-shadow:inset -34px -28px 65px rgba(0,0,0,.7),inset 12px 10px 35px rgba(94,231,255,.12),0 0 90px rgba(38,173,220,.2),0 0 160px rgba(122,78,214,.1)}
+.hero:after{border-width:2px;box-shadow:0 0 22px rgba(94,231,255,.12),inset 0 0 24px rgba(94,231,255,.06);animation:ds-ring 22s linear infinite}
+@keyframes ds-ring{to{transform:perspective(900px) rotateX(68deg) rotateZ(342deg)}}
+.section h2{text-shadow:0 0 28px rgba(94,231,255,.08)}
+.card,.stat,.feature,.step,.contact{backdrop-filter:blur(14px)}
+.card{transform-style:preserve-3d}
+.card:hover{transform:translateY(-9px) rotateX(3deg) rotateY(-2deg) scale(1.012)}
+.card:after{content:"";position:absolute;inset:auto -30% -65% 20%;height:75%;pointer-events:none;background:radial-gradient(ellipse,rgba(94,231,255,.12),transparent 68%);opacity:0;transition:opacity .3s}
+.card:hover:after{opacity:1}
+.stat{transform-style:preserve-3d}
+.btn{letter-spacing:.2px}
+.btn:active{transform:translateY(1px) scale(.985)}
+.contact{position:relative;overflow:hidden}
+.contact:before{content:"";position:absolute;inset:0 auto 0 0;width:2px;background:linear-gradient(transparent,#5ee7ff,#e8c36b,transparent);opacity:.8}
+@media(max-width:760px){body:after{opacity:.2}.card:hover{transform:translateY(-4px)}.hero:after{animation:none}}
+@media(prefers-reduced-motion:reduce){.hero:after{animation:none}.card:hover{transform:none}}
+
   </style>
 </head>
 <body>
