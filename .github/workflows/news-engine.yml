@@ -2,7 +2,8 @@ name: DARKSTAR Global Trading + AI News Engine
 
 on:
   schedule:
-    - cron: "0 */4 * * *"
+    # Five scheduled runs daily at 00:00, 04:00, 08:00, 12:00 and 16:00 Pakistan time (UTC+5).
+    - cron: "0 19,23,3,7,11 * * *"
   workflow_dispatch:
 
 permissions:
@@ -15,7 +16,7 @@ concurrency:
 jobs:
   research-write-publish:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
     steps:
       - name: Set up Python
         uses: actions/setup-python@v5
