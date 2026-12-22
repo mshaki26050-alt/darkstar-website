@@ -48,13 +48,13 @@
     .field span{font-weight:500;color:#64736b}.field textarea{resize:vertical}.enquiry-submit{cursor:pointer;grid-column:1/-1;justify-self:start}.form-note{grid-column:1/-1;margin:0;color:var(--muted);font-size:12px}
     @media(max-width:520px){.enquiry-form{grid-template-columns:1fr}.field-message,.enquiry-submit,.form-note{grid-column:1}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
-  </style>
+  .automation-panel{margin-top:26px}.automation-top{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;flex-wrap:wrap}.automation-top strong{font-size:19px;color:var(--green)}.automation-status{display:inline-flex;padding:7px 12px;border-radius:99px;background:#edf3ef;color:#405348;font-size:12px;font-weight:850}.automation-key{max-width:520px;margin-top:18px}.automation-runs{display:grid;gap:9px;margin-top:16px}.automation-run{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:12px;background:#fff;border:1px solid var(--line);border-radius:10px;font-size:13px}.automation-run a{color:var(--green);font-weight:800}.automation-panel button:disabled{opacity:.55;cursor:wait}@media(max-width:520px){.automation-run{display:grid}}</style>
 </head>
 <body>
 <header><div class="wrap nav">
   <a class="brand" href="#home">DARKSTAR</a>
   <button class="menu" id="menuBtn" aria-label="Open menu">MENU</button>
-  <nav id="nav"><a href="#services">Services</a><a href="#products">Products</a><a href="#portfolio">Portfolio</a><a href="#cases">Case studies</a><a href="#pricing">Pricing</a><a href="/news/">Blog</a><a href="#about">About</a><a href="#contact">Get a quote</a></nav>
+  <nav id="nav"><a href="#services">Services</a><a href="#products">Products</a><a href="#portfolio">Portfolio</a><a href="#cases">Case studies</a><a href="#pricing">Pricing</a><a href="#automation">Automation</a><a href="/news/">Blog</a><a href="#about">About</a><a href="#contact">Get a quote</a></nav>
 </div></header>
 <main>
 <section class="hero" id="home"><div class="wrap">
@@ -78,7 +78,7 @@
   </div>
 </div></section>
 <section class="section" id="products"><div class="wrap"><div class="eyebrow">Products & platforms</div><h2>Digital tools built to <span class="gold">work smarter.</span></h2><p class="intro">Explore DARKSTAR product directions and platform capabilities. Product availability and scope are confirmed before any engagement.</p><div class="grid"><article class="card"><div class="num">01 / AI</div><h3>AI Business Agents</h3><p>Assistants for enquiries, research, support and repeatable business workflows.</p></article><article class="card"><div class="num">02 / AUTOMATION</div><h3>Workflow Systems</h3><p>Connected processes for lead handling, reporting, publishing and operations.</p></article><article class="card"><div class="num">03 / TRADING</div><h3>Trading Tools</h3><p>Research, analytics and rule-based tools. No profit or investment-return guarantees.</p></article></div></div></section>
-<section class="section" id="portfolio"><div class="wrap"><div class="eyebrow">Portfolio</div><h2>Capabilities, from concept to <span class="gold">deployment.</span></h2><p class="intro">DARKSTAR focuses on practical delivery across responsive websites, AI-assisted publishing, business automation and custom digital platforms. Ask us for a demonstration relevant to your project.</p></div></section>
+<section class="section" id="automation"><div class="wrap"><div class="eyebrow">Operations control</div><h2>DARKSTAR <span class="gold">Automation Center.</span></h2><p class="intro">Monitor and manually trigger connected GitHub Actions workflows. Currently connected: News Engine.</p><div class="contact automation-panel"><div class="automation-top"><div><strong>Global Trading + AI News Engine</strong><p class="intro">Scheduled five times daily (Pakistan time). Manual runs use GitHub Actions.</p></div><span class="automation-status" id="automationStatus">Not checked</span></div><label class="field field-phone automation-key">Dashboard access key<input id="automationKey" type="password" autocomplete="off" maxlength="200" placeholder="Enter DARKSTAR automation key"><span>Configured in Cloudflare Pages secrets. This page does not save it.</span></label><div class="actions"><button class="btn" type="button" id="automationRefresh">Refresh status</button><button class="btn secondary" type="button" id="automationRun">Run News Engine now</button><a class="btn secondary" href="https://github.com/mshaki26050-alt/darkstar-website/actions" target="_blank" rel="noopener noreferrer">GitHub Actions</a></div><p class="form-note" id="automationMessage" aria-live="polite">Requires GitHub token and dashboard key configuration in Cloudflare.</p><div id="automationRuns" class="automation-runs" aria-live="polite"></div></div></div></section><section class="section" id="portfolio"><div class="wrap"><div class="eyebrow">Portfolio</div><h2>Capabilities, from concept to <span class="gold">deployment.</span></h2><p class="intro">DARKSTAR focuses on practical delivery across responsive websites, AI-assisted publishing, business automation and custom digital platforms. Ask us for a demonstration relevant to your project.</p></div></section>
 <section class="section" id="cases"><div class="wrap"><div class="eyebrow">Case studies</div><h2>Work that starts with a <span class="gold">real problem.</span></h2><p class="intro">Verified client case studies will be published here as projects are completed and approved for public sharing. We do not publish invented client results or performance claims.</p></div></section>
 <section class="section" id="pricing"><div class="wrap"><div class="eyebrow">Pricing</div><h2>Clear scope. <span class="gold">Fair proposal.</span></h2><p class="intro">Every project is scoped around its features, integrations and delivery milestones. Contact us for a free initial discussion and a project-specific quote.</p><div class="actions"><a class="btn" href="#contact">Request project pricing</a></div></div></section>
 <section class="section" id="about"><div class="wrap split">
@@ -151,6 +151,25 @@
       const data=await response.json();if(!response.ok)throw new Error(data.error||'Chat service is not configured yet.');
       pending.textContent=data.reply||'Sorry, I could not create a reply.';
     }catch(err){pending.textContent=err.message||'The AI assistant is temporarily unavailable. Please try again shortly.';}
+  });
+
+  const automationKey=$('automationKey'), automationMessage=$('automationMessage'), automationStatus=$('automationStatus'), automationRuns=$('automationRuns');
+  async function loadAutomationStatus(){
+    const key=automationKey.value.trim();if(!key){automationMessage.textContent='Enter the dashboard access key first.';automationKey.focus();return;}
+    $('automationRefresh').disabled=true;automationMessage.textContent='Checking GitHub Actions…';
+    try{const r=await fetch('/api/automation',{headers:{'Authorization':'Bearer '+key}});const d=await r.json();if(!r.ok)throw new Error(d.error||'Could not load status.');
+      automationStatus.textContent=d.workflow?.state==='active'?'Workflow enabled':'Workflow status loaded';automationRuns.replaceChildren();
+      (d.runs||[]).forEach(run=>{const row=document.createElement('div');row.className='automation-run';const label=document.createElement('span');label.textContent=(run.display_title||'News Engine')+' · '+run.status+(run.conclusion?' / '+run.conclusion:'');const link=document.createElement('a');link.href=run.html_url;link.target='_blank';link.rel='noopener noreferrer';link.textContent='View run';row.append(label,link);automationRuns.append(row);});
+      automationMessage.textContent=(d.runs?.length||0)+' recent workflow run(s) loaded from GitHub.';
+    }catch(e){automationStatus.textContent='Connection issue';automationMessage.textContent=e.message;}finally{$('automationRefresh').disabled=false;}
+  }
+  $('automationRefresh').addEventListener('click',loadAutomationStatus);
+  $('automationRun').addEventListener('click',async()=>{
+    const key=automationKey.value.trim();if(!key){automationMessage.textContent='Enter the dashboard access key first.';automationKey.focus();return;}
+    if(!confirm('Run the DARKSTAR News Engine now? This starts a GitHub Actions workflow.'))return;
+    $('automationRun').disabled=true;automationMessage.textContent='Sending workflow dispatch…';
+    try{const r=await fetch('/api/automation',{method:'POST',headers:{'Authorization':'Bearer '+key,'Content-Type':'application/json'},body:JSON.stringify({action:'run_news_engine'})});const d=await r.json();if(!r.ok)throw new Error(d.error||'Workflow could not be started.');automationMessage.textContent='GitHub accepted the run request. Refresh status shortly.';automationStatus.textContent='Dispatch accepted';}
+    catch(e){automationMessage.textContent=e.message;automationStatus.textContent='Run not confirmed';}finally{$('automationRun').disabled=false;}
   });
 </script>
 </body></html>
