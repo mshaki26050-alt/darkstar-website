@@ -1,4 +1,5 @@
-import json, os, re, hashlib, urllib.parse, urllib.request, xml.etree.ElementTree as ET\nfrom email.utils import parsedate_to_datetime
+import json, os, re, hashlib, urllib.parse, urllib.request, xml.etree.ElementTree as ET
+from email.utils import parsedate_to_datetime
 from datetime import datetime, timezone, timedelta
 from html import escape
 
@@ -35,6 +36,22 @@ def collect():
         if key and key not in seen: seen.add(key); unique.append(x)
     return unique
 
+def rank_score(item):
+    score=0
+    try:
+        published=parsedate_to_datetime(item.get("published",""))
+        age=max(0,(datetime.now(timezone.utc)-published.astimezone(timezone.utc)).total_seconds()/3600)
+        score += max(0,72-age)
+    except Exception:
+        pass
+    publisher=item.get("source","").lower()
+    trusted=("reuters","associated press","ap news","bbc","bloomberg","financial times","wall street journal","cnbc","marketwatch","techcrunch","mit technology review","the verge","nature","wired")
+    if any(name in publisher for name in trusted): score += 18
+    title=item.get("title","").lower()
+    impact=("fed","rate","inflation","earnings","market","stocks","bitcoin","crypto","forex","chip","semiconductor","openai","google","microsoft","nvidia","regulation","breakthrough")
+    score += sum(2 for word in impact if word in title)
+    return score
+
 def load():
     try:
         with open(DATA_FILE,encoding="utf-8") as f: return json.load(f)
@@ -67,9 +84,9 @@ def main():
     if not API_KEY: raise SystemExit("Missing NEWS_GEMINI_API_KEY GitHub Actions secret.")
     candidates=collect()
     if not candidates: raise SystemExit("No fresh news candidates were retrieved; nothing published.")
-    # Keep the five strongest candidates in each category for the daily research shortlist.
-    trading=[x for x in candidates if x["category"]=="Trading"][:5]
-    ai=[x for x in candidates if x["category"]=="AI"][:5]
+    # Rank by freshness, source reputation signals and headline relevance.
+    trading=sorted((x for x in candidates if x["category"]=="Trading"),key=rank_score,reverse=True)[:5]
+    ai=sorted((x for x in candidates if x["category"]=="AI"),key=rank_score,reverse=True)[:5]
     shortlist=trading+ai
     old=load()
     old_urls={a.get("source_url") for a in old}
