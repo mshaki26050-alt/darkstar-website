@@ -1,4 +1,4 @@
-import json, os, re, hashlib, urllib.parse, urllib.request, xml.etree.ElementTree as ET
+import json, os, re, hashlib, time, urllib.parse, urllib.request, urllib.error, xml.etree.ElementTree as ET
 from email.utils import parsedate_to_datetime
 from datetime import datetime, timezone, timedelta
 from html import escape
@@ -13,8 +13,29 @@ for region, hl, gl, ceid in [("US","en-US","US","US:en"),("UK","en-GB","GB","GB:
 UA = "DARKSTAR-NewsEngine/1.0 (news research; contact: site owner)"
 
 def get(url):
-    req=urllib.request.Request(url, headers={"User-Agent":UA})
-    with urllib.request.urlopen(req, timeout=25) as r: return r.read()
+    # Retry transient RSS throttling/network failures with bounded exponential backoff.
+    last_error=None
+    for attempt in range(3):
+        try:
+            req=urllib.request.Request(url, headers={"User-Agent":UA})
+            with urllib.request.urlopen(req, timeout=25) as r:
+                return r.read()
+        except urllib.error.HTTPError as e:
+            last_error=e
+            if e.code not in (408,429,500,502,503,504) or attempt==2:
+                raise
+            retry_after=e.headers.get("Retry-After","")
+            try: delay=min(30,max(2,int(retry_after)))
+            except (TypeError,ValueError): delay=2*(attempt+1)
+            print(f"RSS HTTP {e.code}; retry {attempt+1}/2 in {delay}s")
+            time.sleep(delay)
+        except (urllib.error.URLError,TimeoutError) as e:
+            last_error=e
+            if attempt==2: raise
+            delay=2*(attempt+1)
+            print(f"RSS network error; retry {attempt+1}/2 in {delay}s: {e}")
+            time.sleep(delay)
+    raise last_error
 
 def collect():
     items=[]
@@ -68,18 +89,50 @@ body must be Markdown with 4-6 useful sections and include a final "Sources" sec
 Target 450-650 words. Cite links inline where relevant.
 SELECTED STORY: """+json.dumps(candidate,ensure_ascii=False)+"""
 OTHER CURRENT HEADLINES FOR CONTEXT: """+json.dumps(daily_top,ensure_ascii=False)
-    url=f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent?key={urllib.parse.quote(API_KEY)}"
-    payload={"contents":[{"parts":[{"text":prompt}]}],"generationConfig":{"temperature":0.25,"responseMimeType":"application/json"}}
-    req=urllib.request.Request(url,data=json.dumps(payload).encode(),headers={"Content-Type":"application/json","User-Agent":UA},method="POST")
-    try:
-        with urllib.request.urlopen(req,timeout=120) as r:
-            data=json.loads(r.read())
-    except urllib.error.HTTPError as e:
-        details=e.read().decode("utf-8","replace")
-        raise SystemExit(f"Gemini API HTTP {e.code} for model {MODEL}: {details[:2000]}") from e
-    raw=data["candidates"][0]["content"]["parts"][0]["text"]
-    article=json.loads(raw)
-    return article
+
+    # Primary model first; use a lightweight model if the primary is throttled/unavailable.
+    fallback_models=os.environ.get("GEMINI_FALLBACK_MODELS","gemini-3.5-flash-lite").split(",")
+    models=[]
+    for name in [MODEL]+fallback_models:
+        name=name.strip()
+        if name and name not in models: models.append(name)
+
+    last_error=None
+    for model in models:
+        url=f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={urllib.parse.quote(API_KEY)}"
+        payload={"contents":[{"parts":[{"text":prompt}]}],"generationConfig":{"temperature":0.25,"responseMimeType":"application/json"}}
+        for attempt in range(3):
+            req=urllib.request.Request(url,data=json.dumps(payload).encode(),headers={"Content-Type":"application/json","User-Agent":UA},method="POST")
+            try:
+                with urllib.request.urlopen(req,timeout=120) as r:
+                    data=json.loads(r.read())
+                raw=data["candidates"][0]["content"]["parts"][0]["text"]
+                article=json.loads(raw)
+                print("Article generated with model:",model)
+                return article
+            except urllib.error.HTTPError as e:
+                details=e.read().decode("utf-8","replace")
+                last_error=f"Gemini HTTP {e.code} ({model}): {details[:1200]}"
+                if e.code not in (408,429,500,502,503,504):
+                    raise SystemExit(last_error) from e
+                if attempt<2:
+                    delay=3*(attempt+1)
+                    print(f"{last_error}; retry {attempt+1}/2 in {delay}s")
+                    time.sleep(delay)
+                    continue
+                print(f"Primary/fallback model unavailable: {model}; trying next configured model.")
+                break
+            except (urllib.error.URLError,TimeoutError) as e:
+                last_error=f"Gemini network error ({model}): {e}"
+                if attempt<2:
+                    delay=3*(attempt+1)
+                    print(f"{last_error}; retry {attempt+1}/2 in {delay}s")
+                    time.sleep(delay)
+                    continue
+                break
+            except (KeyError,IndexError,TypeError,json.JSONDecodeError) as e:
+                raise SystemExit(f"Gemini returned an invalid or incomplete response ({model}): {e}") from e
+    raise SystemExit("All configured Gemini models failed after retries. "+str(last_error))
 
 def slugify(s):
     s=re.sub(r'[^a-z0-9]+','-',s.lower()).strip('-')
