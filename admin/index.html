@@ -58,7 +58,7 @@
   </div>
   <div class="twocol" style="margin-top:14px">
    <div class="panel"><h3>Latest published articles</h3><div class="tablewrap"><table style="min-width:420px"><thead><tr><th>Article</th><th>Category</th><th>Published</th></tr></thead><tbody id="newsArticleRows"><tr><td colspan="3" class="empty">Loading article archive…</td></tr></tbody></table></div><p style="margin:14px 0 0;font-size:11px;color:#999"><a href="/news/" target="_blank" rel="noopener noreferrer" style="color:#d8b15e">Open public news archive ↗</a></p></div>
-   <div class="panel"><h3>Automation health</h3><div class="barrow"><div class="barlabel"><span>Latest workflow run</span><strong id="newsLastStatus">Loading…</strong></div></div><p id="newsLastTime" style="font-size:12px;color:#aaa">Checking GitHub Actions…</p><p id="newsLastName" style="font-size:11px;color:#777">DARKSTAR Global Trading + AI News Engine</p><div style="border-top:1px solid var(--line);margin-top:15px;padding-top:12px;font-size:11px;color:#999">Schedule: every 4 hours (GitHub Actions UTC). Manual runs are available from the workflow page.</div></div>
+   <div class="panel"><h3>Automation health</h3><div class="barrow"><div class="barlabel"><span>Latest workflow run</span><strong id="newsLastStatus">Loading…</strong></div></div><p id="newsLastTime" style="font-size:12px;color:#aaa">Checking GitHub Actions…</p><p id="newsLastName" style="font-size:11px;color:#777">DARKSTAR Global Trading + AI News Engine</p><div style="border-top:1px solid var(--line);margin-top:15px;padding-top:12px;font-size:11px;color:#999">Schedule: 5 automatic runs daily at 00:00, 04:00, 08:00, 12:00 and 16:00 Pakistan time. Dashboard syncs automatically every 5 minutes.</div></div>
   </div>
   <div class="panel" style="margin-top:14px"><h3>Recent automation runs</h3><div class="tablewrap"><table style="min-width:480px"><thead><tr><th>Started</th><th>Trigger</th><th>Status</th><th>Run</th></tr></thead><tbody id="newsRunRows"><tr><td colspan="4" class="empty">Loading workflow history…</td></tr></tbody></table></div></div>
   <p id="newsDataNote" style="color:#777;font-size:10px;margin-top:12px">Data is read from the public DARKSTAR article archive and GitHub Actions workflow history. This dashboard does not expose repository secrets.</p>
@@ -174,6 +174,9 @@ async function loadNewsDashboard(){
  newsEl('newsDataNote').textContent='Last refreshed: '+new Date().toLocaleTimeString()+' · Public article data and GitHub Actions metadata only; no secrets are requested or displayed.';
 }
 newsEl('newsRefresh')?.addEventListener('click',loadNewsDashboard);
+// Keep the admin dashboard synchronized without manual refresh.
 loadNewsDashboard();
+setInterval(()=>{if(!document.hidden)loadNewsDashboard();},5*60*1000);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)loadNewsDashboard();});
 </script>
 </body></html>
