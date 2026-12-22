@@ -97,7 +97,7 @@
       const response=await fetch('/api/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({message})});
       const data=await response.json();if(!response.ok)throw new Error(data.error||'Chat service is not configured yet.');
       pending.textContent=data.reply||'Sorry, I could not create a reply.';
-    }catch(err){pending.textContent='AI chat is not connected yet. The website is live, but the owner must configure the secure Gemini API key in Cloudflare Pages before this assistant can answer.';}
+    }catch(err){pending.textContent=err.message||'The AI assistant is temporarily unavailable. Please try again shortly.';}
   });
 </script>
 </body></html>
