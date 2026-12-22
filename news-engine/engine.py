@@ -5,7 +5,7 @@ from html import escape
 
 API_KEY = os.environ.get("NEWS_GEMINI_API_KEY", "")
 DATA_FILE = "news/articles.json"
-MODEL = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
+MODEL = os.environ.get("GEMINI_MODEL", "gemini-3.8-flash")
 FEEDS = []
 for region, hl, gl, ceid in [("US","en-US","US","US:en"),("UK","en-GB","GB","GB:en"),("India","en-IN","IN","IN:en")]:
     FEEDS.append(("Trading", "https://news.google.com/rss/search?q="+urllib.parse.quote('(trading OR stock market OR forex OR cryptocurrency OR commodities) when:2d')+f"&hl={hl}&gl={gl}&ceid={ceid}"))
@@ -71,7 +71,12 @@ OTHER CURRENT HEADLINES FOR CONTEXT: """+json.dumps(daily_top,ensure_ascii=False
     url=f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent?key={urllib.parse.quote(API_KEY)}"
     payload={"contents":[{"parts":[{"text":prompt}]}],"generationConfig":{"temperature":0.25,"responseMimeType":"application/json"}}
     req=urllib.request.Request(url,data=json.dumps(payload).encode(),headers={"Content-Type":"application/json","User-Agent":UA},method="POST")
-    with urllib.request.urlopen(req,timeout=90) as r: data=json.loads(r.read())
+    try:
+        with urllib.request.urlopen(req,timeout=120) as r:
+            data=json.loads(r.read())
+    except urllib.error.HTTPError as e:
+        details=e.read().decode("utf-8","replace")
+        raise SystemExit(f"Gemini API HTTP {e.code} for model {MODEL}: {details[:2000]}") from e
     raw=data["candidates"][0]["content"]["parts"][0]["text"]
     article=json.loads(raw)
     return article
