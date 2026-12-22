@@ -1,4 +1,4 @@
-import json, os, re, hashlib, urllib.parse, urllib.request, xml.etree.ElementTree as ET
+import json, os, re, hashlib, urllib.parse, urllib.request, xml.etree.ElementTree as ET\nfrom email.utils import parsedate_to_datetime
 from datetime import datetime, timezone, timedelta
 from html import escape
 
