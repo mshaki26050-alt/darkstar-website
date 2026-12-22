@@ -42,7 +42,7 @@ export async function onRequestPost({ request, env }) {
     // Retry transient provider/rate-limit failures once; never retry client errors.
     for (let attempt = 0; attempt < 2; attempt++) {
       const controller = new AbortController();
-      const timeout = setTimeout(() => controller.abort(), 20000);
+      const timeout = setTimeout(() => controller.abort(), 45000);
 
       try {
         providerResponse = await fetch(endpoint, {
@@ -55,8 +55,9 @@ export async function onRequestPost({ request, env }) {
           signal: controller.signal
         });
       } catch (error) {
-        if (attempt === 0 && error?.name !== "AbortError") {
-          await new Promise(resolve => setTimeout(resolve, 800));
+        if (attempt === 0) {
+          // Google can occasionally take longer during temporary capacity spikes.
+          await new Promise(resolve => setTimeout(resolve, 1200));
           continue;
         }
         return json({
