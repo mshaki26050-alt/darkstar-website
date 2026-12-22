@@ -50,7 +50,27 @@ def collect():
                 publisher=(source.text or "").strip() if source is not None else urllib.parse.urlparse(link).netloc
                 if title and link:
                     items.append({"category":category,"title":title,"url":link,"published":pub,"source":publisher})
-        except Exception as e: print("Feed error",category,str(e))
+        except Exception as e:
+            print("Google News feed error",category,str(e))
+            # Independent RSS backup source when Google News is throttled or unavailable.
+            terms=("stocks OR forex OR cryptocurrency OR commodities OR trading" if category=="Trading"
+                   else "artificial intelligence OR generative AI OR machine learning OR AI")
+            backup_url="https://www.bing.com/news/search?q="+urllib.parse.quote(terms)+"&format=rss&setlang=en-us"
+            try:
+                backup_root=ET.fromstring(get(backup_url))
+                added=0
+                for node in backup_root.findall(".//item"):
+                    title=(node.findtext("title") or "").strip()
+                    link=(node.findtext("link") or "").strip()
+                    pub=(node.findtext("pubDate") or "").strip()
+                    source=node.find("source")
+                    publisher=(source.text or "").strip() if source is not None else urllib.parse.urlparse(link).netloc
+                    if title and link:
+                        items.append({"category":category,"title":title,"url":link,"published":pub,"source":publisher})
+                        added+=1
+                print("Bing RSS backup",category,"items:",added)
+            except Exception as backup_error:
+                print("Backup RSS feed also unavailable",category,str(backup_error))
     seen=set(); unique=[]
     for x in items:
         key=re.sub(r'[^a-z0-9]+','',x["title"].lower())
