@@ -17,11 +17,12 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - name: Checkout website and articles
+      - name: Checkout latest main branch
         uses: actions/checkout@v4
         with:
-          ref: main
-          fetch-depth: 0
+          ref: refs/heads/main
+          fetch-depth: 1
+          persist-credentials: true
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
@@ -40,5 +41,5 @@ jobs:
             echo "No new article to publish."
           else
             git commit -m "Publish scheduled DARKSTAR news article"
-            git push
+            git push origin HEAD:main
           fi
