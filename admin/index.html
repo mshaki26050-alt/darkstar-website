@@ -46,9 +46,22 @@
   <div class="cards"><div class="stat"><span>Total views</span><strong>—</strong><small>All connected channels</small></div><div class="stat"><span>Unique visitors</span><strong>—</strong><small>Deduplicated users</small></div><div class="stat"><span>Average time on website</span><strong>—</strong><small>Engagement duration</small></div><div class="stat"><span>Daily traffic</span><strong>—</strong><small>Visitors per day</small></div><div class="stat"><span>Leads generated</span><strong>—</strong><small>Forms, messages and enquiries</small></div><div class="stat"><span>Campaign conversions</span><strong>—</strong><small>Leads / sales attributed</small></div></div>
   <div class="twocol" style="margin-top:14px"><div class="panel"><h3>Traffic by channel</h3><div class="barrow"><div class="barlabel"><span>Website / SEO</span><span>—</span></div><div class="bar"><i></i></div></div><div class="barrow"><div class="barlabel"><span>Facebook / Instagram</span><span>—</span></div><div class="bar"><i></i></div></div><div class="barrow"><div class="barlabel"><span>YouTube / TikTok</span><span>—</span></div><div class="bar"><i></i></div></div><div class="barrow"><div class="barlabel"><span>LinkedIn / Direct</span><span>—</span></div><div class="bar"><i></i></div></div></div><div class="panel"><h3>Engagement metrics</h3><div class="empty">Connect Google Analytics / Search Console and social insights to populate engagement, returning visitors and source reports.</div></div></div>
  </section>
- <section class="section" id="news"><div class="sectionhead"><div><div class="eyebrow">ENGINE 04</div><h2>US News & Trading Research</h2><p>Editorial pipeline, keyword rankings and market research.</p></div><span class="tag">SOURCES & EDITORIAL REVIEW REQUIRED</span></div>
-  <div class="cards"><div class="stat"><span>Articles published</span><strong>—</strong><small>Daily / weekly total</small></div><div class="stat"><span>Articles in review</span><strong>—</strong><small>Awaiting approval</small></div><div class="stat"><span>News engine runs</span><strong>—</strong><small>Successful / failed jobs</small></div><div class="stat"><span>Tracked keywords</span><strong>—</strong><small>US business & technology</small></div><div class="stat"><span>Trading research alerts</span><strong>—</strong><small>Market news and watchlist</small></div><div class="stat"><span>Search impressions</span><strong>—</strong><small>Google Search Console</small></div></div>
-  <div class="panel" style="margin-top:14px"><h3>Editorial & keyword queue</h3><div class="tablewrap"><table><thead><tr><th>Topic / keyword</th><th>Category</th><th>Source</th><th>Status</th><th>Updated</th></tr></thead><tbody><tr><td colspan="5" class="empty">No news or keyword feed connected.</td></tr></tbody></table></div></div>
+ <section class="section" id="news">
+  <div class="sectionhead"><div><div class="eyebrow">ENGINE 04</div><h2>Global News Engine</h2><p>Live article archive and GitHub Actions automation monitoring.</p></div><div style="display:flex;gap:8px;flex-wrap:wrap"><span class="tag" id="newsConnection">CONNECTING…</span><button id="newsRefresh" type="button" style="background:#211b10;color:#f0d28b;border:1px solid #d8b15e;border-radius:8px;padding:8px 12px;cursor:pointer">Refresh data ↻</button><a href="https://github.com/mshaki26050-alt/darkstar-website/actions/workflows/news-engine.yml" target="_blank" rel="noopener noreferrer" style="border:1px solid #554321;color:#d8b15e;border-radius:8px;padding:8px 12px;font-size:12px">Run / manage workflow ↗</a></div></div>
+  <div class="cards">
+   <div class="stat"><span>Articles published</span><strong id="newsTotal">—</strong><small>Live from news/articles.json</small></div>
+   <div class="stat"><span>Trading articles</span><strong id="newsTrading">—</strong><small>Published category count</small></div>
+   <div class="stat"><span>AI articles</span><strong id="newsAI">—</strong><small>Published category count</small></div>
+   <div class="stat"><span>Workflow runs · 30 days</span><strong id="newsRuns">—</strong><small>GitHub Actions history</small></div>
+   <div class="stat"><span>Successful runs · 30 days</span><strong id="newsSuccess">—</strong><small>Completed successfully</small></div>
+   <div class="stat"><span>Failed runs · 30 days</span><strong id="newsFailed">—</strong><small>Runs requiring attention</small></div>
+  </div>
+  <div class="twocol" style="margin-top:14px">
+   <div class="panel"><h3>Latest published articles</h3><div class="tablewrap"><table style="min-width:420px"><thead><tr><th>Article</th><th>Category</th><th>Published</th></tr></thead><tbody id="newsArticleRows"><tr><td colspan="3" class="empty">Loading article archive…</td></tr></tbody></table></div><p style="margin:14px 0 0;font-size:11px;color:#999"><a href="/news/" target="_blank" rel="noopener noreferrer" style="color:#d8b15e">Open public news archive ↗</a></p></div>
+   <div class="panel"><h3>Automation health</h3><div class="barrow"><div class="barlabel"><span>Latest workflow run</span><strong id="newsLastStatus">Loading…</strong></div></div><p id="newsLastTime" style="font-size:12px;color:#aaa">Checking GitHub Actions…</p><p id="newsLastName" style="font-size:11px;color:#777">DARKSTAR Global Trading + AI News Engine</p><div style="border-top:1px solid var(--line);margin-top:15px;padding-top:12px;font-size:11px;color:#999">Schedule: every 4 hours (GitHub Actions UTC). Manual runs are available from the workflow page.</div></div>
+  </div>
+  <div class="panel" style="margin-top:14px"><h3>Recent automation runs</h3><div class="tablewrap"><table style="min-width:480px"><thead><tr><th>Started</th><th>Trigger</th><th>Status</th><th>Run</th></tr></thead><tbody id="newsRunRows"><tr><td colspan="4" class="empty">Loading workflow history…</td></tr></tbody></table></div></div>
+  <p id="newsDataNote" style="color:#777;font-size:10px;margin-top:12px">Data is read from the public DARKSTAR article archive and GitHub Actions workflow history. This dashboard does not expose repository secrets.</p>
  </section>
  <section class="section" id="agency"><div class="sectionhead"><div><div class="eyebrow">ENGINE 05</div><h2>US Web Agency CRM</h2><p>Prospecting, outreach, replies, proposals, delivery and client revenue.</p></div><span class="tag">CRM / OUTREACH DATA REQUIRED</span></div>
   <div class="cards"><div class="stat"><span>Prospects researched</span><strong>—</strong><small>Qualified US businesses</small></div><div class="stat"><span>Emails sent</span><strong>—</strong><small>Daily and lifetime</small></div><div class="stat"><span>Replies received</span><strong>—</strong><small>Positive / neutral / negative</small></div><div class="stat"><span>Deals won</span><strong>—</strong><small>Signed clients</small></div><div class="stat"><span>Websites built</span><strong>—</strong><small>In progress / completed</small></div><div class="stat"><span>Websites live</span><strong>—</strong><small>Verified live URLs</small></div></div>
@@ -103,5 +116,64 @@
 document.getElementById('today').textContent=new Intl.DateTimeFormat('en',{dateStyle:'full'}).format(new Date());
 document.getElementById('menu').addEventListener('click',()=>document.getElementById('side').classList.toggle('open'));
 document.querySelectorAll('.nav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('side').classList.remove('open')));
+
+const NEWS_REPO='mshaki26050-alt/darkstar-website';
+const NEWS_WORKFLOW='news-engine.yml';
+const newsEl=id=>document.getElementById(id);
+const newsEsc=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const newsDate=value=>{const d=new Date(value);return Number.isNaN(d.getTime())?'—':d.toLocaleString();};
+async function loadNewsDashboard(){
+ const badge=newsEl('newsConnection');
+ if(badge)badge.textContent='SYNCING…';
+ const results=await Promise.allSettled([
+  fetch('/news/articles.json?dashboard='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error('Article archive HTTP '+r.status);return r.json()}),
+  fetch('https://api.github.com/repos/'+NEWS_REPO+'/actions/workflows/'+NEWS_WORKFLOW+'/runs?per_page=30&created=>='+new Date(Date.now()-30*86400000).toISOString().slice(0,10),{headers:{'Accept':'application/vnd.github+json'},cache:'no-store'}).then(r=>{if(!r.ok)throw new Error('GitHub Actions HTTP '+r.status);return r.json()})
+ ]);
+ let connected=0;
+ if(results[0].status==='fulfilled'){
+  const articles=Array.isArray(results[0].value)?results[0].value:[];
+  connected++;
+  newsEl('newsTotal').textContent=articles.length;
+  newsEl('newsTrading').textContent=articles.filter(a=>a.category==='Trading').length;
+  newsEl('newsAI').textContent=articles.filter(a=>a.category==='AI').length;
+  const rows=articles.slice(0,8).map(a=>'<tr><td><a style="color:#f0d28b" href="/news/#'+encodeURIComponent(a.slug||'')+'" target="_blank" rel="noopener noreferrer">'+newsEsc(a.title||'Untitled')+'</a></td><td>'+newsEsc(a.category||'—')+'</td><td>'+newsEsc(newsDate(a.published_at))+'</td></tr>').join('');
+  newsEl('newsArticleRows').innerHTML=rows||'<tr><td colspan="3" class="empty">No published articles found.</td></tr>';
+ }else{
+  newsEl('newsArticleRows').innerHTML='<tr><td colspan="3" class="empty">Article archive could not be loaded.</td></tr>';
+  ['newsTotal','newsTrading','newsAI'].forEach(id=>newsEl(id).textContent='Unavailable');
+ }
+ if(results[1].status==='fulfilled'){
+  const payload=results[1].value;
+  const runs=Array.isArray(payload.workflow_runs)?payload.workflow_runs:[];
+  connected++;
+  newsEl('newsRuns').textContent=payload.total_count??runs.length;
+  newsEl('newsSuccess').textContent=runs.filter(r=>r.conclusion==='success').length;
+  newsEl('newsFailed').textContent=runs.filter(r=>r.conclusion==='failure').length;
+  const latest=runs[0];
+  if(latest){
+   const state=latest.status==='completed'?(latest.conclusion||'completed'):latest.status;
+   newsEl('newsLastStatus').textContent=String(state).toUpperCase();
+   newsEl('newsLastTime').textContent='Started: '+newsDate(latest.run_started_at||latest.created_at)+(latest.updated_at?' · Updated: '+newsDate(latest.updated_at):'');
+   newsEl('newsLastName').textContent=latest.display_title||latest.name||'DARKSTAR News Engine';
+  }else{
+   newsEl('newsLastStatus').textContent='NO RUNS';
+   newsEl('newsLastTime').textContent='No workflow runs found in the last 30 days.';
+  }
+  newsEl('newsRunRows').innerHTML=runs.slice(0,8).map(r=>{
+   const state=r.status==='completed'?(r.conclusion||'completed'):r.status;
+   const trigger=r.event==='workflow_dispatch'?'Manual':r.event==='schedule'?'Scheduled':r.event||'Other';
+   return '<tr><td>'+newsEsc(newsDate(r.created_at))+'</td><td>'+newsEsc(trigger)+'</td><td>'+newsEsc(String(state).toUpperCase())+'</td><td><a style="color:#d8b15e" href="'+newsEsc(r.html_url)+'" target="_blank" rel="noopener noreferrer">Open run ↗</a></td></tr>';
+  }).join('')||'<tr><td colspan="4" class="empty">No workflow runs found.</td></tr>';
+ }else{
+  ['newsRuns','newsSuccess','newsFailed'].forEach(id=>newsEl(id).textContent='Unavailable');
+  newsEl('newsLastStatus').textContent='UNAVAILABLE';
+  newsEl('newsLastTime').textContent='GitHub Actions history could not be loaded. Check GitHub API availability or rate limits.';
+  newsEl('newsRunRows').innerHTML='<tr><td colspan="4" class="empty">Workflow history unavailable.</td></tr>';
+ }
+ if(badge)badge.textContent=connected===2?'● LIVE DATA CONNECTED':connected===1?'● PARTIAL CONNECTION':'● CONNECTION ERROR';
+ newsEl('newsDataNote').textContent='Last refreshed: '+new Date().toLocaleTimeString()+' · Public article data and GitHub Actions metadata only; no secrets are requested or displayed.';
+}
+newsEl('newsRefresh')?.addEventListener('click',loadNewsDashboard);
+loadNewsDashboard();
 </script>
 </body></html>
