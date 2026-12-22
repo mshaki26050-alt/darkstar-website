@@ -137,6 +137,16 @@ body:after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opac
 @media(max-width:650px){.hero{min-height:760px;align-items:flex-start}.ds-3d-scene{top:auto;bottom:-35px;right:-18%;transform:none;width:105vw;height:390px;opacity:.72}.hero .wrap{padding-top:24px}.hero .stats{grid-template-columns:repeat(2,minmax(0,1fr))}.hero .stats .stat:last-child{grid-column:1/-1}}
 @media(prefers-reduced-motion:reduce){.ds-3d-scene canvas{filter:none}}
 
+
+/* Reference-matched sci-fi reactor presentation */
+.ds-3d-scene{right:max(0%,calc((100vw - 1440px)/2));width:min(61vw,850px);height:min(720px,72vw);top:51%;opacity:1;mix-blend-mode:screen}
+.ds-3d-scene canvas{filter:drop-shadow(0 0 42px rgba(0,255,218,.16))}
+.hero{isolation:isolate;overflow:hidden}
+.hero:after{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background:radial-gradient(ellipse at 76% 49%,rgba(0,190,160,.13),transparent 34%),linear-gradient(90deg,rgba(3,8,14,.15) 0%,rgba(3,8,14,0) 58%,rgba(0,0,0,.1) 100%)}
+.hero .wrap{z-index:2}
+@media(max-width:900px){.ds-3d-scene{right:-14%;width:78vw;height:680px;opacity:.62}}
+@media(max-width:650px){.ds-3d-scene{right:-24%;bottom:-20px;width:120vw;height:460px;opacity:.66;top:auto}}
+
 </style>
 </head>
 <body>
@@ -275,44 +285,48 @@ body:after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opac
 <script type="module">
 import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js';
 (()=>{
- const canvas=document.getElementById('darkstar3D'); if(!canvas)return;
- const scene=new THREE.Scene();
- const camera=new THREE.PerspectiveCamera(34,1,.1,100);camera.position.set(0,1.2,12);
- const renderer=new THREE.WebGLRenderer({canvas,alpha:true,antialias:true});renderer.setPixelRatio(Math.min(devicePixelRatio||1,2));renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.25;
- const root=new THREE.Group();scene.add(root);
- scene.add(new THREE.AmbientLight(0x7da8d8,1.4));
- const key=new THREE.PointLight(0x4adfff,95,30);key.position.set(-4,5,7);scene.add(key);
- const gold=new THREE.PointLight(0xf0bd62,65,25);gold.position.set(5,-2,4);scene.add(gold);
- const planet=new THREE.Group();planet.position.set(2.4,.2,-2.3);root.add(planet);
- const globe=new THREE.Mesh(new THREE.SphereGeometry(2.15,96,96),new THREE.MeshStandardMaterial({color:0x102c50,metalness:.48,roughness:.42,emissive:0x071b35,emissiveIntensity:.7}));
- planet.add(globe);
- const atmosphere=new THREE.Mesh(new THREE.SphereGeometry(2.23,72,72),new THREE.MeshBasicMaterial({color:0x39cfff,transparent:true,opacity:.12,side:THREE.BackSide}));planet.add(atmosphere);
- const ring=new THREE.Mesh(new THREE.TorusGeometry(3.05,.035,12,180),new THREE.MeshStandardMaterial({color:0xd6ad68,metalness:.8,roughness:.25,emissive:0x805a25,emissiveIntensity:.45}));ring.rotation.x=1.18;ring.rotation.y=-.22;planet.add(ring);
- const ring2=new THREE.Mesh(new THREE.TorusGeometry(3.28,.012,8,180),new THREE.MeshBasicMaterial({color:0x55dfff,transparent:true,opacity:.65}));ring2.rotation.copy(ring.rotation);planet.add(ring2);
- // Original procedural spacecraft model, built from 3D geometry.
- const ship=new THREE.Group();ship.position.set(-1.25,-.55,1.15);ship.rotation.set(.18,-.38,-.12);root.add(ship);
- const hullMat=new THREE.MeshStandardMaterial({color:0xb8c7d5,metalness:.86,roughness:.24});
- const darkMat=new THREE.MeshStandardMaterial({color:0x14263c,metalness:.8,roughness:.28});
- const glowMat=new THREE.MeshStandardMaterial({color:0x5ee7ff,emissive:0x18bce8,emissiveIntensity:3,metalness:.25,roughness:.2});
- const body=new THREE.Mesh(new THREE.CylinderGeometry(.23,.42,3.7,12,1),hullMat);body.rotation.z=Math.PI/2;ship.add(body);
- const nose=new THREE.Mesh(new THREE.ConeGeometry(.27,1.05,12),hullMat);nose.rotation.z=-Math.PI/2;nose.position.x=2.25;ship.add(nose);
- const cockpit=new THREE.Mesh(new THREE.SphereGeometry(.34,32,24),new THREE.MeshPhysicalMaterial({color:0x35bde8,metalness:.3,roughness:.08,transparent:true,opacity:.8,clearcoat:1,emissive:0x073a64}));cockpit.scale.set(1.5,.7,.9);cockpit.position.set(.35,.28,0);ship.add(cockpit);
- const wingShape=new THREE.Shape();wingShape.moveTo(-.8,0);wingShape.lineTo(.7,1.9);wingShape.lineTo(1.25,1.75);wingShape.lineTo(.35,0);wingShape.lineTo(1.25,-1.75);wingShape.lineTo(.7,-1.9);wingShape.lineTo(-.8,0);
- const wingGeo=new THREE.ExtrudeGeometry(wingShape,{depth:.12,bevelEnabled:true,bevelSegments:2,steps:1,bevelSize:.06,bevelThickness:.04});wingGeo.rotateY(Math.PI/2);
- const wings=new THREE.Mesh(wingGeo,darkMat);wings.position.x=-.35;ship.add(wings);
- for(let s of [-1,1]){const fin=new THREE.Mesh(new THREE.BoxGeometry(.75,.08,.42),hullMat);fin.position.set(-.95,s*.48,s*.75);fin.rotation.x=s*.2;ship.add(fin);
- const engine=new THREE.Mesh(new THREE.CylinderGeometry(.17,.2,.48,24),darkMat);engine.rotation.z=Math.PI/2;engine.position.set(-2.02,s*.27,0);ship.add(engine);
- const exhaust=new THREE.Mesh(new THREE.CircleGeometry(.145,32),glowMat);exhaust.position.set(-2.27,s*.27,0);exhaust.rotation.y=-Math.PI/2;ship.add(exhaust);
- const glow=new THREE.PointLight(0x20cfff,2.2,3);glow.position.set(-2.5,s*.27,0);ship.add(glow);}
- const stripe=new THREE.Mesh(new THREE.BoxGeometry(2.6,.035,.48),new THREE.MeshBasicMaterial({color:0xe5bb69}));stripe.position.set(-.15,.23,0);ship.add(stripe);
- // Star field and subtle orbital guide rings.
- const starGeo=new THREE.BufferGeometry(),positions=[];for(let i=0;i<850;i++){positions.push((Math.random()-.5)*34,(Math.random()-.5)*20,(Math.random()-.5)*22-5)}
- starGeo.setAttribute('position',new THREE.Float32BufferAttribute(positions,3));
- const stars=new THREE.Points(starGeo,new THREE.PointsMaterial({color:0xb9eaff,size:.026,transparent:true,opacity:.8}));scene.add(stars);
- const orbit=new THREE.Mesh(new THREE.TorusGeometry(4.4,.008,6,220),new THREE.MeshBasicMaterial({color:0x42c9ee,transparent:true,opacity:.18}));orbit.position.set(1.5,.2,-3);orbit.rotation.set(1.22,.2,.3);root.add(orbit);
- let targetX=0,targetY=0;window.addEventListener('pointermove',e=>{targetY=(e.clientX/innerWidth-.5)*.16;targetX=(e.clientY/innerHeight-.5)*.1},{passive:true});
- const resize=()=>{const w=canvas.clientWidth||600,h=canvas.clientHeight||500;renderer.setSize(w,h,false);camera.aspect=w/h;camera.updateProjectionMatrix()};new ResizeObserver(resize).observe(canvas.parentElement);resize();
- const clock=new THREE.Clock();function animate(){requestAnimationFrame(animate);const t=clock.getElapsedTime();ship.position.y=-.55+Math.sin(t*.7)*.12;ship.rotation.y=-.38+Math.sin(t*.32)*.08;planet.rotation.y=t*.045;ring.rotation.z=t*.025;stars.rotation.y=t*.004;root.rotation.y+=(targetY-root.rotation.y)*.025;root.rotation.x+=(targetX-root.rotation.x)*.025;renderer.render(scene,camera)}animate();
+ const canvas=document.getElementById('darkstar3D');if(!canvas)return;
+ const scene=new THREE.Scene();scene.fog=new THREE.FogExp2(0x020b0b,.027);
+ const camera=new THREE.PerspectiveCamera(37,1,.1,100);camera.position.set(0,.35,13.8);
+ const renderer=new THREE.WebGLRenderer({canvas,alpha:true,antialias:true,powerPreference:'high-performance'});
+ renderer.setPixelRatio(Math.min(devicePixelRatio||1,2));renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.55;
+ const root=new THREE.Group();root.position.set(.45,0,0);scene.add(root);
+ scene.add(new THREE.HemisphereLight(0x9efff2,0x071a18,1.8));
+ const key=new THREE.PointLight(0x48ffe0,160,30);key.position.set(0,3,5);scene.add(key);
+ const rim=new THREE.PointLight(0x00a98d,110,24);rim.position.set(-5,-2,-4);scene.add(rim);
+ const warm=new THREE.PointLight(0x8afff2,80,18);warm.position.set(4,1,2);scene.add(warm);
+ const cyan=new THREE.MeshStandardMaterial({color:0x70fff0,emissive:0x00e9d0,emissiveIntensity:3.4,metalness:.28,roughness:.16});
+ const metal=new THREE.MeshStandardMaterial({color:0x829b98,metalness:.94,roughness:.2});
+ const darkMetal=new THREE.MeshStandardMaterial({color:0x152b2a,metalness:.9,roughness:.26});
+ const coreGroup=new THREE.Group();coreGroup.position.set(0,.05,0);root.add(coreGroup);
+ const core=new THREE.Mesh(new THREE.IcosahedronGeometry(1.12,3),new THREE.MeshPhysicalMaterial({color:0x55fff0,emissive:0x00d9c3,emissiveIntensity:2.7,metalness:.18,roughness:.12,transmission:.18,thickness:1.2,clearcoat:1,clearcoatRoughness:.08}));
+ coreGroup.add(core);
+ const innerWire=new THREE.Mesh(new THREE.IcosahedronGeometry(1.55,1),new THREE.MeshBasicMaterial({color:0x8ffff4,wireframe:true,transparent:true,opacity:.72}));coreGroup.add(innerWire);
+ const cageGeo=new THREE.IcosahedronGeometry(2.05,1),pos=cageGeo.getAttribute('position'),edges=new Set(),pts=[];
+ for(let i=0;i<pos.count;i++){const a=new THREE.Vector3().fromBufferAttribute(pos,i);for(let j=i+1;j<pos.count;j++){const b=new THREE.Vector3().fromBufferAttribute(pos,j);if(a.distanceTo(b)<2.35){const k=i+','+j;if(!edges.has(k)){edges.add(k);pts.push(a,b)}}}}
+ const rods=new THREE.Group();coreGroup.add(rods);
+ for(let i=0;i<pts.length;i+=2){const a=pts[i],b=pts[i+1],d=new THREE.Vector3().subVectors(b,a),m=new THREE.Mesh(new THREE.CylinderGeometry(.027,.027,d.length(),8),metal);m.position.copy(a).add(b).multiplyScalar(.5);m.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),d.normalize());rods.add(m)}
+ const nodes=new THREE.Group();coreGroup.add(nodes);
+ for(const p of pos.array.length?Array.from({length:pos.count},(_,i)=>new THREE.Vector3().fromBufferAttribute(pos,i)):[]){const n=new THREE.Mesh(new THREE.SphereGeometry(.085,16,16),cyan);n.position.copy(p);nodes.add(n)}
+ const ringMat=new THREE.MeshStandardMaterial({color:0x36fbe4,emissive:0x00cbb5,emissiveIntensity:1.5,metalness:.8,roughness:.22});
+ const rings=[];
+ for(let i=0;i<3;i++){const r=new THREE.Mesh(new THREE.TorusGeometry(2.55+i*.28,.022,10,160),ringMat);r.rotation.set(.8+i*.55,.35+i*.4,.25);coreGroup.add(r);rings.push(r)}
+ const halo=new THREE.Mesh(new THREE.SphereGeometry(2.55,48,48),new THREE.MeshBasicMaterial({color:0x00e8cf,transparent:true,opacity:.045,side:THREE.BackSide}));coreGroup.add(halo);
+ // Dark geometric cube tunnel, with emissive teal data blocks on ceiling, floor and side walls.
+ const cubeGeo=new THREE.BoxGeometry(.19,.19,.19),cubeMat=new THREE.MeshStandardMaterial({color:0x243b38,metalness:.75,roughness:.32});
+ const accentMat=new THREE.MeshStandardMaterial({color:0x08d8bf,emissive:0x00ffdb,emissiveIntensity:2.1,metalness:.3,roughness:.2});
+ const cubes=new THREE.Group();root.add(cubes);
+ let seed=17;const rand=()=>{seed=(seed*16807)%2147483647;return(seed-1)/2147483646};
+ for(let side of [-1,1])for(let x=-10;x<=10;x++)for(let z=-2;z>=-18;z+=1.05){if(rand()>.76)continue;const size=.12+rand()*.25;const mat=rand()>.82?accentMat:cubeMat;const c=new THREE.Mesh(cubeGeo,mat);c.scale.set(size/.19,size/.19,size/.19);c.position.set(x*.48,side*3.7,z);c.rotation.set(rand()*.4,rand()*1.4,rand()*.4);cubes.add(c)}
+ for(let side of [-1,1])for(let x=-10;x<=10;x++)for(let z=-2;z>=-18;z+=1.05){if(rand()>.82)continue;const size=.12+rand()*.23;const c=new THREE.Mesh(cubeGeo,rand()>.84?accentMat:cubeMat);c.scale.set(size/.19,size/.19,size/.19);c.position.set(side*5.1,x*.42,z);c.rotation.set(rand()*.6,rand(),rand()*.6);cubes.add(c)}
+ // Sparse floating luminous data particles.
+ const particleGeo=new THREE.BufferGeometry(),particlePositions=[];for(let i=0;i<520;i++)particlePositions.push((rand()-.5)*15,(rand()-.5)*9,-rand()*20);
+ particleGeo.setAttribute('position',new THREE.Float32BufferAttribute(particlePositions,3));
+ const particles=new THREE.Points(particleGeo,new THREE.PointsMaterial({color:0x6dfff0,size:.025,transparent:true,opacity:.62}));root.add(particles);
+ let mx=0,my=0;window.addEventListener('pointermove',e=>{mx=(e.clientX/innerWidth-.5)*.16;my=(e.clientY/innerHeight-.5)*.1},{passive:true});
+ const resize=()=>{const w=canvas.clientWidth||700,h=canvas.clientHeight||600;renderer.setSize(w,h,false);camera.aspect=w/h;camera.updateProjectionMatrix()};
+ new ResizeObserver(resize).observe(canvas.parentElement);resize();
+ const clock=new THREE.Clock();function animate(){requestAnimationFrame(animate);const t=clock.getElapsedTime();core.rotation.y=t*.22;core.rotation.x=Math.sin(t*.25)*.12;innerWire.rotation.y=-t*.12;rods.rotation.y=t*.09;nodes.rotation.y=t*.09;rings.forEach((r,i)=>{r.rotation.z+=.0015*(i%2?1:-1);r.rotation.x+=.0008});cubes.position.z=(t*.18)%1.05;particles.rotation.y=t*.006;root.rotation.y+=(mx-root.rotation.y)*.018;root.rotation.x+=(my-root.rotation.x)*.018;key.intensity=150+Math.sin(t*1.7)*18;renderer.render(scene,camera)}animate();
 })();
 </script>
 
