@@ -1,25 +1,16 @@
 export async function onRequestPost({ request, env }) {
   const json = (data, status = 200) =>
-    Response.json(data, {
-      status,
-      headers: { "Cache-Control": "no-store" }
-    });
+    Response.json(data, { status, headers: { "Cache-Control": "no-store" } });
 
   try {
-    if (request.method !== "POST") {
-      return json({ error: "Method not allowed." }, 405);
-    }
-
+    if (request.method !== "POST") return json({ error: "Method not allowed." }, 405);
     if (!env.GEMINI_API_KEY) {
       return json({ error: "AI service is not configured. Please contact DARKSTAR support." }, 503);
     }
 
     let body;
-    try {
-      body = await request.json();
-    } catch {
-      return json({ error: "Invalid request format." }, 400);
-    }
+    try { body = await request.json(); }
+    catch { return json({ error: "Invalid request format." }, 400); }
 
     const message = typeof body?.message === "string" ? body.message.trim() : "";
     if (!message || message.length > 1200) {
@@ -36,67 +27,91 @@ export async function onRequestPost({ request, env }) {
       generationConfig: { temperature: 0.7, maxOutputTokens: 700 }
     };
 
-    const endpoint = "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent";
-    let providerResponse;
+    // Primary model first; use the lighter model when Gemini is temporarily unavailable.
+    const models = ["gemini-3.8-flash", "gemini-3.5-flash-lite"];
+    let lastStatus = 503;
+    let lastProviderError = null;
+    let result = null;
 
-    // Retry transient provider/rate-limit failures once; never retry client errors.
-    for (let attempt = 0; attempt < 2; attempt++) {
-      const controller = new AbortController();
-      const timeout = setTimeout(() => controller.abort(), 45000);
+    for (const model of models) {
+      let shouldFallback = false;
 
-      try {
-        providerResponse = await fetch(endpoint, {
-          method: "POST",
-          headers: {
-            "Content-Type": "application/json",
-            "x-goog-api-key": env.GEMINI_API_KEY
-          },
-          body: JSON.stringify(payload),
-          signal: controller.signal
-        });
-      } catch (error) {
-        if (attempt === 0) {
-          // Google can occasionally take longer during temporary capacity spikes.
-          await new Promise(resolve => setTimeout(resolve, 1200));
-          continue;
+      for (let attempt = 0; attempt < 2; attempt++) {
+        const controller = new AbortController();
+        const timeout = setTimeout(() => controller.abort(), 30000);
+        let response;
+
+        try {
+          response = await fetch(
+            "https://generativelanguage.googleapis.com/v1beta/models/" + model + ":generateContent",
+            {
+              method: "POST",
+              headers: {
+                "Content-Type": "application/json",
+                "x-goog-api-key": env.GEMINI_API_KEY
+              },
+              body: JSON.stringify(payload),
+              signal: controller.signal
+            }
+          );
+        } catch (error) {
+          lastStatus = error?.name === "AbortError" ? 504 : 503;
+          lastProviderError = error?.name === "AbortError" ? "Request timed out." : "Network connection failed.";
+          if (attempt === 0) {
+            await new Promise(resolve => setTimeout(resolve, 1000));
+            continue;
+          }
+          shouldFallback = true;
+          break;
+        } finally {
+          clearTimeout(timeout);
         }
-        return json({
-          error: error?.name === "AbortError"
-            ? "The AI service took too long to respond. Please try again."
-            : "Could not reach the AI service. Please try again shortly."
-        }, 504);
-      } finally {
-        clearTimeout(timeout);
+
+        if (response.ok) {
+          try { result = await response.json(); }
+          catch {
+            lastStatus = 502;
+            lastProviderError = "Provider returned invalid JSON.";
+            shouldFallback = true;
+            break;
+          }
+          break;
+        }
+
+        lastStatus = response.status;
+        let errorBody = {};
+        try { errorBody = await response.json(); } catch {}
+        lastProviderError = errorBody?.error?.message || "Provider request failed.";
+
+        if (response.status === 400) {
+          return json({ error: "The AI service could not process that message. Please rephrase it." }, 400);
+        }
+        if (response.status === 401 || response.status === 403) {
+          return json({ error: "The AI service credentials need attention. Please contact DARKSTAR support." }, 503);
+        }
+
+        if (response.status === 429 || response.status >= 500) {
+          if (attempt === 0) {
+            await new Promise(resolve => setTimeout(resolve, 1000));
+            continue;
+          }
+          shouldFallback = true;
+          break;
+        }
+
+        return json({ error: "The AI service could not complete this request. Please try again." }, 502);
       }
 
-      if (providerResponse.ok || providerResponse.status < 500 && providerResponse.status !== 429) {
-        break;
-      }
-      if (attempt === 0) {
-        await new Promise(resolve => setTimeout(resolve, 1000));
-      }
+      if (result) break;
+      if (!shouldFallback) break;
     }
 
-    let result;
-    try {
-      result = await providerResponse.json();
-    } catch {
-      return json({ error: "The AI service returned an unreadable response. Please try again." }, 502);
-    }
-
-    if (!providerResponse.ok) {
-      const status = providerResponse.status;
-      if (status === 400) {
-        return json({ error: "The AI service could not process that message. Please rephrase it." }, 400);
+    if (!result) {
+      console.error("DARKSTAR Gemini models unavailable", { httpStatus: lastStatus, providerMessage: lastProviderError });
+      if (lastStatus === 429) {
+        return json({ error: "AI service is busy. Please wait a moment and try again." }, 429);
       }
-      if (status === 401 || status === 403) {
-        return json({ error: "The AI service credentials need attention. Please contact DARKSTAR support." }, 503);
-      }
-      if (status === 429) {
-        return json({ error: "The AI service is busy right now. Please wait a moment and try again." }, 429);
-      }
-      console.error("DARKSTAR Gemini API error", { httpStatus: status, providerStatus: result?.error?.status || null, providerMessage: result?.error?.message || null });
-      return json({ error: "Gemini API request failed (HTTP " + status + (result?.error?.status ? ", " + result.error.status : "") + ").", diagnostic: result?.error?.message || "No provider error message was returned." }, 502);
+      return json({ error: "DARKSTAR AI is temporarily unavailable. Please try again shortly or contact us on WhatsApp." }, 503);
     }
 
     const reply = result?.candidates?.[0]?.content?.parts
@@ -104,12 +119,10 @@ export async function onRequestPost({ request, env }) {
       .join("")
       .trim();
 
-    if (!reply) {
-      return json({ error: "The AI did not return a text answer. Please try asking another way." }, 502);
-    }
-
+    if (!reply) return json({ error: "The AI did not return a text answer. Please try asking another way." }, 502);
     return json({ reply });
-  } catch {
+  } catch (error) {
+    console.error("DARKSTAR chat handler error", error?.message || "Unknown error");
     return json({ error: "An unexpected chat error occurred. Please try again." }, 500);
   }
 }
