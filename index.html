@@ -3,51 +3,58 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#080808">
+  <meta name="theme-color" content="#f7faf8">
   <meta name="description" content="DARKSTAR builds AI automation, custom software, SaaS products and digital growth systems for modern businesses.">
-  <title>DARKSTAR — Technology That Moves Business Forward</title>
+  <title>DARKSTAR — Intelligence, Automated</title>
   <style>
-    :root{--bg:#080808;--panel:#111;--gold:#d7ad55;--gold2:#f4d58a;--muted:#aaa;--line:#292929;--white:#f7f5ef}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:Inter,Arial,sans-serif;line-height:1.6}
-    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
-    header{position:sticky;top:0;z-index:10;background:#080808eF;border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}
-    .nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-size:24px;font-weight:900;letter-spacing:3px;color:var(--gold)}
-    nav{display:flex;gap:22px;align-items:center;font-size:14px;color:#ddd}nav a:hover{color:var(--gold)}.menu{display:none;background:none;color:white;border:1px solid var(--line);padding:8px 12px;border-radius:8px}
-    .hero{padding:105px 0 90px;background:radial-gradient(ellipse at 75% 25%,#5a431b35,transparent 42%),linear-gradient(180deg,#0c0b09,#080808)}
-    .eyebrow{color:var(--gold);font-size:12px;font-weight:800;letter-spacing:3px;text-transform:uppercase}
-    h1{font-size:clamp(42px,7vw,76px);line-height:1.04;max-width:850px;margin:18px 0}.gold{color:var(--gold)}
-    .hero p{max-width:650px;color:#bbb;font-size:18px}.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
-    .btn{display:inline-block;padding:13px 21px;border-radius:8px;font-weight:800;border:1px solid var(--gold);background:var(--gold);color:#111}
-    .btn.secondary{background:transparent;color:var(--gold)}.section{padding:78px 0;border-top:1px solid #1d1d1d}
-    .section h2{font-size:clamp(30px,4vw,44px);margin:8px 0 12px}.intro{max-width:680px;color:var(--muted)}
-    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px}
-    .card{background:linear-gradient(145deg,#151515,#0e0e0e);border:1px solid var(--line);border-radius:14px;padding:24px;min-height:190px}
-    .card .num{color:var(--gold);font-weight:900;font-size:13px;letter-spacing:2px}.card h3{margin:12px 0 8px}.card p{color:var(--muted);font-size:14px;margin:0}
-    .split{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center}.feature{padding:26px;border-left:2px solid var(--gold);background:#101010;color:#bbb}
-    .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:28px}.step{border-top:1px solid var(--gold);padding:18px 4px}.step b{color:var(--gold)}
-    .contact{background:linear-gradient(120deg,#17130b,#0b0b0b);border:1px solid #493a20;border-radius:16px;padding:34px}
-    footer{padding:28px 0;color:#888;border-top:1px solid var(--line);font-size:13px}
-    .chat-launch{position:fixed;right:22px;bottom:22px;z-index:30;border:0;border-radius:999px;background:var(--gold);color:#111;font-weight:900;padding:15px 20px;box-shadow:0 8px 30px #0009;cursor:pointer}
-    .chatbox{display:none;position:fixed;right:22px;bottom:84px;width:min(360px,calc(100vw - 32px));height:470px;z-index:31;background:#101010;border:1px solid #6c542b;border-radius:16px;overflow:hidden;box-shadow:0 15px 55px #000c}
-    .chatbox.open{display:flex;flex-direction:column}.chathead{padding:14px 16px;background:#1b170f;border-bottom:1px solid #45371e;display:flex;justify-content:space-between;align-items:center}
-    .chathead strong{color:var(--gold)}.chathead button{background:none;color:white;border:0;font-size:22px;cursor:pointer}
-    .messages{padding:14px;overflow:auto;flex:1;display:flex;flex-direction:column;gap:10px}.msg{padding:10px 12px;border-radius:12px;max-width:88%;font-size:14px;white-space:pre-wrap}.bot{background:#222;color:#eee;align-self:flex-start}.user{background:#5b461f;color:white;align-self:flex-end}
-    .chatform{display:flex;padding:10px;border-top:1px solid var(--line);gap:8px}.chatform input{min-width:0;flex:1;background:#080808;border:1px solid #333;border-radius:8px;padding:11px;color:white}.chatform button{background:var(--gold);border:0;border-radius:8px;padding:0 14px;font-weight:800}
-    @media(max-width:760px){nav{display:none;position:absolute;top:72px;left:0;right:0;background:#0b0b0b;padding:18px 4%;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}nav.show{display:flex}.menu{display:block}.grid{grid-template-columns:1fr}.split{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}.hero{padding:76px 0 65px}}
+    :root{--bg:#f7faf8;--panel:#ffffff;--panel2:#f0f6f2;--red:#c9363e;--red-dark:#a9232c;--green:#16845b;--green-dark:#106b49;--ink:#17231e;--muted:#64736b;--line:#dce7df;--white:#fff;--shadow:0 14px 40px rgba(24,55,39,.08)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1160px,92%);margin:auto}
+    header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.94);border-bottom:1px solid var(--line);backdrop-filter:blur(14px)}
+    .nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{font-size:25px;font-weight:950;letter-spacing:3px;color:var(--green)}
+    nav{display:flex;gap:clamp(10px,1.5vw,22px);align-items:center;font-size:13px;font-weight:700;color:#43544a}nav a:hover{color:var(--red)}nav a:last-child{background:var(--red);color:white;padding:10px 15px;border-radius:9px}.menu{display:none;background:white;color:var(--ink);border:1px solid var(--line);padding:9px 13px;border-radius:9px;font-weight:800}
+    .hero{padding:clamp(70px,10vw,120px) 0 82px;background:radial-gradient(ellipse at 85% 18%,rgba(22,132,91,.12),transparent 38%),radial-gradient(ellipse at 8% 85%,rgba(201,54,62,.08),transparent 34%),linear-gradient(135deg,#fff,#f1f8f3)}
+    .eyebrow{color:var(--green);font-size:12px;font-weight:850;letter-spacing:2.5px;text-transform:uppercase}
+    h1{font-size:clamp(44px,7.3vw,82px);line-height:1.02;letter-spacing:-2.5px;max-width:900px;margin:18px 0 22px}.gold{color:var(--red)}
+    .hero p{max-width:730px;color:#52645a;font-size:clamp(16px,2vw,19px);margin:0}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 21px;min-height:48px;border-radius:9px;font-weight:800;border:1px solid var(--red);background:var(--red);color:#fff;transition:transform .2s,background .2s}.btn:hover{background:var(--red-dark);transform:translateY(-2px)}
+    .btn.secondary{background:white;color:var(--green);border-color:#b8d8c7}.btn.secondary:hover{background:#edf7f1}
+    .hero-meta{display:flex;flex-wrap:wrap;gap:9px 22px;margin-top:28px;color:#65766b;font-size:13px;font-weight:700}.hero-meta span:before{content:"•";color:var(--green);font-size:18px;margin-right:8px}
+    .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:42px;max-width:760px}.stat{background:rgba(255,255,255,.8);border:1px solid var(--line);border-radius:13px;padding:16px 18px;box-shadow:var(--shadow)}.stat strong{display:block;color:var(--green);font-size:20px}.stat span{font-size:12px;color:var(--muted)}
+    .section{padding:78px 0;border-top:1px solid var(--line)}.section h2{font-size:clamp(30px,4vw,46px);line-height:1.12;letter-spacing:-1px;margin:8px 0 12px}.intro{max-width:700px;color:var(--muted)}
+    .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px;margin-top:30px}
+    .card{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:24px;min-height:185px;box-shadow:var(--shadow);transition:transform .2s,border-color .2s}.card:hover{transform:translateY(-3px);border-color:#a9cfb9}
+    .card .num{color:var(--red);font-weight:900;font-size:12px;letter-spacing:1.8px}.card h3{margin:12px 0 8px;font-size:19px}.card p{color:var(--muted);font-size:14px;margin:0}
+    .split{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center}.feature{padding:28px;border:1px solid #cde3d5;border-left:4px solid var(--green);border-radius:12px;background:#fff;color:#53645a;box-shadow:var(--shadow)}
+    .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:28px}.step{border-top:3px solid var(--green);padding:18px 12px;background:#fff;border-radius:0 0 12px 12px;box-shadow:var(--shadow)}.step b{color:var(--red)}
+    .contact{background:linear-gradient(120deg,#eff8f2,#fff5f5);border:1px solid #d7e7dc;border-radius:18px;padding:clamp(24px,5vw,42px);box-shadow:var(--shadow)}
+    footer{padding:28px 0;color:#718078;border-top:1px solid var(--line);font-size:13px;background:#fff}
+    .chat-launch{position:fixed;right:20px;bottom:20px;z-index:30;border:0;border-radius:999px;background:var(--green);color:#fff;font-weight:900;padding:15px 20px;box-shadow:0 8px 26px rgba(16,107,73,.25);cursor:pointer}
+    .chatbox{display:none;position:fixed;right:20px;bottom:82px;width:min(360px,calc(100vw - 28px));height:min(470px,calc(100dvh - 110px));z-index:31;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 15px 55px rgba(22,42,31,.2)}
+    .chatbox.open{display:flex;flex-direction:column}.chathead{padding:14px 16px;background:#edf7f1;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}
+    .chathead strong{color:var(--green)}.chathead button{background:none;color:var(--ink);border:0;font-size:22px;cursor:pointer}
+    .messages{padding:14px;overflow:auto;flex:1;display:flex;flex-direction:column;gap:10px}.msg{padding:10px 12px;border-radius:12px;max-width:88%;font-size:14px;white-space:pre-wrap}.bot{background:#f0f5f1;color:var(--ink);align-self:flex-start}.user{background:var(--green);color:white;align-self:flex-end}
+    .chatform{display:flex;padding:10px;border-top:1px solid var(--line);gap:8px}.chatform input{min-width:0;flex:1;background:#f8faf8;border:1px solid var(--line);border-radius:8px;padding:11px;color:var(--ink)}.chatform button{background:var(--red);color:white;border:0;border-radius:8px;padding:0 14px;font-weight:800}
+    @media(max-width:980px){nav{gap:10px;font-size:12px}.nav{gap:10px}}
+    @media(max-width:760px){nav{display:none;position:absolute;top:76px;left:0;right:0;background:#fff;padding:16px 4%;flex-direction:column;align-items:stretch;border-bottom:1px solid var(--line);box-shadow:var(--shadow)}nav.show{display:flex}nav a{padding:9px 4px}.menu{display:block}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.split{grid-template-columns:1fr}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{padding:68px 0 58px}.section{padding:60px 0}}
+    @media(max-width:520px){.grid{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}.stats .stat:last-child{grid-column:1/-1}h1{letter-spacing:-1.5px}.hero-meta{gap:6px 14px}.chat-launch{right:12px;bottom:12px;padding:13px 16px}.chatbox{right:10px;bottom:70px;width:calc(100vw - 20px)}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
   </style>
 </head>
 <body>
 <header><div class="wrap nav">
   <a class="brand" href="#home">DARKSTAR</a>
   <button class="menu" id="menuBtn" aria-label="Open menu">MENU</button>
-  <nav id="nav"><a href="#home">Home</a><a href="/news/">Global News</a><a href="#services">Services</a><a href="#about">About</a><a href="#process">Process</a><a href="#contact">Contact</a></nav>
+  <nav id="nav"><a href="#services">Services</a><a href="#products">Products</a><a href="#portfolio">Portfolio</a><a href="#cases">Case studies</a><a href="#pricing">Pricing</a><a href="/news/">Blog</a><a href="#about">About</a><a href="#contact">Get a quote</a></nav>
 </div></header>
 <main>
 <section class="hero" id="home"><div class="wrap">
-  <div class="eyebrow">Technology • Automation • Growth</div>
-  <h1>Build smarter.<br><span class="gold">Move faster.</span></h1>
-  <p>DARKSTAR helps businesses turn repetitive work into intelligent systems with AI automation, custom software and practical digital solutions.</p>
-  <div class="actions"><a class="btn" href="#contact">Discuss a project</a><a class="btn secondary" href="#services">Explore services</a></div>
+  <div class="eyebrow">Islamabad · serving worldwide</div>
+  <h1>Intelligence,<br><span class="gold">automated.</span></h1>
+  <p>DARKSTAR builds AI agents, trading systems and software platforms that remove manual work from your business — engineered in Islamabad, deployed for clients in the USA, UK, Canada, Australia and Europe.</p>
+  <div class="actions"><a class="btn" href="#contact">Get a free quote</a><a class="btn secondary" href="https://wa.me/923374232816?text=Hello%20DARKSTAR%2C%20I%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer">WhatsApp the founder</a></div>
+  <div class="hero-meta"><span>AI & automation</span><span>Software platforms</span><span>Trading systems</span></div>
+  <div class="stats"><div class="stat"><strong>Specialist</strong><span>Technology services</span></div><div class="stat"><strong>Weekly</strong><span>Delivery planning</span></div><div class="stat"><strong>Direct</strong><span>Founder communication</span></div></div>
 </div></section>
 <section class="section" id="services"><div class="wrap">
   <div class="eyebrow">What we build</div><h2>Technology services for <span class="gold">real work.</span></h2>
@@ -61,6 +68,10 @@
     <article class="card"><div class="num">06 / DIGITAL</div><h3>Digital Growth</h3><p>Landing pages, campaign assets, analytics setup and content systems for online growth.</p></article>
   </div>
 </div></section>
+<section class="section" id="products"><div class="wrap"><div class="eyebrow">Products & platforms</div><h2>Digital tools built to <span class="gold">work smarter.</span></h2><p class="intro">Explore DARKSTAR product directions and platform capabilities. Product availability and scope are confirmed before any engagement.</p><div class="grid"><article class="card"><div class="num">01 / AI</div><h3>AI Business Agents</h3><p>Assistants for enquiries, research, support and repeatable business workflows.</p></article><article class="card"><div class="num">02 / AUTOMATION</div><h3>Workflow Systems</h3><p>Connected processes for lead handling, reporting, publishing and operations.</p></article><article class="card"><div class="num">03 / TRADING</div><h3>Trading Tools</h3><p>Research, analytics and rule-based tools. No profit or investment-return guarantees.</p></article></div></div></section>
+<section class="section" id="portfolio"><div class="wrap"><div class="eyebrow">Portfolio</div><h2>Capabilities, from concept to <span class="gold">deployment.</span></h2><p class="intro">DARKSTAR focuses on practical delivery across responsive websites, AI-assisted publishing, business automation and custom digital platforms. Ask us for a demonstration relevant to your project.</p></div></section>
+<section class="section" id="cases"><div class="wrap"><div class="eyebrow">Case studies</div><h2>Work that starts with a <span class="gold">real problem.</span></h2><p class="intro">Verified client case studies will be published here as projects are completed and approved for public sharing. We do not publish invented client results or performance claims.</p></div></section>
+<section class="section" id="pricing"><div class="wrap"><div class="eyebrow">Pricing</div><h2>Clear scope. <span class="gold">Fair proposal.</span></h2><p class="intro">Every project is scoped around its features, integrations and delivery milestones. Contact us for a free initial discussion and a project-specific quote.</p><div class="actions"><a class="btn" href="#contact">Request project pricing</a></div></div></section>
 <section class="section" id="about"><div class="wrap split">
   <div><div class="eyebrow">About DARKSTAR</div><h2>Less busywork.<br><span class="gold">More momentum.</span></h2><p class="intro">We focus on useful technology: tools that save time, improve customer experiences and make business operations easier to manage.</p></div>
   <div class="feature">Our approach is practical and transparent: define the goal, build a small working version, test it, then improve it. Project scope, timelines and costs are agreed before work begins.</div>
@@ -80,7 +91,7 @@
   <a class="btn" href="https://wa.me/923374232816?text=Assalam-o-alaikum%2C%20I%20am%20contacting%20DARKSTAR%20about%20a%20project." target="_blank" rel="noopener noreferrer">Chat with DARKSTAR on WhatsApp</a>
 </div></div></section>
 </main>
-<footer><div class="wrap">© <span id="year"></span> DARKSTAR Technology. Owner: Muhammad Shakir. · <a href="/terms/" style="color:#d7ad55">Terms of Service</a></div></footer>
+<footer><div class="wrap">© <span id="year"></span> DARKSTAR Technology. Owner: Muhammad Shakir · Islamabad, Pakistan · <a href="/terms/" style="color:var(--green)">Terms of Service</a></div></footer>
 
 <div class="chatbox" id="chatbox" aria-label="DARKSTAR AI assistant">
   <div class="chathead"><strong>DARKSTAR Assistant</strong><button id="closeChat" aria-label="Close chat">×</button></div>
