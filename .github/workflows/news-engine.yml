@@ -29,7 +29,7 @@ jobs:
       - name: Research, rank and publish one article
         env:
           NEWS_GEMINI_API_KEY: ${{ secrets.NEWS_GEMINI_API_KEY }}
-          GEMINI_MODEL: gemini-2.5-flash
+          GEMINI_MODEL: gemini-3.8-flash
         run: python news-engine/engine.py
       - name: Save changed data through GitHub API
         env:
