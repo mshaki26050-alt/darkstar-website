@@ -30,6 +30,7 @@ jobs:
         env:
           NEWS_GEMINI_API_KEY: ${{ secrets.NEWS_GEMINI_API_KEY }}
           GEMINI_MODEL: gemini-3.8-flash
+          GEMINI_FALLBACK_MODELS: gemini-3.5-flash-lite
         run: python news-engine/engine.py
       - name: Save changed data through GitHub API
         env:
