@@ -147,6 +147,26 @@ body:after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opac
 @media(max-width:900px){.ds-3d-scene{right:-14%;width:78vw;height:680px;opacity:.62}}
 @media(max-width:650px){.ds-3d-scene{right:-24%;bottom:-20px;width:120vw;height:460px;opacity:.66;top:auto}}
 
+
+/* DARKSTAR sci-fi interface: dark graphite, reactor cyan, signal red/green */
+:root{--bg:#071015;--panel:#0d1b22;--panel2:#12252d;--red:#ff465d;--red-dark:#d82f48;--green:#35e0ae;--green-dark:#13a982;--ink:#e8f7f4;--muted:#9ab4b1;--line:rgba(91,225,207,.2);--white:#f4fffd;--shadow:0 18px 55px rgba(0,0,0,.28)}
+body{background:radial-gradient(ellipse at 80% 0%,rgba(0,190,160,.08),transparent 38%),#071015;color:var(--ink)}
+header{background:rgba(5,13,18,.92);border-color:var(--line)}
+.brand{color:#55f4d2;text-shadow:0 0 22px rgba(53,224,174,.35)}
+nav{color:#c4d9d5}nav a:last-child{background:linear-gradient(135deg,#ff465d,#c52c46);box-shadow:0 0 24px rgba(255,70,93,.2)}
+.menu{background:#10232b;color:#e8f7f4;border-color:var(--line)}
+.hero{background:radial-gradient(ellipse at 76% 48%,rgba(0,220,190,.17),transparent 36%),radial-gradient(ellipse at 10% 10%,rgba(255,70,93,.09),transparent 35%),linear-gradient(135deg,#061016,#0a1b22 58%,#071015);color:#f2fffc}
+.hero p{color:#b5cbc7}.eyebrow{color:#5aefc9}.gold{color:#ff6478}
+.btn{box-shadow:0 0 25px rgba(255,70,93,.18)}
+section:not(.hero){color:var(--ink)}
+.card,.service-card,.panel,.stat,.metric,.pricing-card,.feature-card{background:linear-gradient(145deg,rgba(15,34,42,.96),rgba(8,20,27,.98));border-color:var(--line);color:var(--ink);box-shadow:var(--shadow)}
+section p,section .muted,.section-intro{color:#a7bfba}
+input,textarea,select{background:#08171e!important;color:#effffb!important;border-color:var(--line)!important}
+footer{background:#050d12;color:#a9c2bd;border-top:1px solid var(--line)}
+.ds-3d-scene{contain:layout paint;will-change:transform;opacity:.88}
+.ds-3d-scene canvas{max-width:100%;outline:0}
+@media(max-width:650px){.ds-3d-scene{opacity:.42;right:-30%;width:115vw;height:360px;bottom:-12px}.hero{min-height:700px}}
+@media(prefers-reduced-motion:reduce){.ds-3d-scene{display:none!important}}
 </style>
 </head>
 <body>
@@ -283,50 +303,51 @@ body:after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opac
 </script>
 
 <script type="module">
-import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js';
-(()=>{
+(async()=>{
  const canvas=document.getElementById('darkstar3D');if(!canvas)return;
- const scene=new THREE.Scene();scene.fog=new THREE.FogExp2(0x020b0b,.027);
- const camera=new THREE.PerspectiveCamera(37,1,.1,100);camera.position.set(0,.35,13.8);
- const renderer=new THREE.WebGLRenderer({canvas,alpha:true,antialias:true,powerPreference:'high-performance'});
- renderer.setPixelRatio(Math.min(devicePixelRatio||1,2));renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.55;
- const root=new THREE.Group();root.position.set(.45,0,0);scene.add(root);
- scene.add(new THREE.HemisphereLight(0x9efff2,0x071a18,1.8));
- const key=new THREE.PointLight(0x48ffe0,160,30);key.position.set(0,3,5);scene.add(key);
- const rim=new THREE.PointLight(0x00a98d,110,24);rim.position.set(-5,-2,-4);scene.add(rim);
- const warm=new THREE.PointLight(0x8afff2,80,18);warm.position.set(4,1,2);scene.add(warm);
- const cyan=new THREE.MeshStandardMaterial({color:0x70fff0,emissive:0x00e9d0,emissiveIntensity:3.4,metalness:.28,roughness:.16});
- const metal=new THREE.MeshStandardMaterial({color:0x829b98,metalness:.94,roughness:.2});
- const darkMetal=new THREE.MeshStandardMaterial({color:0x152b2a,metalness:.9,roughness:.26});
- const coreGroup=new THREE.Group();coreGroup.position.set(0,.05,0);root.add(coreGroup);
- const core=new THREE.Mesh(new THREE.IcosahedronGeometry(1.12,3),new THREE.MeshPhysicalMaterial({color:0x55fff0,emissive:0x00d9c3,emissiveIntensity:2.7,metalness:.18,roughness:.12,transmission:.18,thickness:1.2,clearcoat:1,clearcoatRoughness:.08}));
- coreGroup.add(core);
- const innerWire=new THREE.Mesh(new THREE.IcosahedronGeometry(1.55,1),new THREE.MeshBasicMaterial({color:0x8ffff4,wireframe:true,transparent:true,opacity:.72}));coreGroup.add(innerWire);
- const cageGeo=new THREE.IcosahedronGeometry(2.05,1),pos=cageGeo.getAttribute('position'),edges=new Set(),pts=[];
- for(let i=0;i<pos.count;i++){const a=new THREE.Vector3().fromBufferAttribute(pos,i);for(let j=i+1;j<pos.count;j++){const b=new THREE.Vector3().fromBufferAttribute(pos,j);if(a.distanceTo(b)<2.35){const k=i+','+j;if(!edges.has(k)){edges.add(k);pts.push(a,b)}}}}
- const rods=new THREE.Group();coreGroup.add(rods);
- for(let i=0;i<pts.length;i+=2){const a=pts[i],b=pts[i+1],d=new THREE.Vector3().subVectors(b,a),m=new THREE.Mesh(new THREE.CylinderGeometry(.027,.027,d.length(),8),metal);m.position.copy(a).add(b).multiplyScalar(.5);m.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),d.normalize());rods.add(m)}
- const nodes=new THREE.Group();coreGroup.add(nodes);
- for(const p of pos.array.length?Array.from({length:pos.count},(_,i)=>new THREE.Vector3().fromBufferAttribute(pos,i)):[]){const n=new THREE.Mesh(new THREE.SphereGeometry(.085,16,16),cyan);n.position.copy(p);nodes.add(n)}
- const ringMat=new THREE.MeshStandardMaterial({color:0x36fbe4,emissive:0x00cbb5,emissiveIntensity:1.5,metalness:.8,roughness:.22});
- const rings=[];
- for(let i=0;i<3;i++){const r=new THREE.Mesh(new THREE.TorusGeometry(2.55+i*.28,.022,10,160),ringMat);r.rotation.set(.8+i*.55,.35+i*.4,.25);coreGroup.add(r);rings.push(r)}
- const halo=new THREE.Mesh(new THREE.SphereGeometry(2.55,48,48),new THREE.MeshBasicMaterial({color:0x00e8cf,transparent:true,opacity:.045,side:THREE.BackSide}));coreGroup.add(halo);
- // Dark geometric cube tunnel, with emissive teal data blocks on ceiling, floor and side walls.
- const cubeGeo=new THREE.BoxGeometry(.19,.19,.19),cubeMat=new THREE.MeshStandardMaterial({color:0x243b38,metalness:.75,roughness:.32});
- const accentMat=new THREE.MeshStandardMaterial({color:0x08d8bf,emissive:0x00ffdb,emissiveIntensity:2.1,metalness:.3,roughness:.2});
- const cubes=new THREE.Group();root.add(cubes);
- let seed=17;const rand=()=>{seed=(seed*16807)%2147483647;return(seed-1)/2147483646};
- for(let side of [-1,1])for(let x=-10;x<=10;x++)for(let z=-2;z>=-18;z+=1.05){if(rand()>.76)continue;const size=.12+rand()*.25;const mat=rand()>.82?accentMat:cubeMat;const c=new THREE.Mesh(cubeGeo,mat);c.scale.set(size/.19,size/.19,size/.19);c.position.set(x*.48,side*3.7,z);c.rotation.set(rand()*.4,rand()*1.4,rand()*.4);cubes.add(c)}
- for(let side of [-1,1])for(let x=-10;x<=10;x++)for(let z=-2;z>=-18;z+=1.05){if(rand()>.82)continue;const size=.12+rand()*.23;const c=new THREE.Mesh(cubeGeo,rand()>.84?accentMat:cubeMat);c.scale.set(size/.19,size/.19,size/.19);c.position.set(side*5.1,x*.42,z);c.rotation.set(rand()*.6,rand(),rand()*.6);cubes.add(c)}
- // Sparse floating luminous data particles.
- const particleGeo=new THREE.BufferGeometry(),particlePositions=[];for(let i=0;i<520;i++)particlePositions.push((rand()-.5)*15,(rand()-.5)*9,-rand()*20);
- particleGeo.setAttribute('position',new THREE.Float32BufferAttribute(particlePositions,3));
- const particles=new THREE.Points(particleGeo,new THREE.PointsMaterial({color:0x6dfff0,size:.025,transparent:true,opacity:.62}));root.add(particles);
- let mx=0,my=0;window.addEventListener('pointermove',e=>{mx=(e.clientX/innerWidth-.5)*.16;my=(e.clientY/innerHeight-.5)*.1},{passive:true});
- const resize=()=>{const w=canvas.clientWidth||700,h=canvas.clientHeight||600;renderer.setSize(w,h,false);camera.aspect=w/h;camera.updateProjectionMatrix()};
- new ResizeObserver(resize).observe(canvas.parentElement);resize();
- const clock=new THREE.Clock();function animate(){requestAnimationFrame(animate);const t=clock.getElapsedTime();core.rotation.y=t*.22;core.rotation.x=Math.sin(t*.25)*.12;innerWire.rotation.y=-t*.12;rods.rotation.y=t*.09;nodes.rotation.y=t*.09;rings.forEach((r,i)=>{r.rotation.z+=.0015*(i%2?1:-1);r.rotation.x+=.0008});cubes.position.z=(t*.18)%1.05;particles.rotation.y=t*.006;root.rotation.y+=(mx-root.rotation.y)*.018;root.rotation.x+=(my-root.rotation.x)*.018;key.intensity=150+Math.sin(t*1.7)*18;renderer.render(scene,camera)}animate();
+ const mobile=matchMedia('(max-width: 760px)').matches;
+ const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ if(reduced){canvas.parentElement.style.display='none';return;}
+ try{
+  const THREE=await import('https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js');
+  const scene=new THREE.Scene();scene.fog=new THREE.FogExp2(0x020b0b,.03);
+  const camera=new THREE.PerspectiveCamera(37,1,.1,100);camera.position.set(0,.35,13.8);
+  const renderer=new THREE.WebGLRenderer({canvas,alpha:true,antialias:!mobile,powerPreference:'low-power',failIfMajorPerformanceCaveat:false});
+  renderer.setPixelRatio(Math.min(devicePixelRatio||1,mobile?1:1.35));
+  renderer.outputColorSpace=THREE.SRGBColorSpace;
+  const root=new THREE.Group();root.position.set(.45,0,0);scene.add(root);
+  scene.add(new THREE.HemisphereLight(0x9efff2,0x071a18,1.7));
+  const key=new THREE.PointLight(0x48ffe0,mobile?95:130,30);key.position.set(0,3,5);scene.add(key);
+  const rim=new THREE.PointLight(0xff465d,mobile?35:65,24);rim.position.set(-5,-2,-4);scene.add(rim);
+  const cyan=new THREE.MeshStandardMaterial({color:0x70fff0,emissive:0x00c9ad,emissiveIntensity:2.2,metalness:.25,roughness:.2});
+  const metal=new THREE.MeshStandardMaterial({color:0x829b98,metalness:.88,roughness:.25});
+  const coreGroup=new THREE.Group();coreGroup.position.set(0,.05,0);root.add(coreGroup);
+  const core=new THREE.Mesh(new THREE.IcosahedronGeometry(1.12,mobile?2:3),new THREE.MeshPhysicalMaterial({color:0x55fff0,emissive:0x00bda9,emissiveIntensity:2,metalness:.18,roughness:.16,clearcoat:.8}));
+  coreGroup.add(core);
+  const wire=new THREE.Mesh(new THREE.IcosahedronGeometry(1.55,1),new THREE.MeshBasicMaterial({color:0x8ffff4,wireframe:true,transparent:true,opacity:.55}));coreGroup.add(wire);
+  const cageGeo=new THREE.IcosahedronGeometry(2.05,1),pos=cageGeo.getAttribute('position'),pts=[];
+  for(let i=0;i<pos.count;i++){const a=new THREE.Vector3().fromBufferAttribute(pos,i);for(let j=i+1;j<pos.count;j++){const b=new THREE.Vector3().fromBufferAttribute(pos,j);if(a.distanceTo(b)<2.35)pts.push(a,b)}}
+  const rods=new THREE.Group();coreGroup.add(rods);
+  for(let i=0;i<pts.length;i+=2){const a=pts[i],b=pts[i+1],d=new THREE.Vector3().subVectors(b,a),m=new THREE.Mesh(new THREE.CylinderGeometry(.024,.024,d.length(),6),metal);m.position.copy(a).add(b).multiplyScalar(.5);m.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),d.normalize());rods.add(m)}
+  const ringMat=new THREE.MeshBasicMaterial({color:0x39f5d5,transparent:true,opacity:.8});
+  const rings=[];for(let i=0;i<3;i++){const r=new THREE.Mesh(new THREE.TorusGeometry(2.55+i*.28,.018,6,mobile?64:100),ringMat);r.rotation.set(.8+i*.55,.35+i*.4,.25);coreGroup.add(r);rings.push(r)}
+  const cubeGeo=new THREE.BoxGeometry(.18,.18,.18),cubeMat=new THREE.MeshBasicMaterial({color:0x23413e}),accent=new THREE.MeshBasicMaterial({color:0x22e8c2});
+  const cubes=new THREE.Group();root.add(cubes);let seed=17;const rand=()=>{seed=(seed*16807)%2147483647;return(seed-1)/2147483646};
+  const stride=mobile?2:1;
+  for(let side of [-1,1])for(let x=-10;x<=10;x+=stride)for(let z=-2;z>=-18;z+=mobile?2.1:1.4){if(rand()>(mobile?.55:.72))continue;const size=.12+rand()*.22,c=new THREE.Mesh(cubeGeo,rand()>.82?accent:cubeMat);c.scale.setScalar(size/.18);c.position.set(x*.48,side*3.7,z);cubes.add(c)}
+  const particleCount=mobile?90:240,particlePositions=[];for(let i=0;i<particleCount;i++)particlePositions.push((rand()-.5)*15,(rand()-.5)*9,-rand()*20);
+  const pg=new THREE.BufferGeometry();pg.setAttribute('position',new THREE.Float32BufferAttribute(particlePositions,3));
+  root.add(new THREE.Points(pg,new THREE.PointsMaterial({color:0x6dfff0,size:mobile?.045:.03,transparent:true,opacity:.55})));
+  let mx=0,my=0;window.addEventListener('pointermove',e=>{mx=(e.clientX/innerWidth-.5)*.12;my=(e.clientY/innerHeight-.5)*.07},{passive:true});
+  const resize=()=>{const w=Math.max(1,canvas.clientWidth),h=Math.max(1,canvas.clientHeight);renderer.setSize(w,h,false);camera.aspect=w/h;camera.updateProjectionMatrix()};
+  const ro=new ResizeObserver(resize);ro.observe(canvas.parentElement);resize();
+  let visible=true,raf=0,last=0;const io=new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;if(visible&&!document.hidden&&!raf)raf=requestAnimationFrame(animate)});io.observe(canvas);
+  const clock=new THREE.Clock();
+  function animate(now){raf=0;if(!visible||document.hidden)return;if(now-last<(mobile?40:30)){raf=requestAnimationFrame(animate);return}last=now;const t=clock.getElapsedTime();core.rotation.y=t*.2;core.rotation.x=Math.sin(t*.22)*.1;wire.rotation.y=-t*.11;rods.rotation.y=t*.07;rings.forEach((r,i)=>{r.rotation.z+=.001*(i%2?1:-1)});cubes.position.z=(t*.12)%1.4;root.rotation.y+=(mx-root.rotation.y)*.015;root.rotation.x+=(my-root.rotation.x)*.015;key.intensity=(mobile?90:125)+Math.sin(t*1.5)*12;renderer.render(scene,camera);raf=requestAnimationFrame(animate)}
+  document.addEventListener('visibilitychange',()=>{if(document.hidden){if(raf)cancelAnimationFrame(raf);raf=0}else if(visible&&!raf)raf=requestAnimationFrame(animate)});
+  raf=requestAnimationFrame(animate);
+  window.addEventListener('pagehide',()=>{if(raf)cancelAnimationFrame(raf);ro.disconnect();io.disconnect();renderer.dispose()},{once:true});
+ }catch(err){console.warn('DARKSTAR 3D visual disabled; site remains available.',err);canvas.parentElement.style.display='none'}
 })();
 </script>
 
