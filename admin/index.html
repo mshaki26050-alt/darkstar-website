@@ -45,6 +45,7 @@
  <section class="section" id="marketing"><div class="sectionhead"><div><div class="eyebrow">ENGINE 03</div><h2>Marketing & Traffic Analytics</h2><p>Views, visitors, engagement, sessions and campaign performance.</p></div><span class="tag">ANALYTICS CONNECTION REQUIRED</span></div>
   <div class="cards"><div class="stat"><span>Total views</span><strong>—</strong><small>All connected channels</small></div><div class="stat"><span>Unique visitors</span><strong>—</strong><small>Deduplicated users</small></div><div class="stat"><span>Average time on website</span><strong>—</strong><small>Engagement duration</small></div><div class="stat"><span>Daily traffic</span><strong>—</strong><small>Visitors per day</small></div><div class="stat"><span>Leads generated</span><strong>—</strong><small>Forms, messages and enquiries</small></div><div class="stat"><span>Campaign conversions</span><strong>—</strong><small>Leads / sales attributed</small></div></div>
   <div class="twocol" style="margin-top:14px"><div class="panel"><h3>Traffic by channel</h3><div class="barrow"><div class="barlabel"><span>Website / SEO</span><span>—</span></div><div class="bar"><i></i></div></div><div class="barrow"><div class="barlabel"><span>Facebook / Instagram</span><span>—</span></div><div class="bar"><i></i></div></div><div class="barrow"><div class="barlabel"><span>YouTube / TikTok</span><span>—</span></div><div class="bar"><i></i></div></div><div class="barrow"><div class="barlabel"><span>LinkedIn / Direct</span><span>—</span></div><div class="bar"><i></i></div></div></div><div class="panel"><h3>Engagement metrics</h3><div class="empty">Connect Google Analytics / Search Console and social insights to populate engagement, returning visitors and source reports.</div></div></div>
+  <div class="panel" style="margin-top:14px"><div class="sectionhead"><div><h3 style="margin:0 0 5px">Daily Traffic Campaigns</h3><p>Two independent organic campaigns. Content pack is prepared daily; publishing and visitor analytics integrations are separate next steps.</p></div><span class="tag" id="trafficPackStatus">CHECKING…</span></div><div class="cards"><div class="stat"><span>Global News posts ready</span><strong id="trafficGlobalCount">—</strong><small>AI, technology and trading readers</small></div><div class="stat"><span>US Business post</span><strong id="trafficUsTopic" style="font-size:15px">Loading…</strong><small>Shops, hotels, schools and services</small></div></div><p id="trafficPackTime" style="font-size:11px;color:#999;margin:14px 0">Loading daily content pack…</p><div style="display:flex;gap:9px;flex-wrap:wrap"><a href="/campaigns/global-news/" target="_blank" rel="noopener noreferrer" style="border:1px solid #554321;color:#d8b15e;border-radius:8px;padding:8px 11px;font-size:12px">Global campaign page ↗</a><a href="/campaigns/us-business/" target="_blank" rel="noopener noreferrer" style="border:1px solid #554321;color:#d8b15e;border-radius:8px;padding:8px 11px;font-size:12px">US business page ↗</a><a href="https://github.com/mshaki26050-alt/darkstar-website/actions/workflows/traffic-engine.yml" target="_blank" rel="noopener noreferrer" style="border:1px solid #554321;color:#d8b15e;border-radius:8px;padding:8px 11px;font-size:12px">Run Traffic Engine ↗</a></div><p style="font-size:10px;color:#777;margin-bottom:0">Traffic counts remain unavailable until a real analytics provider is connected. This panel never substitutes generated content counts for visitors.</p></div>
  </section>
  <section class="section" id="news">
   <div class="sectionhead"><div><div class="eyebrow">ENGINE 04</div><h2>Global News Engine</h2><p>Live article archive and GitHub Actions automation monitoring.</p></div><div style="display:flex;gap:8px;flex-wrap:wrap"><span class="tag" id="newsConnection">CONNECTING…</span><button id="newsRefresh" type="button" style="background:#211b10;color:#f0d28b;border:1px solid #d8b15e;border-radius:8px;padding:8px 12px;cursor:pointer">Refresh data ↻</button><a href="https://github.com/mshaki26050-alt/darkstar-website/actions/workflows/news-engine.yml" target="_blank" rel="noopener noreferrer" style="border:1px solid #554321;color:#d8b15e;border-radius:8px;padding:8px 12px;font-size:12px">Run / manage workflow ↗</a></div></div>
@@ -235,6 +236,23 @@ automationEl('automationRows')?.addEventListener('click',async event=>{
  }catch(error){automationEl('automationMessage').textContent=error.message;button.disabled=false;button.textContent='Run now';}
 });
 
+async function loadTrafficCampaigns(){
+ const status=automationEl('trafficPackStatus');
+ try{
+  const response=await fetch('/traffic/daily-pack.json?ts='+Date.now(),{cache:'no-store'});
+  if(!response.ok)throw new Error('Campaign pack not published yet');
+  const data=await response.json();
+  const globalPosts=data?.campaigns?.global_news?.article_posts||[];
+  automationEl('trafficGlobalCount').textContent=String(globalPosts.length);
+  automationEl('trafficUsTopic').textContent=data?.campaigns?.us_business?.daily_topic||'—';
+  automationEl('trafficPackTime').textContent='Content generated: '+newsDate(data.generated_at)+' · '+(data.status==='content_ready_not_auto_published'?'Ready for review; not auto-posted':'Status: '+(data.status||'unknown'));
+  status.textContent='● CONTENT READY';
+ }catch(error){
+  status.textContent='WAITING FOR FIRST RUN';
+  automationEl('trafficPackTime').textContent=error.message+'. Use the Run Traffic Engine link after deployment.';
+ }
+}
+loadTrafficCampaigns();
 newsEl('newsRefresh')?.addEventListener('click',loadNewsDashboard);
 // Keep the admin dashboard synchronized without manual refresh.
 loadNewsDashboard();
