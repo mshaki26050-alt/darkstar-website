@@ -283,7 +283,11 @@ body:after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opac
 </script>
 
 <script type="module">
-import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js';
+// Keep low-memory phones from downloading or running the heavy 3D scene.
+if (window.matchMedia('(max-width: 760px)').matches || !('WebGLRenderingContext' in window)) {
+ const scene=document.querySelector('.ds-3d-scene');if(scene)scene.style.display='none';
+} else {
+ const THREE = await import('https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js');
 (()=>{
  const canvas=document.getElementById('darkstar3D');if(!canvas)return;
  const scene=new THREE.Scene();scene.fog=new THREE.FogExp2(0x020b0b,.027);
@@ -328,6 +332,6 @@ import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.m
  new ResizeObserver(resize).observe(canvas.parentElement);resize();
  const clock=new THREE.Clock();function animate(){requestAnimationFrame(animate);const t=clock.getElapsedTime();core.rotation.y=t*.22;core.rotation.x=Math.sin(t*.25)*.12;innerWire.rotation.y=-t*.12;rods.rotation.y=t*.09;nodes.rotation.y=t*.09;rings.forEach((r,i)=>{r.rotation.z+=.0015*(i%2?1:-1);r.rotation.x+=.0008});cubes.position.z=(t*.18)%1.05;particles.rotation.y=t*.006;root.rotation.y+=(mx-root.rotation.y)*.018;root.rotation.x+=(my-root.rotation.x)*.018;key.intensity=150+Math.sin(t*1.7)*18;renderer.render(scene,camera)}animate();
 })();
+}
 </script>
-
 </body></html>
