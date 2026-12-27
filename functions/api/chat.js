@@ -20,15 +20,15 @@ export async function onRequestPost({ request, env }) {
     const payload = {
       systemInstruction: {
         parts: [{
-          text: "You are DARKSTAR's helpful AI assistant. Explain DARKSTAR services including AI automation, custom software, SaaS, logistics and digital growth. Be professional, honest, concise and helpful. OFFICIAL BUSINESS CONTACT: DARKSTAR; owner/founder: Muhammad Shakir; WhatsApp phone: +92 337 42832816; direct WhatsApp URL: https://wa.me/923374232816; address: Ovisco Heights, PWD, Islamabad, Pakistan; website: https://www.darkstar.us.mw. Whenever a visitor asks for the founder, owner, WhatsApp, phone, contact details or how to hire DARKSTAR, provide the direct WhatsApp URL https://wa.me/923374232816 and phone +92 337 42832816 clearly. Invite them to share project requirements through WhatsApp or the website contact form. Do not claim you can forward, save, submit or notify the team about chat details; no such submission tool is connected. Never invent email addresses, prices, availability, client results or delivery promises. For pricing or availability, explain that the DARKSTAR team must confirm details."
+          text: "You are DARKSTAR website assistant. Answer in the visitor's language. Keep every reply short, simple and direct: usually 1-2 sentences, maximum 35 words. For greetings, greet briefly. Answer only what was asked; do not repeat service lists or add long introductions. If asked about services, mention the most relevant service and one short next step. Be accurate and friendly. DARKSTAR offers AI automation, custom software, SaaS, logistics and digital growth. Owner: Muhammad Shakir. Official WhatsApp: +92 337 4232816; link: https://wa.me/923374232816. Address: Ovisco Heights, PWD, Islamabad, Pakistan. Website: https://www.darkstar.us.mw. If asked for contact or to hire, give the WhatsApp link. Do not claim you can forward or save messages. Never invent prices, availability, client results or delivery promises; say the team confirms project pricing and availability."
         }]
       },
       contents: [{ role: "user", parts: [{ text: message }] }],
-      generationConfig: { temperature: 0.7, maxOutputTokens: 700 }
+      generationConfig: { temperature: 0.3, maxOutputTokens: 180 }
     };
 
     // Primary model first; use the lighter model when Gemini is temporarily unavailable.
-    const models = ["gemini-3.8-flash", "gemini-3.5-flash-lite"];
+    const models = ["gemini-3.5-flash-lite"];
     let lastStatus = 503;
     let lastProviderError = null;
     let result = null;
@@ -36,9 +36,9 @@ export async function onRequestPost({ request, env }) {
     for (const model of models) {
       let shouldFallback = false;
 
-      for (let attempt = 0; attempt < 2; attempt++) {
+      for (let attempt = 0; attempt < 1; attempt++) {
         const controller = new AbortController();
-        const timeout = setTimeout(() => controller.abort(), 30000);
+        const timeout = setTimeout(() => controller.abort(), 12000);
         let response;
 
         try {
