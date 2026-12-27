@@ -19,7 +19,7 @@
   <div class="navlabel">COMMAND</div><a class="active" href="#overview"><span class="ico">◈</span>Overview</a>
   <div class="navlabel">BUSINESS ENGINES</div>
   <a href="#trading"><span class="ico">↗</span>Trading Engine</a><a href="#saas"><span class="ico">▦</span>SaaS Portfolio</a><a href="#marketing"><span class="ico">◉</span>Marketing Analytics</a><a href="#news"><span class="ico">▤</span>News & Research</a><a href="#agency"><span class="ico">⌘</span>Web Agency CRM</a><a href="#logistics"><span class="ico">▣</span>Logistics Tracking</a><a href="#affiliate"><span class="ico">◇</span>Affiliate Engine</a>
-  <div class="navlabel">COMPANY</div><a href="#finance"><span class="ico">＄</span>Finance & Valuation</a><a href="#operations"><span class="ico">⚙</span>Operations & Health</a><a href="#integrations"><span class="ico">⇄</span>Integrations</a>
+  <div class="navlabel">COMPANY</div><a href="#automation"><span class="ico">▶</span>Automation Control</a><a href="#finance"><span class="ico">＄</span>Finance & Valuation</a><a href="#operations"><span class="ico">⚙</span>Operations & Health</a><a href="#integrations"><span class="ico">⇄</span>Integrations</a>
  </nav>
  <div class="sidefoot">DARKSTAR INTERNAL CONSOLE<br>Dashboard UI • Data connections pending</div>
 </aside>
@@ -94,6 +94,17 @@
  </section>
  <section class="section" id="operations"><div class="sectionhead"><div><div class="eyebrow">ENGINE 09</div><h2>Operations, Security & Reliability</h2><p>Monitor automation runs, failures, uptime, backups, access and incidents.</p></div><span class="tag">MONITORING NOT CONNECTED</span></div>
   <div class="cards"><div class="stat"><span>Automation workflows</span><strong>—</strong><small>Active / paused</small></div><div class="stat"><span>Successful runs</span><strong>—</strong><small>Today / 30 days</small></div><div class="stat"><span>Failed runs</span><strong>—</strong><small>Needs attention</small></div><div class="stat"><span>Website uptime</span><strong>—</strong><small>Availability monitoring</small></div><div class="stat"><span>Open incidents</span><strong>—</strong><small>Errors and client tickets</small></div><div class="stat"><span>Last backup</span><strong>—</strong><small>Database and configuration</small></div></div>
+ </section>
+ <section class="section" id="automation"><div class="sectionhead"><div><div class="eyebrow">CONTROL LAYER</div><h2>GitHub Automation Control</h2><p>Securely view workflows and manually start approved automations.</p></div><span class="tag" id="automationStatus">ACCESS KEY REQUIRED</span></div>
+  <div class="panel">
+   <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:end">
+    <label style="display:grid;gap:7px;flex:1;min-width:220px;color:#aaa;font-size:11px">Dashboard automation key<input id="automationKey" type="password" autocomplete="off" placeholder="Enter your dashboard access key" style="width:100%;background:#090909;color:#f4f1e9;border:1px solid #393939;border-radius:8px;padding:11px;font:inherit"></label>
+    <button id="automationConnect" type="button" style="background:#211b10;color:#f0d28b;border:1px solid #d8b15e;border-radius:8px;padding:11px 14px;cursor:pointer">Connect</button>
+    <button id="automationRefresh" type="button" style="background:#171717;color:#ddd;border:1px solid #444;border-radius:8px;padding:11px 14px;cursor:pointer" disabled>Refresh workflows</button>
+   </div>
+   <p id="automationMessage" style="color:#999;font-size:11px;margin:13px 0 0">Key is used only in this page's memory and sent to the protected server API. It is not saved in this dashboard or GitHub source.</p>
+   <div class="tablewrap" style="margin-top:16px"><table style="min-width:520px"><thead><tr><th>Workflow</th><th>State</th><th>Latest run</th><th>Action</th></tr></thead><tbody id="automationRows"><tr><td colspan="4" class="empty">Connect with your dashboard key to load workflows.</td></tr></tbody></table></div>
+  </div>
  </section>
  <section class="section" id="integrations"><div class="sectionhead"><div><div class="eyebrow">DATA LAYER</div><h2>Integrations & Data Sources</h2><p>Connect each engine through secure server-side APIs and controlled data sync.</p></div><span class="tag">CONNECTION CHECKLIST</span></div>
   <div class="panel"><div class="tablewrap"><table><thead><tr><th>System</th><th>Purpose</th><th>Connection state</th><th>Next step</th></tr></thead><tbody>
@@ -173,6 +184,57 @@ async function loadNewsDashboard(){
  if(badge)badge.textContent=connected===2?'● LIVE DATA CONNECTED':connected===1?'● PARTIAL CONNECTION':'● CONNECTION ERROR';
  newsEl('newsDataNote').textContent='Last refreshed: '+new Date().toLocaleTimeString()+' · Public article data and GitHub Actions metadata only; no secrets are requested or displayed.';
 }
+
+/* Secure GitHub Actions control: key remains in memory only. */
+let automationKey='';
+const automationEl=id=>document.getElementById(id);
+const automationEsc=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+async function loadAutomationWorkflows(){
+ const status=automationEl('automationStatus'),msg=automationEl('automationMessage'),rows=automationEl('automationRows');
+ if(!automationKey){status.textContent='ACCESS KEY REQUIRED';return;}
+ status.textContent='CONNECTING…';msg.textContent='Contacting secure automation API…';
+ try{
+  const response=await fetch('/api/automation',{headers:{'Authorization':'Bearer '+automationKey,'Accept':'application/json'},cache:'no-store'});
+  const data=await response.json();
+  if(!response.ok)throw new Error(data.error||'Connection failed (HTTP '+response.status+').');
+  const workflows=Array.isArray(data.workflows)?data.workflows:[];
+  rows.innerHTML=workflows.map(w=>{
+   const latest=Array.isArray(w.runs)&&w.runs.length?w.runs[0]:null;
+   const last=latest?(latest.conclusion||latest.status||'—')+' · '+newsDate(latest.created_at):'No runs yet';
+   const action=w.state==='active'?'<button type="button" data-run-workflow="'+Number(w.id)+'" style="background:#211b10;color:#f0d28b;border:1px solid #8d713b;border-radius:7px;padding:7px 10px;cursor:pointer">Run now</button>':'<span style="color:#777">Disabled</span>';
+   return '<tr><td>'+automationEsc(w.name||w.path||'Workflow')+'</td><td>'+automationEsc(w.state||'unknown')+'</td><td>'+automationEsc(last)+'</td><td>'+action+'</td></tr>';
+  }).join('')||'<tr><td colspan="4" class="empty">No workflows found.</td></tr>';
+  status.textContent='● CONNECTED · '+workflows.length+' WORKFLOWS';
+  msg.textContent='Connected securely. Select “Run now” only when you want to start a workflow.';
+  automationEl('automationRefresh').disabled=false;
+ }catch(error){
+  status.textContent='CONNECTION ERROR';msg.textContent=error.message;
+  rows.innerHTML='<tr><td colspan="4" class="empty">Could not load workflows. Check the key and Cloudflare secrets.</td></tr>';
+  automationEl('automationRefresh').disabled=false;
+ }
+}
+automationEl('automationConnect')?.addEventListener('click',()=>{
+ const entered=automationEl('automationKey').value.trim();
+ if(!entered){automationEl('automationMessage').textContent='Please enter the dashboard automation key.';return;}
+ automationKey=entered;
+ loadAutomationWorkflows();
+});
+automationEl('automationRefresh')?.addEventListener('click',loadAutomationWorkflows);
+automationEl('automationRows')?.addEventListener('click',async event=>{
+ const button=event.target.closest('button[data-run-workflow]');
+ if(!button||!automationKey)return;
+ const workflowId=Number(button.dataset.runWorkflow);
+ if(!Number.isInteger(workflowId)||!confirm('Start this GitHub Actions workflow now?'))return;
+ button.disabled=true;button.textContent='Starting…';
+ try{
+  const response=await fetch('/api/automation',{method:'POST',headers:{'Authorization':'Bearer '+automationKey,'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({action:'dispatch',workflow_id:workflowId})});
+  const data=await response.json();
+  if(!response.ok)throw new Error(data.error||'Could not start workflow.');
+  automationEl('automationMessage').textContent='Run accepted: '+(data.workflow||'workflow')+'. Refresh in a few seconds to see its status.';
+  button.textContent='Accepted';
+ }catch(error){automationEl('automationMessage').textContent=error.message;button.disabled=false;button.textContent='Run now';}
+});
+
 newsEl('newsRefresh')?.addEventListener('click',loadNewsDashboard);
 // Keep the admin dashboard synchronized without manual refresh.
 loadNewsDashboard();
