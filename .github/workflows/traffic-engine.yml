@@ -1,6 +1,12 @@
 name: DARKSTAR Daily Traffic Engine
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - 'traffic-engine/**'
+      - 'news/articles.json'
+      - '.github/workflows/traffic-engine.yml'
   schedule:
     # 08:15 Pakistan time (UTC+5)
     - cron: "15 3 * * *"
