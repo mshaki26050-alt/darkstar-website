@@ -1,29 +1,101 @@
 {
-  "updated_at": "2026-12-28T19:41:34.138255+00:00",
+  "updated_at": "2026-12-28T23:32:25.610399+00:00",
   "candidates": [
     {
-      "category": "Business",
+      "category": "Politics",
       "region": "World",
-      "title": "London has had biggest exodus of residents among global capitals, says OECD - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbEFoVmgtcDFqd21oMTVaOFpXXzE4STZEelR1RzhzaG9WWnF6cFc0SU1zbHl2R3hFcllyNC16bDVxZEVYU3UxRWd1cnh3MWlJcklqRFctTFFPNWFTTnpNOXVOSE5GWGFvMkpTc1I3ZzV5cVBGTVAxbU1GNFZrUFBYbnlnaGVWY0NPOF9mMUk0aEpYTDRuZWJ5cA?oc=5",
-      "published": "Mon, 28 Dec 2026 13:14:00 GMT",
+      "title": "Gunmen kill at least 21 in Nigeria’s northwest ahead of election rally - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUHQ4NTRMNW5xcU1jYllPZVpHRzVIN0lFSTEwVzQzMUdnRjlXZi1DcFRBcDBmSFNlSFg2RXdhMkRDcHEtQUkwTC04dWdPNkhYWG9HRDFyWnliX1J0dDJGdHdWYk14emJXOEpwR3EwZnFKZk5BbFJ1b3JjaDVFZWVuczZwb0Y0TjFCNURCYXgxVFF3a3BSZmI3S3F0aUdoT1otN1RsZWlsTmdKMjFqeU9YWdIBtgFBVV95cUxOQTZnbmE2MElzWkJoTzVJVEdHNlBxRDduc3ZMUjBuN2ZqNnpjam16SWtuWFlYZDJyaUVWME14MkpSZ1d3OXZZdWZ3RXp6N2ZGdDBqcGVSY3JJc214ZkpQUWRIdHh4TEhldnJBaE5kemFiWG5SY0ZFbG5UbXp3SGVONGVOelpsMm9hd1p1aXpLOFcwZ1dBa2VNcFVRQXRBTWFjNDNQUVM4eXBDdEloRmpuak1vWW9TUQ?oc=5",
+      "published": "Mon, 28 Dec 2026 23:04:35 GMT",
+      "source": "Al Jazeera"
+    },
+    {
+      "category": "Politics",
+      "region": "World",
+      "title": "US strike on Cuba bypasses international rule of law, say MPs - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4yYWh5YlV6czBvVGpzNGtHTnhyYnBZWkFtcm11N2IxcUM3amxYSFowbFBEZXBxdEpGMFd0YndfNzB3VHpaS3JBaG5Wa1JkSnFwYlF0Nmw4MWd6Y00?oc=5",
+      "published": "Mon, 28 Dec 2026 21:49:34 GMT",
+      "source": "BBC"
+    },
+    {
+      "category": "Politics",
+      "region": "World",
+      "title": "Cuban president Diaz-Canel says US government seeking to \"exterminate\" Cuba - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSEVDYWpnQm16bEcwOUxvMGpZYjFYam44UkMtUC1qa05XNkdKeTRaOTRzelRUTDlIMW9kTlYwX2dVZURKdzZ1N2Y4M0w0SzZNZHhJUnhvcVhlR0thaC1qalp2ZVNland6S0xpNEtsNzZwV2JoRzNpS1Rxakg5N05Na1pteFFYSTBVUk9Ibjl0aWoweHhkVlVSV2k4b3ZPaFpvN3JBMWdCTHg3NmFJVEItYXNSUk1PLWR3WjJUcU1B?oc=5",
+      "published": "Mon, 28 Dec 2026 21:00:10 GMT",
+      "source": "Reuters"
+    },
+    {
+      "category": "Science",
+      "region": "World",
+      "title": "A solar eclipse, a giant asteroid and rover moon landings: 2027 promises another big year in space - PBS",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObTNQVmtmQzdKbUJ0NWxOclFMSUg3MnFBamtIS2N5U1ZPSFZhYUVNOE5sU1lDZFFnNmM0ZUJTWEJrbFN1cXBTbzB0ZTdQeW9WYTlKRTh1OWtzX1NJOTM3S3ZHd1F1MDZGeV9fQ3p3aVlTeTlkRUlSNTBNdHZlLVd6dXBQTDF0WG9DNEctZWVLTmtCWVZ0cE54VUdTeWJCZlF2NlBtQzRkbnpiUkhibHpNYnJtem9QMm1vZm9RNDIzbjZQLUd1d1RveGs4dExlZw?oc=5",
+      "published": "Mon, 28 Dec 2026 20:59:03 GMT",
+      "source": "PBS"
+    },
+    {
+      "category": "Politics",
+      "region": "World",
+      "title": "Radomir Saicic wins Serbia's presidential election, early official tally confirms - PBS",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOU2lQRDR0MU42cGY0UGp4N2FFaWJYTXNjbVRmak5GQ3NrUlVQMlA1ZWRwZWZZOGE2SjVNMnpHU0xjNkQxelJ1VDBNb0V4NHJaTExtRHhuaXBNT09kNW5yM1hJUThxZVlpZXRNRWFPWllsN3l4TGhvZmNPS1Q4MEJUYzhOaXZranhUT1l3RFB2Z2NqUEJUYlV5S3FTZ2tsOXRsa3gyUTNpOHU4ZU1EaHRFNUQ2VjY?oc=5",
+      "published": "Mon, 28 Dec 2026 20:36:21 GMT",
+      "source": "PBS"
+    },
+    {
+      "category": "Politics",
+      "region": "World",
+      "title": "'It's bombs, not thunder': Cubans at home and abroad react to US attack - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9lMlpfQXV2MXRROEpfVHhfWlpWQ1M3WlJrVk8tVFVGeDlXQm1LVnFRU1pRa3UwT3huTlpfZjZKNVluYUJKZmNDZU1Kd1l6bzhkZmRiQTVCNDlEWTQ?oc=5",
+      "published": "Mon, 28 Dec 2026 20:14:24 GMT",
+      "source": "BBC"
+    },
+    {
+      "category": "Climate",
+      "region": "World",
+      "title": "Storm Slamming US Northeast Upends Travel, Knocks Out Power - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWjNHZUFNejVCM19TSnN2MDIxTG5mSWQ1SmNSWG1ZTVQ4ZDZaYzlPNDdjaWlxeGZLSnVOZDg3VTd3ZEk5LVExR3dFVGxCenlWSVEwTzlBaG5yNHA1UkFHQ3ZNSGp2aW9ueHhmaHlKUENER29WYVlvQldhVkF1WEFiUXpFazE0WmszOWRtbC02Tm5aUjg1M3dYams4Y01UVVFxZ2g3ZGFqTEdRazNvRVlvRVRKTQ?oc=5",
+      "published": "Mon, 28 Dec 2026 20:13:10 GMT",
+      "source": "Bloomberg.com"
+    },
+    {
+      "category": "Politics",
+      "region": "World",
+      "title": "Parliament’s rules on lobbying and second jobs still fail ‘sniff test’, says top Labour MP - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQkd6V0JyZmlVWXpJTW1fQVpXTjYzdzFRY1ZrU1c5VGNKWTR4TG1mOVRES0FqSmFzZ2tKWjJYSDE4OWZ2aFY0SmVrR3lnQXZIbk9Nak5oV0tHbDZja3FmbHRoTVF5Q2pMSDBWSVB6aDdzNVdoaWhkMURyTW9SZWhFNmJUM0pZSWgxeGRqaGRBU1cwWDNvMENPWXVvRWgwSnIxeS1aQUZnaGs1bHd4NVZzZmNKOTc4TExTYWZ0aXpSM2hxWU9mVGdNSi00OFRaRHhx?oc=5",
+      "published": "Mon, 28 Dec 2026 20:01:00 GMT",
       "source": "The Guardian"
     },
     {
-      "category": "Business",
+      "category": "Climate",
       "region": "World",
-      "title": "‘It never ended’: former imperial powers accused of perpetuating colonialism - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPa19tYkR6STA4NFpzREdvSjBtN1BPVGx2a3FPRTRNc2hLOGNmRERwOFcxZDJOeE5IYmw1S0xfeVdaN0ZIbUxvb0k2T3NtYk1GRXY2Q0JFalQzaEhpcXBIN2psaklBcVdhUXVaSk1zSVVoV1JpaklsdVl1cDNDb1M4TFJLZWZPSWpzdkV3YTgtU0ZYS2N3dTdTSUVSeE5aalZOYmc?oc=5",
-      "published": "Mon, 28 Dec 2026 13:02:00 GMT",
+      "title": "Reader donations pass £600,000 at halfway point of Guardian charity appeal - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbGcxdTlMSndyMmdTcV83ay1YSmZkdllVbm05d0hGTHdYRWFVVDl4NlRmZVpPbGFhM0N2Tlp4NDZrdktUUS02UFFQMTd1TFJweGNOWDc4TWNCZGxXc1MxUUNDZzVJZzMwNHoxYVREeEVQck02RlRKNTFodXZOdVBlQWxvQURwRmYyVzh2aXY5RjlQZw?oc=5",
+      "published": "Mon, 28 Dec 2026 19:53:00 GMT",
       "source": "The Guardian"
     },
     {
       "category": "Politics",
       "region": "World",
-      "title": "Steel industry calls on UK government for £2.5bn promised investment - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPV0NJbkRVRVpTSzU2SDZraFVwcXBRQm5lcVZ3Yzh1UVpLU2RrWFpxWWhVUVdhMkVmMWFfNGdFcnQwQjRVSk13aXlWZEZLc1NlMGM5ZzdpUTBvRFVTOFR6eGExNlV4TExYZmhkVldpR25FSFdfZVgzOENuRldHS1dmanlGSDEzTW1FOXo3RXV3eDBoLXVydG9IeEpB?oc=5",
-      "published": "Mon, 28 Dec 2026 18:50:00 GMT",
-      "source": "The Guardian"
+      "title": "Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history - NPR",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE92T3lkZWV1Qm8wTGdUQkNENHJfSDJvd01IdTg2dTg2OV9WQWZvLWhkWm5USDJWSUJPNDhvWVZjMHRsTlFWUVAtVXB5T09RRTRZZzctb2ZFTDN1eXVMVUtkV3JMS0xkem1Cd05aSWstOUdxVWE1dTl4NW9OMA?oc=5",
+      "published": "Mon, 28 Dec 2026 19:34:09 GMT",
+      "source": "NPR"
+    },
+    {
+      "category": "Politics",
+      "region": "UK",
+      "title": "Macron and UN say US strikes on Cuba violated international law - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oMXF4SVFzTFZFamkxa0RfbEtkLVhvZWpzQnFFMkJFcjV5M1BsU2pCdENUdWV5NHVzMm5iT2w4T2UyWHpwSFVRazlQRmI0dWFBbGhXSEw5anJ0M1U?oc=5",
+      "published": "Mon, 28 Dec 2026 23:25:26 GMT",
+      "source": "BBC"
+    },
+    {
+      "category": "Politics",
+      "region": "World",
+      "title": "Serbia: Student List's Radomir Saicic declares victory in presidential election - DW.com",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZmlmeVJiNzkzZnpfcVhYa3Y3cVBvXzd0U1ZpUkR4eTBxU2thdXJObHVkMmo4cGQyUHczUEROazViUDVFRjRUVlFkLTFUTDkzcEc1TVEwWHlpcXFaSnRJM2JuSE9oT0dGeVpSV2JMTHlDNk1LdHVhTlVNbXV6SlBBMHQtQnVTR0ItanlIbDl6UGpybEFvZHY4bGJPSkt2SDRl0gGgAUFVX3lxTE1nVGR5a0FRMmlYdVZIX2xlcVBJbWs1bW5IM2NuZFducXR0ZU1wYXdUbDc4U1lRZDZCXy16ZmRHdTZpU3gwd0ZCZGpfV01ZbWI2NTJXN2NiWVFWaEdValB3LXdPWUVCVTFodXh0dnM1dkh0MF9ydkpORXpnMEllb0FZYmEybEtfRmlUb0hwNGtUMllsbzYzNTJ5RkJmX0I4UUY?oc=5",
+      "published": "Mon, 28 Dec 2026 19:20:04 GMT",
+      "source": "DW.com"
     },
     {
       "category": "Politics",
@@ -35,19 +107,11 @@
     },
     {
       "category": "Politics",
-      "region": "World",
-      "title": "Thailand’s Supreme Court suspends 25 senators in alleged vote-rigging case - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcjlWNTdJd0RzbjY0eTBSR2tJdDZaSUhWdnRDalI1eUxmRm1NRFZDcVhfcWRXYkM4Zzc1T0RhcjZhQ0NjdU03cFlCOUNJbjVlNWg1cS16bTR5UnBsRE9Hblp2UnltcUFOQWNsaEludzNhTXN0Mzl4VlhsY0RpTXdHRTRKTWd5Y0pudnZlTXZNMUVobVVPbmJjaGozWHg3aHFCRERsR1hsV0NUaE5MX2V4OUpTV25yd9IBuwFBVV95cUxQNnZYVVhCT19Ec3FEbDR5T2JSZmdlZ3ZyWHFiWEFsMTNPdVF0TVJpNTNGRmRNOVhhSkt3OTFBUnJnNS0xVlNqZWx0UlpNVllHQVZPUmRtMGV3NzJSSlhDdGJpaGJKdEtoV3Eyc3owakxhNkEyVldleG5JWkU1bTF4Y1BRczBlcHBidW5FMHVfcE1XajE4bGFYWTF2RU9EeWFXd0VIQ28yRDRzZE1OOW04ZVphNG1IMV9qOF9V?oc=5",
-      "published": "Mon, 28 Dec 2026 18:43:56 GMT",
+      "region": "Pakistan",
+      "title": "Why did Trump strike Cuba now? - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5sWDVodDJYUVNsQ0dWVXpzU2g5UF9ZOTl2UmJ1SXNPWHQ2N3MzdFNERjM1dXpEM1plcU1vUkQtamJJQk9zUUszOHQ5Y2M1NFpMdTdnd21vRlVrWW1nSzMtMzZMcTdRVzFLaFV1RjhscVRIcVFfNXFfV0Fub9IBgAFBVV95cUxPajNPa3RnZkQzOU96WU45STlNbDM3MGM3TFBOMnFqSkhkcEY1S29XdEdpYnRmT2wwZUZMeHNGcUl6a29xc0hkT1owTTRURWRTUDVDTkJRZ1FDVWlLOFNnWDhIb2hfWXFVZ0lEWThwcHBPT3FOV2tmOE9GLXJYX2MxZg?oc=5",
+      "published": "Mon, 28 Dec 2026 22:40:28 GMT",
       "source": "Al Jazeera"
-    },
-    {
-      "category": "Politics",
-      "region": "World",
-      "title": "Cuban president Diaz-Canel says US government seeking to \"exterminate\" Cuba - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSEVDYWpnQm16bEcwOUxvMGpZYjFYam44UkMtUC1qa05XNkdKeTRaOTRzelRUTDlIMW9kTlYwX2dVZURKdzZ1N2Y4M0w0SzZNZHhJUnhvcVhlR0thaC1qalp2ZVNland6S0xpNEtsNzZwV2JoRzNpS1Rxakg5N05Na1pteFFYSTBVUk9Ibjl0aWoweHhkVlVSV2k4b3ZPaFpvN3JBMWdCTHg3NmFJVEItYXNSUk1PLWR3WjJUcU1B?oc=5",
-      "published": "Mon, 28 Dec 2026 18:32:42 GMT",
-      "source": "Reuters"
     },
     {
       "category": "Climate",
@@ -58,12 +122,12 @@
       "source": "The Guardian"
     },
     {
-      "category": "Politics",
+      "category": "Climate",
       "region": "World",
-      "title": "Serbia: Student List's Radomir Saicic declares victory in presidential election - DW.com",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZmlmeVJiNzkzZnpfcVhYa3Y3cVBvXzd0U1ZpUkR4eTBxU2thdXJObHVkMmo4cGQyUHczUEROazViUDVFRjRUVlFkLTFUTDkzcEc1TVEwWHlpcXFaSnRJM2JuSE9oT0dGeVpSV2JMTHlDNk1LdHVhTlVNbXV6SlBBMHQtQnVTR0ItanlIbDl6UGpybEFvZHY4bGJPSkt2SDRl0gGgAUFVX3lxTE1nVGR5a0FRMmlYdVZIX2xlcVBJbWs1bW5IM2NuZFducXR0ZU1wYXdUbDc4U1lRZDZCXy16ZmRHdTZpU3gwd0ZCZGpfV01ZbWI2NTJXN2NiWVFWaEdValB3LXdPWUVCVTFodXh0dnM1dkh0MF9ydkpORXpnMEllb0FZYmEybEtfRmlUb0hwNGtUMllsbzYzNTJ5RkJmX0I4UUY?oc=5",
-      "published": "Mon, 28 Dec 2026 16:17:38 GMT",
-      "source": "DW.com"
+      "title": "Powerful storms bring heavy rain, snow to the East and West coasts - PBS",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTEROX2FlM0FILVpGb19WeTNZUG4tYUptNVYtaHZHOVRYLU5WMUoxQmVoQ1dMbWN5MDgycmFnVzNKdTdRdjJxUFp3QkwwVEJ0bnV4cmlXQXFiejN2ZC0wS1g2VnNrQzNoNTdoMHMwN0hDQTE0dUNyMUxCTUo2NXZhUVBEdEZOb1VJZ2U2bVNxTkFZX2ZqRV9zdkM0XzJ4R2dEa0dr?oc=5",
+      "published": "Mon, 28 Dec 2026 16:08:17 GMT",
+      "source": "PBS"
     },
     {
       "category": "Politics",
@@ -74,6 +138,22 @@
       "source": "Reuters"
     },
     {
+      "category": "Science",
+      "region": "UK",
+      "title": "These incredible close-up photos reveal fungi at their strangest - BBC Science Focus Magazine",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdTh0RUJIOE9weGRLSktnd1c0VWVSQ2E1UGdBWHlPQS0tdzJNOGVqUGRiZkFjdzRKTWlTMjN0RmhSbW10LWt5cGxmUHRlYlE3MFNIX0wtOWMtaE5kbUxJdWYtTlpQTlNYYUo3QVQ1c3FsZTVqR0syTlJNMFB1Y0dISndiek9uc21Rb051YWVybmd6S0dndzlqbER6dElqZ1k?oc=5",
+      "published": "Mon, 28 Dec 2026 19:55:00 GMT",
+      "source": "BBC Science Focus Magazine"
+    },
+    {
+      "category": "Science",
+      "region": "UK",
+      "title": "Weight-loss drugs could slow ageing process, say scientists - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYUJpR01vYVl2NVh4XzdjcEYwUlZicWI5dFc5UDR0YnEzQXpwRTV4dVlhOTV4QlNtN0kyakFVMnhoRHFPcnM2VDdLclB2cmk2cWRPN3VWeTcxYm9kSmlZeTZHMlhfX0dRbGFIMldnelA1Z281a2NYTG9aMDU1TzVsV2d1akVrSVpWMWtidWZVQzR5SWlrTTU0VjVNOTFhYy11Zkc0NkpLV0RWZw?oc=5",
+      "published": "Mon, 28 Dec 2026 19:51:00 GMT",
+      "source": "The Guardian"
+    },
+    {
       "category": "Politics",
       "region": "World",
       "title": "From Roosevelt to Trump, what’s behind the US’ anti-Cuba policy? - Al Jazeera",
@@ -82,20 +162,36 @@
       "source": "Al Jazeera"
     },
     {
-      "category": "Climate",
-      "region": "World",
-      "title": "Reader donations pass £600,000 at halfway point of Guardian charity appeal - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbGcxdTlMSndyMmdTcV83ay1YSmZkdllVbm05d0hGTHdYRWFVVDl4NlRmZVpPbGFhM0N2Tlp4NDZrdktUUS02UFFQMTd1TFJweGNOWDc4TWNCZGxXc1MxUUNDZzVJZzMwNHoxYVREeEVQck02RlRKNTFodXZOdVBlQWxvQURwRmYyVzh2aXY5RjlQZw?oc=5",
-      "published": "Mon, 28 Dec 2026 15:00:00 GMT",
+      "category": "Politics",
+      "region": "UK",
+      "title": "Labour’s Darren Jones creates ‘apocalypse app’ to help people stockpile - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbGQtUVlNcER6N3Z1ZFR5M2RRZDVqa29CVjYza2UzbFU0d3N0dkdSM3J6Z0FyZDcwZHI3UXlWQTgtMU42Sk9HVG5CWmxLMDgtQWd4aVNCYTgtZm95R0N4ZDNxUm9BVHNlNk5hbVZIeDlhR2VOUVEtckc5QW9ZMl96MGM3Y0pHdXZQYkhCT1RSWWlJZzVOVEQ4U1ZpNmc2Y1hTSG1Z?oc=5",
+      "published": "Mon, 28 Dec 2026 19:30:00 GMT",
       "source": "The Guardian"
     },
     {
       "category": "Politics",
-      "region": "World",
-      "title": "Parliament’s rules on lobbying and second jobs still fail ‘sniff test’, says top Labour MP - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQkd6V0JyZmlVWXpJTW1fQVpXTjYzdzFRY1ZrU1c5VGNKWTR4TG1mOVRES0FqSmFzZ2tKWjJYSDE4OWZ2aFY0SmVrR3lnQXZIbk9Nak5oV0tHbDZja3FmbHRoTVF5Q2pMSDBWSVB6aDdzNVdoaWhkMURyTW9SZWhFNmJUM0pZSWgxeGRqaGRBU1cwWDNvMENPWXVvRWgwSnIxeS1aQUZnaGs1bHd4NVZzZmNKOTc4TExTYWZ0aXpSM2hxWU9mVGdNSi00OFRaRHhx?oc=5",
-      "published": "Mon, 28 Dec 2026 14:48:00 GMT",
+      "region": "Pakistan",
+      "title": "World reacts to US military attack on Cuba - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNc0F0SGFSWlJhN0Fjd1llTlVjM2xaa0ZKRm9NWWtSdmRXNm9hSEpsT3pKbVJKLU1ESUFzWGl3QjAyeUVtUzVrVjFwWk5IQ3NxT2hvdTJFcDBRZWh6YllUUjc2bVV4ZDIxelRabVVOdVdxZnprSTZnUzVFVmtnNkRoYTUtQnBGYzNnd09wdtIBkgFBVV95cUxQNFhNZi1VWjVIUEE3X1lab2lFdFlTakpjcWR0SXVzX2JYZDZOdVNEcHE5Sk9UU3c3VG9sQndUVkthcmxQZUZfQy11VFZ6bkhYT2pLTTYtWERfT1FqZExKYmkwQ0dBQnBJMFlFTXdQLWoxbUJBMjFEUXljLXJnUHJPRjVTVmZKVjF3b0c5Vm4xOXN2dw?oc=5",
+      "published": "Mon, 28 Dec 2026 19:25:07 GMT",
+      "source": "Al Jazeera"
+    },
+    {
+      "category": "Politics",
+      "region": "UK",
+      "title": "Steel industry calls on UK government for £2.5bn promised investment - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPV0NJbkRVRVpTSzU2SDZraFVwcXBRQm5lcVZ3Yzh1UVpLU2RrWFpxWWhVUVdhMkVmMWFfNGdFcnQwQjRVSk13aXlWZEZLc1NlMGM5ZzdpUTBvRFVTOFR6eGExNlV4TExYZmhkVldpR25FSFdfZVgzOENuRldHS1dmanlGSDEzTW1FOXo3RXV3eDBoLXVydG9IeEpB?oc=5",
+      "published": "Mon, 28 Dec 2026 18:50:00 GMT",
       "source": "The Guardian"
+    },
+    {
+      "category": "Politics",
+      "region": "Pakistan",
+      "title": "Thailand’s Supreme Court suspends 25 senators in alleged vote-rigging case - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcjlWNTdJd0RzbjY0eTBSR2tJdDZaSUhWdnRDalI1eUxmRm1NRFZDcVhfcWRXYkM4Zzc1T0RhcjZhQ0NjdU03cFlCOUNJbjVlNWg1cS16bTR5UnBsRE9Hblp2UnltcUFOQWNsaEludzNhTXN0Mzl4VlhsY0RpTXdHRTRKTWd5Y0pudnZlTXZNMUVobVVPbmJjaGozWHg3aHFCRERsR1hsV0NUaE5MX2V4OUpTV25yd9IBuwFBVV95cUxQNnZYVVhCT19Ec3FEbDR5T2JSZmdlZ3ZyWHFiWEFsMTNPdVF0TVJpNTNGRmRNOVhhSkt3OTFBUnJnNS0xVlNqZWx0UlpNVllHQVZPUmRtMGV3NzJSSlhDdGJpaGJKdEtoV3Eyc3owakxhNkEyVldleG5JWkU1bTF4Y1BRczBlcHBidW5FMHVfcE1XajE4bGFYWTF2RU9EeWFXd0VIQ28yRDRzZE1OOW04ZVphNG1IMV9qOF9V?oc=5",
+      "published": "Mon, 28 Dec 2026 18:46:54 GMT",
+      "source": "Al Jazeera"
     },
     {
       "category": "Politics",
@@ -107,22 +203,6 @@
     },
     {
       "category": "Politics",
-      "region": "UK",
-      "title": "Labour’s Darren Jones creates ‘apocalypse app’ to help people stockpile - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbGQtUVlNcER6N3Z1ZFR5M2RRZDVqa29CVjYza2UzbFU0d3N0dkdSM3J6Z0FyZDcwZHI3UXlWQTgtMU42Sk9HVG5CWmxLMDgtQWd4aVNCYTgtZm95R0N4ZDNxUm9BVHNlNk5hbVZIeDlhR2VOUVEtckc5QW9ZMl96MGM3Y0pHdXZQYkhCT1RSWWlJZzVOVEQ4U1ZpNmc2Y1hTSG1Z?oc=5",
-      "published": "Mon, 28 Dec 2026 18:33:00 GMT",
-      "source": "The Guardian"
-    },
-    {
-      "category": "Politics",
-      "region": "World",
-      "title": "World reacts to US military strikes on Cuba - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRmVYNVFNdGxFY1oxZkZ6R2w0MlFkaFRjUjBWblVVbDdER2o4eWZtZmpNcmRNY0Z1cE5uTEYyTzRnX18ydTlNaEU2eXVERWc5bTdldnhNRFhRNktsSnJWalJIdHNaZHY1VmZhMHZPY3BySXBSbndwQUxSTnpKTFhQNV9CTHI1aERqZXVKNlM5a1RUa1c0Q2JKNW1uaWZySW1NV0tyNjNZQlJkSWY2Znc?oc=5",
-      "published": "Mon, 28 Dec 2026 14:22:16 GMT",
-      "source": "Reuters"
-    },
-    {
-      "category": "Politics",
       "region": "World",
       "title": "Malaysia's government to stay after king intervenes to quell political turmoil - Reuters",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdmhhNExnY2NxUlJtNmEyczBvSHBWLUxCU2JRYkRncWtxV3d2Z0JPSGVLekREWkZJQWVfVWZrSWNNeGp2ZUFuV0JaUmJWTHhIOHNnYXJCTWYybTZkbWJOSnB3dFRBOGlVMVpnMTdrb3NVWlM3UXhKX0VEMU5Oak50c203bW51WmpuQ0xWbDhLeDZvd3VyUjB1NkVRVmJQejg5T3NZaA?oc=5",
@@ -131,26 +211,10 @@
     },
     {
       "category": "Politics",
-      "region": "Pakistan",
-      "title": "World reacts to US military attack on Cuba - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNc0F0SGFSWlJhN0Fjd1llTlVjM2xaa0ZKRm9NWWtSdmRXNm9hSEpsT3pKbVJKLU1ESUFzWGl3QjAyeUVtUzVrVjFwWk5IQ3NxT2hvdTJFcDBRZWh6YllUUjc2bVV4ZDIxelRabVVOdVdxZnprSTZnUzVFVmtnNkRoYTUtQnBGYzNnd09wdtIBkgFBVV95cUxQNFhNZi1VWjVIUEE3X1lab2lFdFlTakpjcWR0SXVzX2JYZDZOdVNEcHE5Sk9UU3c3VG9sQndUVkthcmxQZUZfQy11VFZ6bkhYT2pLTTYtWERfT1FqZExKYmkwQ0dBQnBJMFlFTXdQLWoxbUJBMjFEUXljLXJnUHJPRjVTVmZKVjF3b0c5Vm4xOXN2dw?oc=5",
-      "published": "Mon, 28 Dec 2026 17:46:25 GMT",
-      "source": "Al Jazeera"
-    },
-    {
-      "category": "Politics",
       "region": "UK",
-      "title": "Macron and UN say US strikes on Cuba violated international law - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1XQjEzdGxmVnRpUzJ1VDdvbnprMVVHU0ZNNC1aLTJZOWMzdFFkX3N6emY5NVVreG5uNkJ5UmZmeHFpVWczNFM4U3FnN2hmVDhWdFBuWDI3akdjZTBoQVE?oc=5",
-      "published": "Mon, 28 Dec 2026 17:05:14 GMT",
-      "source": "BBC"
-    },
-    {
-      "category": "Science",
-      "region": "UK",
-      "title": "Weight-loss drugs could slow ageing process, say scientists - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYUJpR01vYVl2NVh4XzdjcEYwUlZicWI5dFc5UDR0YnEzQXpwRTV4dVlhOTV4QlNtN0kyakFVMnhoRHFPcnM2VDdLclB2cmk2cWRPN3VWeTcxYm9kSmlZeTZHMlhfX0dRbGFIMldnelA1Z281a2NYTG9aMDU1TzVsV2d1akVrSVpWMWtidWZVQzR5SWlrTTU0VjVNOTFhYy11Zkc0NkpLV0RWZw?oc=5",
-      "published": "Mon, 28 Dec 2026 16:59:00 GMT",
+      "title": "New immigration rules are a threat to Britain’s economy | Letters - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaUJDei1GVHpESERseEdSWlpkNXdqZjFkd2Zxd3pSdkY5cEw4NDMyVndHbWFURTR5Um04bkF6aUN0RlFoQ1h4d0Z6Z25uRzUtSlZqSEh5eVVrNEpjakk3UG11VmpYcllGTU4wS0VyZkxCT2xVZUk3ZlU4UURaTVRNbmxoZEtEWE1WbDhEX0gwNThFQU1oQ2NXczhyS3BaYmY3VDBXTQ?oc=5",
+      "published": "Mon, 28 Dec 2026 17:16:00 GMT",
       "source": "The Guardian"
     },
     {
@@ -160,14 +224,6 @@
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNGQ0VlFUZFRENWFrQmRkUHlkWF9CVk91cjdpb0g0Wi1PNUxNRkxFbEJCLWtOMnlTMWZnN0ZNRE1qQkMxVC0xS29ZcXRhdzdURkY1RzFkMFpvYWp2TVJaY2haR0FkbzF4UndDLUtialowbVpIQ0pKcVRpYlNyVWktUWRycnVEU19vVGcyOG9BZmVrT2J0UVpXbzRXOG1ySGNOVnZPYWs4cnNmWkVwbGRac0Q1ejVSWWh4UHJjZQ?oc=5",
       "published": "Mon, 28 Dec 2026 12:33:07 GMT",
       "source": "Reuters"
-    },
-    {
-      "category": "Politics",
-      "region": "UK",
-      "title": "UK 'concerned' after US military strike on Cuba - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4yYWh5YlV6czBvVGpzNGtHTnhyYnBZWkFtcm11N2IxcUM3amxYSFowbFBEZXBxdEpGMFd0YndfNzB3VHpaS3JBaG5Wa1JkSnFwYlF0Nmw4MWd6Y00?oc=5",
-      "published": "Mon, 28 Dec 2026 15:34:05 GMT",
-      "source": "BBC"
     },
     {
       "category": "Politics",
@@ -184,70 +240,14 @@
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYVVxMnpYczNGTThZbkttSGo2a21LSEVJUTZwMFVzaW16QVRTTjlHUWdCQ0lXX3F3ODhHRVhScWlNRENCdFFrc19mVFlsMkx2Qk5NSDFZOHUtM1d2S3FOWEM1X3UzM1FLYzIwYVpVOUR1S1F3MHlhaldjcDA5NmRkcklSdlpQeW1fTW9UTjNnMHhrVHdRMThxZWpBVjZ5a1IwN0tVVmVjNGtGQm5fZHB6TThmMkUzWEY5M2MtT2dn?oc=5",
       "published": "Mon, 28 Dec 2026 11:06:01 GMT",
       "source": "Reuters"
-    },
-    {
-      "category": "Politics",
-      "region": "UK",
-      "title": "Why the pressure on Burnham to deliver will ratchet up in 2027 - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4cmtrWE92WWEzTkdLSlh4bkdlY0FQZFo1UW83ZkhhOTVvVWJGSHl4a2Y5ZS1WbG9UdlVzdnVrQVVZMEtwbllhOUItdG5uVlMzQVFzT2EwTnVUbEE?oc=5",
-      "published": "Mon, 28 Dec 2026 14:56:00 GMT",
-      "source": "BBC"
-    },
-    {
-      "category": "Politics",
-      "region": "Pakistan",
-      "title": "Serbia election: Who is Radomir Saicic, the declared winner? - France 24",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQR1NncVdEcXJLVFVpdTM2cU9ncmJaX1pac1FZSGtCcjN4RGdoeHpuY0NDSVBHcWYxY240bmc3bGJwR0djMnFKMkRBTHJFeWJIS0JKMFdjRVk3OFlvS01CUnBHWDBBM183ckV6T1FVQk5uSk1NRVl1Z3Y1S2xya1VTb1pYWm5wOHhBbVhBVTRHU0t6b0sxbnNTd2pYRExHRjFFclE?oc=5",
-      "published": "Mon, 28 Dec 2026 14:04:37 GMT",
-      "source": "France 24"
-    },
-    {
-      "category": "Science",
-      "region": "World",
-      "title": "Could GLP-1s be a longevity drug — or is the hype ahead of the science? - NPR",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOHNkb1dTTDZULVg5cjlNZlNrbFB6ajg0UnJIQnQxZWFiUGN3bzRUbUs3YS02ajVqOUNBbVAtMnlKT2d0a1lKRFZPOVMwVGEwb0ZEVGdUUG5COFRQTk9LUG5KcGRBSUdZT01DVkFmZk1FcTBDTkptcVVEQ0xDZUl3WUZaUkw?oc=5",
-      "published": "Mon, 28 Dec 2026 10:00:00 GMT",
-      "source": "NPR"
-    },
-    {
-      "category": "Politics",
-      "region": "Pakistan",
-      "title": "Who is Radomir Saicic, Serbia’s new president? - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbzZqOWYtWmlmRGJ4MGhyMUZhYjVzd2J4Y0xkMzlCWmdkMU83N2VoWktNdGRIYS1LeTNJQWxNWWZ6d3hpeEUxeXVQX3ZlbkM2YnpQc0gzVE9LdmdBVjg2blRNMUdBUmphc0Y3bUtLQVdPc1Y1WnpLYkJSMXVwWWxWZ01fNXU3aEtZcTNZcEZR0gGTAUFVX3lxTE4zZjRxM0RSbXc5ekFweGhBQ0E4dHYyTk4zN0JLWG1BUmlPYzdCMVBCcUw1Q3JUZmFrbjV2dmNqc1l2b01zS1BlUVZnRmtrTjBscko4RmRlbS1EbjRlWEV2ZlhhSkRVNHNVeFFySFpZWWdpbDktODh6RUlWMWlDRFI1WFA2bnBOSThGM1ZtdWY0Mk00UQ?oc=5",
-      "published": "Mon, 28 Dec 2026 12:01:19 GMT",
-      "source": "Al Jazeera"
-    },
-    {
-      "category": "Politics",
-      "region": "World",
-      "title": "Belgium's French speaking region's government hit by major cybersecurity incident - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOXzM1ZFNWTzNWMEdHa2pqZTBiR1dDcWZtRkoyN2M5RHNvNFFGU2hOQ1l4VENORXJpTE9BMWItRVlZSEJibjhFbzFQMVNsNHVnVmY3UFYxYmZXbE1DT1hodWpUYkFCWHItZFVqX2p2UTlUdUdlOXRsX29tYVZlRFJZZ2hoUFdLcTdWaU4tVFdtQVNZWHJXamEtaFM0X2xXNS1JOE4wNGZGX0QtaS1YTWtxckxJZWliT1NOckNmMHY0bmRQUEVuNDA5MHVTUTg?oc=5",
-      "published": "Mon, 28 Dec 2026 07:47:14 GMT",
-      "source": "Reuters"
-    },
-    {
-      "category": "Politics",
-      "region": "UK",
-      "title": "UK expresses ‘concern’ over US strike on Cuba without condemning Trump’s actions - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNejYyeEdmYWhkWmlqel93cWlRRUxaS3dFa2RYTnp2cXp4U3puTVFMMk53NnJrOV9BWVFyQVNfNDc5UVlsUHpMbzRNTEJ3V2ZSVUFMaU5QRTdha25ad2FnNXNPdThyN0xmZU1MYUR0M1N5a0hhemU0OG1fWnp0U2xTMk9BQWxCSGc?oc=5",
-      "published": "Mon, 28 Dec 2026 11:45:00 GMT",
-      "source": "The Guardian"
-    },
-    {
-      "category": "Business",
-      "region": "World",
-      "title": "France’s Mistral AI Suffered Cyberattack in November, AFP Says - Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOS2dINm84VnJMMFE3WnVJazFOSDN2R1VfUGVFU1JCY1lzdXlXWDZSYzdLM0lLLWliYllzekE2NFJMaFE2amtpdldXUFRLeS1qSVM2Q1diWkt1MDdvZ3QtajRLNUdkbHo3YnRCSFItcEFidHktYTJoVVA0bmpXRjdIMmx2VF9NT3VFaXFPTl93OHkyR1RxMnhoQ09aVmFJc1U0WldzWmtKeENXaHpoalQ4d1Rn?oc=5",
-      "published": "Sun, 27 Dec 2026 23:35:51 GMT",
-      "source": "Bloomberg.com"
     }
   ],
   "selected": {
-    "category": "Business",
+    "category": "Politics",
     "region": "World",
-    "title": "London has had biggest exodus of residents among global capitals, says OECD - The Guardian",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbEFoVmgtcDFqd21oMTVaOFpXXzE4STZEelR1RzhzaG9WWnF6cFc0SU1zbHl2R3hFcllyNC16bDVxZEVYU3UxRWd1cnh3MWlJcklqRFctTFFPNWFTTnpNOXVOSE5GWGFvMkpTc1I3ZzV5cVBGTVAxbU1GNFZrUFBYbnlnaGVWY0NPOF9mMUk0aEpYTDRuZWJ5cA?oc=5",
-    "published": "Mon, 28 Dec 2026 13:14:00 GMT",
-    "source": "The Guardian"
+    "title": "Gunmen kill at least 21 in Nigeria’s northwest ahead of election rally - Al Jazeera",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUHQ4NTRMNW5xcU1jYllPZVpHRzVIN0lFSTEwVzQzMUdnRjlXZi1DcFRBcDBmSFNlSFg2RXdhMkRDcHEtQUkwTC04dWdPNkhYWG9HRDFyWnliX1J0dDJGdHdWYk14emJXOEpwR3EwZnFKZk5BbFJ1b3JjaDVFZWVuczZwb0Y0TjFCNURCYXgxVFF3a3BSZmI3S3F0aUdoT1otN1RsZWlsTmdKMjFqeU9YWdIBtgFBVV95cUxOQTZnbmE2MElzWkJoTzVJVEdHNlBxRDduc3ZMUjBuN2ZqNnpjam16SWtuWFlYZDJyaUVWME14MkpSZ1d3OXZZdWZ3RXp6N2ZGdDBqcGVSY3JJc214ZkpQUWRIdHh4TEhldnJBaE5kemFiWG5SY0ZFbG5UbXp3SGVONGVOelpsMm9hd1p1aXpLOFcwZ1dBa2VNcFVRQXRBTWFjNDNQUVM4eXBDdEloRmpuak1vWW9TUQ?oc=5",
+    "published": "Mon, 28 Dec 2026 23:04:35 GMT",
+    "source": "Al Jazeera"
   }
 }
