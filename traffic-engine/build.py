@@ -15,8 +15,11 @@ def clean(value):
     return " ".join(str(value or "").split())
 
 def tag_url(url, campaign, medium):
-    sep="&" if "?" in url else "?"
-    return f"{url}{sep}utm_source=darkstar_{campaign}&utm_medium={medium}&utm_campaign=daily_traffic"
+    # Keep UTM parameters before any #article fragment so analytics can read them.
+    base, marker, fragment = url.partition("#")
+    sep = "&" if "?" in base else "?"
+    tagged = f"{base}{sep}utm_source=darkstar_{campaign}&utm_medium={medium}&utm_campaign=daily_traffic"
+    return tagged + (marker + fragment if marker else "")
 
 # Campaign A: global readers — distribute only verified article titles and source links.
 global_posts=[]
