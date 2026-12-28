@@ -32,19 +32,19 @@ jobs:
       - name: Download engine and current data (no Git checkout)
         run: |
           mkdir -p world-news-engine world-news news
-          curl --fail --location --retry 3 https://raw.githubusercontent.com/\${GITHUB_REPOSITORY}/main/world-news-engine/engine.py -o world-news-engine/engine.py
-          curl --fail --location --retry 3 https://raw.githubusercontent.com/\${GITHUB_REPOSITORY}/main/world-news/articles.json -o world-news/articles.json
-          curl --fail --location --retry 3 https://raw.githubusercontent.com/\${GITHUB_REPOSITORY}/main/news/articles.json -o news/articles.json
+          curl --fail --location --retry 3 https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/main/world-news-engine/engine.py -o world-news-engine/engine.py
+          curl --fail --location --retry 3 https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/main/world-news/articles.json -o world-news/articles.json
+          curl --fail --location --retry 3 https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/main/news/articles.json -o news/articles.json
       - name: Research global feeds and publish one original story
         env:
-          NEWS_GEMINI_API_KEY: \${{ secrets.NEWS_GEMINI_API_KEY }}
+          NEWS_GEMINI_API_KEY: ${{ secrets.NEWS_GEMINI_API_KEY }}
           GEMINI_MODEL: gemini-3.5-flash-lite
           GEMINI_FALLBACK_MODELS: gemini-3.5-flash-lite
         run: python world-news-engine/engine.py
       - name: Save worldwide articles and research shortlist
         env:
-          GH_TOKEN: \${{ github.token }}
-          REPOSITORY: \${{ github.repository }}
+          GH_TOKEN: ${{ github.token }}
+          REPOSITORY: ${{ github.repository }}
         run: |
           python - <<'PY'
           import os, json, base64, urllib.request, urllib.error
