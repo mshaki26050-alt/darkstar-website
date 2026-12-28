@@ -10,6 +10,7 @@ on:
     paths:
       - "world-news-engine/**"
       - "world-news/index.html"
+      - "world-news/articles.json"
       - ".github/workflows/worldwide-news-engine.yml"
 
 permissions:
