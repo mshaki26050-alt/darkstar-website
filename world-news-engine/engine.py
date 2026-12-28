@@ -104,7 +104,7 @@ OTHER CURRENT HEADLINES: """+json.dumps(context,ensure_ascii=False)
     for model in models:
         url=f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={urllib.parse.quote(API_KEY)}"
         payload={"contents":[{"parts":[{"text":prompt}]}],"generationConfig":{"temperature":0.2,"responseMimeType":"application/json"}}
-        for attempt in range(2):
+        for attempt in range(4):
             req=urllib.request.Request(url,data=json.dumps(payload).encode(),headers={"Content-Type":"application/json","User-Agent":UA},method="POST")
             try:
                 with urllib.request.urlopen(req,timeout=100) as r: data=json.loads(r.read())
@@ -114,11 +114,11 @@ OTHER CURRENT HEADLINES: """+json.dumps(context,ensure_ascii=False)
             except urllib.error.HTTPError as e:
                 last=f"Gemini HTTP {e.code}: {e.read().decode('utf-8','replace')[:500]}"
                 if e.code not in (408,429,500,502,503,504): raise SystemExit(last)
-                if attempt==0: time.sleep(3); continue
+                if attempt<3: time.sleep(5*(attempt+1)); continue
                 break
             except (urllib.error.URLError,TimeoutError) as e:
                 last=str(e)
-                if attempt==0: time.sleep(3); continue
+                if attempt<3: time.sleep(5*(attempt+1)); continue
                 break
             except (KeyError,IndexError,TypeError,json.JSONDecodeError,ValueError) as e:
                 raise SystemExit("Invalid Gemini response: "+str(e))
