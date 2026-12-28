@@ -25,7 +25,7 @@ for article in articles[:3]:
     slug=clean(article.get("slug"))
     if not title or not slug:
         continue
-    url=tag_url(f"https://darkstar-website.pages.dev/news/#{slug}","global_news","social")
+    url=tag_url(f"https://www.darkstar.us.mw/news/#{slug}","global_news","social")
     summary=clean(article.get("summary"))
     global_posts.append({
         "article_title":title,
@@ -50,7 +50,7 @@ us_topics=[
 ]
 day=int(now.strftime("%j"))
 topic_title,topic_body=us_topics[(day-1)%len(us_topics)]
-us_url="https://darkstar-website.pages.dev/?utm_source=darkstar_us_business&utm_medium=social&utm_campaign=daily_traffic#contact"
+us_url="https://www.darkstar.us.mw/?utm_source=darkstar_us_business&utm_medium=social&utm_campaign=daily_traffic#contact"
 us_post=f"{topic_title}\n\n{topic_body}\n\nNeed help reviewing your website or business workflow? Talk to DARKSTAR: {us_url}\n\n#SmallBusiness #WebsiteDesign #BusinessAutomation"
 
 payload={
@@ -59,7 +59,7 @@ payload={
  "campaigns":{
   "global_news":{
    "audience":"Global readers interested in AI, technology and trading",
-   "destination":"https://darkstar-website.pages.dev/news/",
+   "destination":"https://www.darkstar.us.mw/news/",
    "article_posts":global_posts,
    "channels":["Facebook","LinkedIn","YouTube Shorts","TikTok"],
    "note":"Posts are prepared for review. No social account is auto-posted until an approved publishing integration is connected."

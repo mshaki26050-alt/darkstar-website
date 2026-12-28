@@ -3,4 +3,4 @@ Allow: /
 Disallow: /admin/
 Disallow: /api/
 
-Sitemap: https://darkstar-website.pages.dev/sitemap.xml
+Sitemap: https://www.darkstar.us.mw/sitemap.xml
