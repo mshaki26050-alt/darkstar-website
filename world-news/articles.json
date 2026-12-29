@@ -1,5 +1,26 @@
 [
   {
+    "id": "0908c6da8b1c2bc3",
+    "slug": "ai-looked-for-planet-nine-what-researchers-found",
+    "category": "Science",
+    "region": "World",
+    "title": "AI Looked for Planet Nine: What Researchers Found",
+    "summary": "NPR reports on how artificial intelligence has been utilized to search for the theoretical Planet Nine, examining the outcomes of the investigation.",
+    "body": "### What happened\nAccording to a report published by [NPR](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbUx6MDY1ZUFkZ3R2WWRldTljS0NaRWtDdFVaYlpQN2F5b2JrSGQxVEtsd2FiR0tpNUptUzZ3Ui05VndDLWs2ajZuVTMtMmlGM3E1dmdFSU93XzJBcnVGc2JHUFNBZW5ENFBNbEEyZGlzU29ueTlsckd5aGJfQU9GZXhJN2pFLWpR?oc=5) on December 29, 2026, artificial intelligence was deployed to look for Planet Nine. The program, featured via NPR's *Short Wave*, detailed what the technological search ultimately found regarding the elusive celestial body.\n\n### Why it matters\nThe search for Planet Nine represents an ongoing effort by astronomers to account for unexplained orbital patterns in the outer solar system. Applying artificial intelligence to massive astronomical datasets introduces novel methodologies for processing cosmic surveys, potentially accelerating discoveries or ruling out hypothetical regions where the planet might reside.\n\n### Global context\nThe deployment of advanced data science tools like artificial intelligence in astronomy reflects a broader trend of computational reliance in modern scientific inquiry. Researchers increasingly depend on automated algorithms to sift through extensive sky surveys that surpass human analytical capacity within standard timeframes.\n\n### What to watch\nObservers of planetary science will monitor whether subsequent studies validate the AI-driven methodologies or if traditional observational astronomy uncovers direct evidence of Planet Nine through telescopes. Further technical breakdowns from scientific teams utilizing these algorithms are anticipated.\n\n### Sources\n- [NPR](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbUx6MDY1ZUFkZ3R2WWRldTljS0NaRWtDdFVaYlpQN2F5b2JrSGQxVEtsd2FiR0tpNUptUzZ3Ui05VndDLWs2ajZuVTMtMmlGM3E1dmdFSU93XzJBcnVGc2JHUFNBZW5ENFBNbEEyZGlzU29ueTlsckd5aGJfQU9GZXhJN2pFLWpR?oc=5)",
+    "tags": [
+      "Science",
+      "Astronomy",
+      "Artificial Intelligence",
+      "Planet Nine",
+      "Space"
+    ],
+    "source": "NPR",
+    "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbUx6MDY1ZUFkZ3R2WWRldTljS0NaRWtDdFVaYlpQN2F5b2JrSGQxVEtsd2FiR0tpNUptUzZ3Ui05VndDLWs2ajZuVTMtMmlGM3E1dmdFSU93XzJBcnVGc2JHUFNBZW5ENFBNbEEyZGlzU29ueTlsckd5aGJfQU9GZXhJN2pFLWpR?oc=5",
+    "source_published_at": "Tue, 29 Dec 2026 08:00:00 GMT",
+    "published_at": "2026-12-29T08:04:24.352698+00:00",
+    "editorial_note": "AI-assisted reporting based on linked source material. Verify original reporting; developing stories may change."
+  },
+  {
     "id": "0d6e96791c1b5523",
     "slug": "southern-australia-warned-of-catastrophic-bushfire-risk-as-temperatures-soar-pas",
     "category": "Climate",
