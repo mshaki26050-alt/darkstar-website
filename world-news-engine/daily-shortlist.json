@@ -1,21 +1,77 @@
 {
-  "updated_at": "2026-12-30T03:46:18.666818+00:00",
+  "updated_at": "2026-12-30T07:59:07.245351+00:00",
   "candidates": [
     {
-      "category": "Politics",
+      "category": "Climate",
       "region": "World",
-      "title": "Newly released government files show concerns over George Best's funeral funding - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBaQTY4dF9pYXJsQnUxMy1nV0xrdFF6OUlOWDNFNFpWbHhLNjVTc2VNcHkzOWpPWmN2YVplY05JTTZFY2YyNnk5Z01xRUFYVWhoZFJjSFZHaXgwQTA?oc=5",
-      "published": "Wed, 30 Dec 2026 01:20:21 GMT",
-      "source": "BBC"
+      "title": "War, Extreme Weather Put Crops on Track for Best Year Since 2021 - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOHR5eXFDeUh5anVRNlMtaFF0RU1CN3EyNFF3NDhJRXl1Q1N2bmV2c2daZFcxakpKdDRXa2tkNWdTMEN1MzFBYmdqUGxDWmU1QXRUdFlSLURJNkM4eDhOdUpnVjZXZkdwcXowWnZhYWUyX0o2ZnpqOGxhczVlYUxyc3BLNWo4eml3RkhSSjllRjloSmJJWEx6dURMRy1NOWkzdkZSYVZFZFVCZGp4blN5NTJjSjQ?oc=5",
+      "published": "Wed, 30 Dec 2026 06:00:00 GMT",
+      "source": "Bloomberg.com"
     },
     {
       "category": "Climate",
       "region": "World",
       "title": "Sydney swelters ahead of cool change as BoM forecasts chilly ‘jacket’ weather for many on New Year’s Eve - The Guardian",
       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNdXc5UXppQnF5Q2NOOGZrOEJwOW92VXZNWnJXSFQ2MmZPNVY4bDZXNkZibzFvUWNyelh5b1dURjNhaFlJbGIyejFER0tmVHhKSi1TYjVCSThRRjViSkZHUVMwSTdVeWZHRm9NU1hIUjVUSUY0Y0F2SWc0RmZlbWNVS0JNNUtyLWJ4MUZoeUhHd0h0Y3QzbWY5OE9KMnc4Unh0M3ZzQmlxZ1IySTMwdHhQVzBRRVFhTWUwSDVka1JoNHFvcVd2d1pjNllMMWV4VWpRX1FNekhPUzhiWkZhM0lvd3pkQnFmcHVNcG42ZQ?oc=5",
-      "published": "Wed, 30 Dec 2026 01:11:00 GMT",
+      "published": "Wed, 30 Dec 2026 00:59:00 GMT",
       "source": "The Guardian"
+    },
+    {
+      "category": "Science",
+      "region": "World",
+      "title": "How a new generation of birdwatchers is helping science - DW.com",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZGs1aFlWRENuSGpaZ2FHb0c3aEhMb1BLUWhmQWZ3SGlaX2tWQmV2eDBUSFcwdUZKWEZYbjJHdWhaQjIyQXAyeVZ3Q1IxcGl0QTZGUUR0clh3aDgtVXBUcW9zaktBakdab2R0SFVTRl9Kb19XNHZQOGh5dmc4ZURPR09VaTNsc0lMSEliWS1VNi1DZ9IBkgFBVV95cUxQTFFTU0x1RWx3bXJzSlN5aHhkdGxwRHNUQVdiU2s0aHNxLU5NVmJ3c3hhckl6RzVRRU9ieHppR09veGo5bHFab25Qcy1maC10YmZBblMyZEJYUXFyWnRBMHl6aG93ZEJTZ0lrbkxnTDRxRVZrWWFMN1o1amdPal83NE15U1dIT255YzRaR0tBbFN4dw?oc=5",
+      "published": "Wed, 30 Dec 2026 07:43:00 GMT",
+      "source": "DW.com"
+    },
+    {
+      "category": "Business",
+      "region": "World",
+      "title": "COMMENTARY: Super-sized global trade imbalances are a ticking time bomb - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbUFUbk1MeHFiZHpiMkxOX0xrNXJGXzMxTUNKeXZ4YzBSNEtkaW1YaUZXWW9wcmtBNkRFZHBoRXh5RGVybjJ0OTc1LWp1QUNnUEQxR0VMTm5EZVpBZU9tVl9nc3FyamtETEdGSzBOdGNJQWxBN05pU2ZUVVV4ei1iVjNBdWFDY1V5NTBPYld1OE0wcnM5aDhIMDJ3ZXBUMXJMM2x4NnRkRS1DZ2RHSFQxOGZKY3l6Ykg0cENjVWpsR3FvVC1i?oc=5",
+      "published": "Wed, 30 Dec 2026 07:06:40 GMT",
+      "source": "Reuters"
+    },
+    {
+      "category": "Climate",
+      "region": "UK",
+      "title": "Monster storms take aim at California with huge amounts of rain and snow possible - AP News",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTGRTUWlzM3l5Uk9aYmxqMTdmdlZLLUs0aENtaFE1ZXV5ZzdWdjB0cU9sWnRkYVpXWTUzbF95eFFiZnpudHdYaHhFVUtmamsyeGNELWxGWWN0Q0pBTjBkdmdOSWVqRzZjdlNjcWRCWkdDT1E3TE55R3pSQjl1dng5RW9nYk9wUnN0MXhPdU9CSEFCNVk0N1VNQXBQWnY?oc=5",
+      "published": "Wed, 30 Dec 2026 02:11:00 GMT",
+      "source": "AP News"
+    },
+    {
+      "category": "Climate",
+      "region": "World",
+      "title": "Monster storms take aim at California with huge amounts of rain and snow possible - PBS",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbHpOMll5ZTgyLXNueHJPY3NTT2EySG51TUZjSDhEOGRLMHJZRUYwbXEza0RmX0dWV0V2WWtYQy1oT1dkVWt3aUFnWHlyVW9sNDJWOWhsVzdUdHpnSkx2cjh4TWE4QnJwUWJlRklGeTVMQUNxcVRWWDVZVmNBUE1aRGlzZW9rSktJcUZQN0RPYmVUQnI0bVA0Rk9MVG5Kenlubnd6elpQR0FaODVtc0p4QUs1S2JpUmFi?oc=5",
+      "published": "Tue, 29 Dec 2026 21:06:34 GMT",
+      "source": "PBS"
+    },
+    {
+      "category": "Climate",
+      "region": "World",
+      "title": "Three killed as nor’easter hits US east coast while powerful storms threaten west - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZTVkQTVhcDVjMFBHMG5GWEF3VHJsNWVLa3A2dHZYeUVtMi04ZUhNbUlTVS0zSzZXYVRYLXJVMDhpbFFFNTdBbFh5QzlWejVGby1HclpHSDE2dGVRclVvVGloeGRHckx6MW9Jdkh6bW81N0NKTC1MZEVuTWp5WjM2dDVlNHhnUmRranc0ZTdhNA?oc=5",
+      "published": "Tue, 29 Dec 2026 18:57:00 GMT",
+      "source": "The Guardian"
+    },
+    {
+      "category": "Science",
+      "region": "UK",
+      "title": "TV tonight: Hannah Fry reveals the knotty science behind The Traitors - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaENCS2lqTUZpUi1YZ0o1U2ZmZHZ0Wnh0VTJxQXhaS1Y5TjZ4dE1QYjZnY19rYllqekZDM1J5T1RuUXhwaDBsMkpKRnc2V1JqeHE5c0pMUERZcFhzM1NpbUJKZW5TUTJJTElyWHM3Z1Bfc3Vrc1V3MUlNRFVMWU9HX2dMYUJYU1laZEswT1l5dGZ1T2dYSWsyQUZOMHFUeVZaa2R6dFNuLWNkSnVsN2JkZlpEUEFUTXg2WGRoNWd3?oc=5",
+      "published": "Wed, 30 Dec 2026 06:15:00 GMT",
+      "source": "The Guardian"
+    },
+    {
+      "category": "Science",
+      "region": "UK",
+      "title": "'The space mission that's kept me awake at night' - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5CTnMxSlRLdnJSSEN4ajNFcEVzdVVGeG1uSmI5SlNFVlM4NTZxTGs4WXl6RVFjRjQ5WVRiVktqaGYyWEtubHVOanozcDRrX2JsZEk0Z1liMmNNUXc4cmc?oc=5",
+      "published": "Wed, 30 Dec 2026 06:05:25 GMT",
+      "source": "BBC"
     },
     {
       "category": "Science",
@@ -28,74 +84,26 @@
     {
       "category": "Politics",
       "region": "World",
-      "title": "‘Keeps hope alive’: A year of seeking accountability for US foreign policy - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTE1YX3BuWjQ5RnBFUUhkVEZDZE5MYkJaaTFRUEdwaDk1Q1FpLWY4dUkxRkhWN0ZPLURHal93eXJkbDZVV0tlcUcxME1kalUzZ3BSUHVmelJXZy1fS2tMSWprSjNYTjRRcVpSMmE1NFZSODJxU3lsQTVMejdpc1ZRTTdjb2RWTjREN0lLQ2JiM2V3UEFmRFpfNG03djRKR25qRkhnNUt0N1Vma28yVE1lSzc2MNIBuAFBVV95cUxNRV9jLVJtQ0FISERvMzRaaW5XOWt6SHJHZEM5el9zaGdiWm1ibnJjX3F1eFp1WmFvMlpJZ0pET1h6RjZHNVV5OG5iV1pveEpPMW5aS0ZLcUdWS0VvdUpiVlNrdExfajJ3UVR5NmUtTW5zYnc0MndHdkJaUHZKQUFSeFBsVzRiZ256UGJtejVRUzk1eEVLUFJpa2x5SEo4ZHk5eGJtNkZnSVl2Q3VjbnlkYzZobVdwTFFp?oc=5",
-      "published": "Wed, 30 Dec 2026 00:51:51 GMT",
-      "source": "Al Jazeera"
-    },
-    {
-      "category": "Politics",
-      "region": "UK",
-      "title": "'Rig and die': Nigeria's controversial campaign against voter fraud - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBHRWpqbWZvRlpTcGNzaWpWcFZZeXVQOGszNmZjbW1IZE1YdENFZ1d6SzJmRXU1NEYxUWtzUzZBaHRneHFJT0RhZ3YzYnRpb1RzZUx4YWZfSFhiMXU2Vnc?oc=5",
-      "published": "Wed, 30 Dec 2026 03:31:51 GMT",
-      "source": "BBC"
-    },
-    {
-      "category": "Politics",
-      "region": "UK",
-      "title": "UK determined to ‘break link’ with fossil fuels, energy minister says as Rosebank decision looms - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNkpWRUJ5bTZ3Nl9zWllaQTh5WGZ0UEJLVkdQUDlRd0RnVVZWMWJ2clRjWEt3eEN3WWhlQWFKNGw5VzVVTUxKRUtWeGxuWUNoUi1adDVlN1hOV1d6QUFRTDZQaWM5WmJONEd4b2gzTFd5MjFJTkdjdGFGLWx3MFUxWTlvTTdvU2ZzVERHRFB3UGN2ekNiMW1GUGdHVEI4bEJ6TkFvdU5YLXd3Zk5XUk9kZFYwQk9KbGRHV3NSWWFULTZMNU0?oc=5",
-      "published": "Wed, 30 Dec 2026 02:31:00 GMT",
-      "source": "The Guardian"
-    },
-    {
-      "category": "Politics",
-      "region": "World",
-      "title": "Convince Me: Nigeria's next election — Does your vote really count? - DW.com",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQ3lMaXR1VndfcDd5MkhxSDVuOXZZYmdCbzZ5ZzRreXRtZWJfY25qckluTkpzRVVlNlRtcDR1WWVkcUlxMThGa2J0VGthTVJvMVM3Ri01RUtDM1Vpeno1RHV1UzAwSmV1bXBLNzcwZk8wX0tBbkpSel91dlBtTTdrUmdHN2FjQ0dQOTdONUxTQmZrMS1vd1lkQ0lLbS1jQWxj?oc=5",
-      "published": "Tue, 29 Dec 2026 22:07:44 GMT",
-      "source": "DW.com"
-    },
-    {
-      "category": "Politics",
-      "region": "World",
-      "title": "South Korean parliament approves expanded naval mission near Hormuz, draws Iranian ire - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWWxBVkNDWXl3STU2UFpXUklxdUNhai1mc3loSlRGeXpNWlVxaGNlV1lDR05IR1Y2MHNJbWhpMS05Zmp5cERiNThXOTRpUTYyd296MjZqUE9nUGlOOEpHWGFzdDFzNHcwMnhPcDJqWXhTYkVzN2xmRDAwRHk0elJjWVZ3TF9HU1VJQWJ5WUx2UW00U0F1eVVaWEFJT2F1YVdNeTFtcTVWZWROZlg0ZWJnelU5Q21wQU16WmdBbHowOA?oc=5",
-      "published": "Tue, 29 Dec 2026 21:48:15 GMT",
+      "title": "Iran-backed Kataib Hezbollah reaffirms Iraq arms pact in sign of easing tensions - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTTRQMkQ5ZTlfLWNEbDctMENxRXNZbFlaR0tydFVOTE1qNVNiMUxqVmxJYzdsZGp3OWw4UzN5c3Fxd0djOUhKdzI0dmlhOGVhTDhuaFhzZHdlOEdKNEJnbDJnejIxV3N2QnVRbEZuYXFSRFZzcGM3Q21tVEtqVzhwNkxqTlhXbEZ5YS1rME90dWhkU25WWk9OUTlBQVlkbFdOaHBQckZFYWQxeDVwNEsteGg0VlFtb1B1ZU8wSzl3THRjeHZ3RHp1N0R6OA?oc=5",
+      "published": "Wed, 30 Dec 2026 07:02:14 GMT",
       "source": "Reuters"
     },
     {
       "category": "Politics",
       "region": "World",
-      "title": "Israel's government bracing for more protests by far-right as tensions rise - NPR",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUnZkdzdiQ0FmSjF1RjZtTHdjTzc2eGs4d1NBVnFSREEyOS1wbzRKbFg4eENtbzFjU3dob1BVQURFU3VBZU1DaDFrUmFnMUt5b0tScFhmNWF2SklWd3hmUzlmeHhHX3laWHJnRDEzUFVKb3R1bi1qdnFRdE1scTl3YzVFWGc1cWxJOTh2UkJzeC14cjJFWWZWWDhtLW9HekIzWklHN0VVU1g1ZG5NVFN6N01PeENYMU8wMkRF?oc=5",
-      "published": "Tue, 29 Dec 2026 21:41:36 GMT",
-      "source": "NPR"
-    },
-    {
-      "category": "Politics",
-      "region": "World",
-      "title": "US strikes Cuba: Will the Cuban government fall? - DW.com",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcE9iX204ejd2YVg2UVlucF9rTFBTZERmekJrak5rczZac2k3SnhKenRJcVE4aUZuRWh6R2hGc2ZsWlFxUnNqRGJFWG1oYXZ5c3VhNTV1RF9QeFphRmUyb3N1Q1lwYjRGOWtrSm41T21PWjY0MmJXU1lfSTZ0dkszRzM5aTc5ZmRWdnM4?oc=5",
-      "published": "Tue, 29 Dec 2026 21:33:45 GMT",
-      "source": "DW.com"
-    },
-    {
-      "category": "Politics",
-      "region": "UK",
-      "title": "Friday 15 January 2027 - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBiVDEtd3BXbHlqWmJZRDFGWGFfLWt5ODBzS2dpcDNYRFNpSFA3bjlpQVNTMk9CajlBSjBxZXJGS0JyMW8tcTB3UktVTlc0di1qQkpKVEtxWThPVnVIQ3VBRw?oc=5",
-      "published": "Wed, 30 Dec 2026 01:16:02 GMT",
-      "source": "BBC"
+      "title": "2026 Governor Election Results - AP News",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZWHJqVGFrR1hzNVFwNjI1VVNqbzhXaWE4SVI5VEFYTDlSWllnY19Ha3E2WEFkMXRqaXludDhvUXVQaTR2NC1WeWFWNWpZQ3cwcWc0RXNTM3QtOFFKTGRLaTBENUNMXzlfd1RFUg?oc=5",
+      "published": "Wed, 30 Dec 2026 05:21:35 GMT",
+      "source": "AP News"
     },
     {
       "category": "Climate",
       "region": "World",
-      "title": "Monster storms take aim at California with huge amounts of rain and snow possible - PBS",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbHpOMll5ZTgyLXNueHJPY3NTT2EySG51TUZjSDhEOGRLMHJZRUYwbXEza0RmX0dWV0V2WWtYQy1oT1dkVWt3aUFnWHlyVW9sNDJWOWhsVzdUdHpnSkx2cjh4TWE4QnJwUWJlRklGeTVMQUNxcVRWWDVZVmNBUE1aRGlzZW9rSktJcUZQN0RPYmVUQnI0bVA0Rk9MVG5Kenlubnd6elpQR0FaODVtc0p4QUs1S2JpUmFi?oc=5",
-      "published": "Tue, 29 Dec 2026 21:06:34 GMT",
-      "source": "PBS"
+      "title": "Avalanche kills four soldiers in Indian-administered Kashmir - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeXotZllMX0gwcmNrdENSVDZzdFRNa2k0LXJvdndnd3BPb015MzlCQWdibmdNdDdYRWdYdnZOZlFKVHpYS2Z6ZmRoczRTLVNld0lPTXBQdDU1c0llQVl1TWtFWnp1M21fclJCTEc3ODdHbjRGSk1fS21BczVUb2w2VnRQNkZLUElPdzJNT1lXZmgwMDlKV0UtMU4wLVpQNTVMdFF5MdIBqgFBVV95cUxQTVhNVlJEOXRuU1o5c0dWcWJjRldvRTdpNU5VWW12NHpwMmFVb2pHUzBlamYySmVlaHhEbnY4NnVRdks2OTVMbkFZdXZwZzBleGYxOXlrRHlzcFFja1BUcHZESmg1eHFBOVhhMjJOSVE3Y253eWpTY1F5R2NZazUydEFwQ1FxUDBUdU5HaGoxZ1ExcHh3VnJ6NzVyRnU3Z0NsSEhSOHJ4Q2d3dw?oc=5",
+      "published": "Tue, 29 Dec 2026 13:03:38 GMT",
+      "source": "Al Jazeera"
     },
     {
       "category": "Science",
@@ -114,52 +122,28 @@
       "source": "The Guardian"
     },
     {
-      "category": "Science",
-      "region": "India",
-      "title": "Astronauts complete spacewalk to repair ISS cooling system - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeVJ3Q0VzdW5rX3BCOE8zWlFkdVRHRkVzbFdSZVFPVUVOeWwzOUJIT29WT2RLQ3BUajJKV2wzQ1QzNGZCZmFTTUhHeUhLYm1TbHEzXzJyU2xVQ0ZKdG5tUXRwSEVqSmtHalhUaHk2bDJNWDZHZTNuMzhNY2loY28yUXJZWHFaR1RMbWREdThuMl9Xc2lXUWw2QWxFUzFLbm1sZm9zNDRWY3VobzZpcmxF?oc=5",
-      "published": "Wed, 30 Dec 2026 00:22:51 GMT",
-      "source": "Al Jazeera"
-    },
-    {
-      "category": "Politics",
-      "region": "World",
-      "title": "Government Tacos? Adam Carolla Explains Why Socialism Won’t Work - Goldwater Institute",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQlJBODBENERfSktzeVZPSmNjbTRTaE40RGI1bWhWZ1JMUXJYa1hhVDlkdWhrcHd3aHJnTVRyc3Y1QkVnR1QtVHVfSE15a3NnbXBYZE5IU0FuZFp5OWZ1Tk4xZ0c3NnlxVmVXXy14bVFuNXU1aHRuQzI4MzRaM1hPZmhyU1BGX3ZIbVJ2TmIwZC1oMElFSkdKQW0xcEZEOTg?oc=5",
-      "published": "Tue, 29 Dec 2026 20:14:40 GMT",
-      "source": "Goldwater Institute"
-    },
-    {
-      "category": "Politics",
-      "region": "Pakistan",
-      "title": "Iran warns Seoul over expanding naval operations near Strait of Hormuz - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdXRNODJUbThaUXVRSEs1RXl6b1NBbHp2UWxUbFd5eU9OakRRNGVMcnV1MjdlSnZXNTBnYlFNMExuaGxyS3QxMEhTcnhheEMzdm9yaUJ2VjZDTDVxTG9aWE9sY2JISU4zUkpaY1JDLWVpNzQ5MXBmZzhkeThsdEFLNjd5T1pRV1JnaXotbmp1dDZoU0JtWEJHNlh2QXRLYVBzc2VDTkpUV1ZBR2dVRG5rdkdR0gG3AUFVX3lxTE1mQS0tUmlSZlY3SXVJc0NqWktJMVFpX1NtS0Nfd2ItTXB5UDBDdWVQZXgtU2xKUWJETnVPRWZXeHNQSGRKUGlLeUN3cXFlcTl0Yk80TE54UDVzMUZUbi1uOHFjaG1OdndLck1CMDduMnhmODZEWDdMZWtRRXRhYzhScGcxb0c3aUx3a2ZVbWNHWkpvY0p5aVpsZDV1S2ZtTk5xamdxTlZsTkJ6clJzWUJPVHhGUEFQOA?oc=5",
-      "published": "Tue, 29 Dec 2026 23:53:56 GMT",
-      "source": "Al Jazeera"
-    },
-    {
-      "category": "Politics",
-      "region": "World",
-      "title": "Slovak government office hit by cyberattack, basic services unaffected - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOFhQdGM0ZW9yajhRNG9wbnpkTUZobjB1M01vOFFmT2ZGTUZWUldHMlFpeGJmdHJGOHFLOTc2Sm5acC1WVXBGdE91TVN1TnNNTjdpeGx4bjg0WDRfZGtxamstNUpHTE0xdV9sVUg3OU1TRU1UeU4xMER1NUZUT1lEMVRoQU93MThkMmZoeEkwRmU4MzRFbndobE5jNGtiZmRvd2UtUmxDS3R5YWlkdk0xYTNwY3FSS00?oc=5",
-      "published": "Tue, 29 Dec 2026 19:45:43 GMT",
-      "source": "Reuters"
-    },
-    {
       "category": "Climate",
-      "region": "World",
-      "title": "'Unrelenting' storms set to slam California - France 24",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQclQ5WWY4dFBnaXR2VW9qT1NULVB5WDdMWW95a29fNm9hYkIxSUEyU0JYc0NTdi1wSTIzR3BCSHBENWFyd0Vrdmk2aVlacDM3RHE2b2VndFUwWXN2RGoybjdSNzRuUTV5ZnBkZG9KZl9CTFQwNllfTUZWOW9sanA3azREVWNHWFBUOUlQejB3eHg1UQ?oc=5",
-      "published": "Tue, 29 Dec 2026 19:04:04 GMT",
-      "source": "France 24"
+      "region": "UK",
+      "title": "Climate link found in 19 of 24 extreme events studied in 2026 - Townpress Newspaper",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQS0xPVmZqQm9IYjhNSkNheWw2d2h0VnFtenBCQnpITW15YlJqc0NHU3NnM3Y3b0hOQ3prS0toRWtoaVIwdzRYRm5sMTRNRm9uNEUwOF9fVklyT05BTkRBWVo4NTJ3dm92VE1PdjJHckFCMUstemtOVldUUnBTRk5KS0h0NWxIenhnUGZyY3BMUQ?oc=5",
+      "published": "Tue, 29 Dec 2026 16:12:08 GMT",
+      "source": "Townpress Newspaper"
     },
     {
-      "category": "Climate",
+      "category": "Business",
       "region": "World",
-      "title": "Three killed as nor’easter hits US east coast while powerful storms threaten west - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZTVkQTVhcDVjMFBHMG5GWEF3VHJsNWVLa3A2dHZYeUVtMi04ZUhNbUlTVS0zSzZXYVRYLXJVMDhpbFFFNTdBbFh5QzlWejVGby1HclpHSDE2dGVRclVvVGloeGRHckx6MW9Jdkh6bW81N0NKTC1MZEVuTWp5WjM2dDVlNHhnUmRranc0ZTdhNA?oc=5",
-      "published": "Tue, 29 Dec 2026 18:57:00 GMT",
-      "source": "The Guardian"
+      "title": "After a year of shocks, 5 dangers loom for the economy in 2027 - DW.com",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE96cXl2VUxoZWpJT2ctcm1aLVRzd3Y4WnY0aWpQUTBKTFpRT1JuNXBna1NucXNpTjlFcnFueE1yMWgtSFRxNm5ObVhCNlRjeTd0ZjByVDQ4dmI5clgwbVAzZVhsOGd0djZtak1rekt3WTNoZ9IBckFVX3lxTE9ScHJkaWxFYk8yZWtjR1BQWm9MN1EtVFdOa3FMRmZlTEhqQ1VNLUdpdmItYTkwRjRyRDJoenJXdklnOFZFX2dkcWFNWDRteElwTF9HaTNGQVpuZkN3aEE3YldLU2R6ekhXY0pfb0RJRTB0dw?oc=5",
+      "published": "Tue, 29 Dec 2026 19:36:20 GMT",
+      "source": "DW.com"
+    },
+    {
+      "category": "Politics",
+      "region": "World",
+      "title": "'Rig and die': Nigeria's controversial campaign against voter fraud - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mWG9jMlhQSXp4UkxhakZELUhiaUVjSW1kdDVkdW5CY1lXWTZRcFhVSFlsNGNnQzdHM1JkTlVyWEM4bDQzWmpJakN0YWZwcFBJVThZSzFuYXM5ZUU?oc=5",
+      "published": "Wed, 30 Dec 2026 03:31:51 GMT",
+      "source": "BBC"
     },
     {
       "category": "Business",
@@ -167,6 +151,14 @@
       "title": "Stocks little changed in US, Europe a day after Cuba strike - Reuters",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVzdtTGxvbzF3R25xM0d0MUgwSGgwNVdhYkcxQU1tdjJvN3pMMFFzNk5NbEJQUHlYbFI0aGRFMUdCQVJtRGw4eWJqMWNfSW1yTW1ONVl6ZzNQTGZ4ekNhcDdOMWN4RDktRDBvOWZVb293Y21ZQmZtMC1LZGRpdGFWN3VEOA?oc=5",
       "published": "Tue, 29 Dec 2026 18:55:30 GMT",
+      "source": "Reuters"
+    },
+    {
+      "category": "Politics",
+      "region": "World",
+      "title": "Key points from North Korean leader Kim Jong Un's year-end policy speech - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQamFQQXh5dlRTNUtwR0F5ZUEwaGpWSU02VnpseGpvSzJyWUVNUmNFb3B3ci1iWmdENWRhU3dXc1pjQlZJVVVJSEg5dVdsQzM4bFczUlBaYnhjUWd4WmgzeVFXS0F0emRqbi1GcUdjbXRTdkxCTzQwZk56Z0ZOeXNGcFd4SlJyM3ZWMV9sR0lZY3MxcnNQREtmalg4WkVWNHk1YVJ6czNCNEVUbXZhaXlXMUNjeWk?oc=5",
+      "published": "Wed, 30 Dec 2026 02:47:43 GMT",
       "source": "Reuters"
     },
     {
@@ -178,6 +170,14 @@
       "source": "The Guardian"
     },
     {
+      "category": "Politics",
+      "region": "UK",
+      "title": "Young people have 'important role' in Channel Islands politics - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE84NExUTjJKQ2JsY1VIajJacjc2R2w0WVJQNS1aNU95NXNnQ2x6dk5VVVZOWmladjIwMl9KNnFGNE1mdmh3bVVHUzNKcmh6a1lkdC1ieER2dU00Mm4xZ2c?oc=5",
+      "published": "Wed, 30 Dec 2026 06:38:21 GMT",
+      "source": "BBC"
+    },
+    {
       "category": "Health",
       "region": "India",
       "title": "Committee meets to select director general of Universal Health Insurance Fund - Armenpress",
@@ -186,12 +186,20 @@
       "source": "Armenpress"
     },
     {
-      "category": "Climate",
+      "category": "Politics",
+      "region": "UK",
+      "title": "Year of change for Cambridgeshire politics in 2026 - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8yZlEzT29jUWJudjdkY1Z4dVNDRFBaUnhZVlM5djZHTW9DbGhscWtDS3dPeFhqN2tKbUVobVBOS3hUdDRsbWp0TGVuMUYxcmRkeHp0andFcDV6MUE?oc=5",
+      "published": "Wed, 30 Dec 2026 05:17:01 GMT",
+      "source": "BBC"
+    },
+    {
+      "category": "Politics",
       "region": "World",
-      "title": "Monster storms take aim at California with huge amounts of rain and snow possible - AP News",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTGRTUWlzM3l5Uk9aYmxqMTdmdlZLLUs0aENtaFE1ZXV5ZzdWdjB0cU9sWnRkYVpXWTUzbF95eFFiZnpudHdYaHhFVUtmamsyeGNELWxGWWN0Q0pBTjBkdmdOSWVqRzZjdlNjcWRCWkdDT1E3TE55R3pSQjl1dng5RW9nYk9wUnN0MXhPdU9CSEFCNVk0N1VNQXBQWnY?oc=5",
-      "published": "Tue, 29 Dec 2026 17:55:42 GMT",
-      "source": "AP News"
+      "title": "Convince Me: Nigeria's next election — Does your vote really count? - DW.com",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdHJfNUR5Qml0VnQ4WUthT2c5MWc5MWpHYXcydUx2SUFCOXhVSHlrX3BFS2lUZkNiQjJLZXNiZE5weFh6RjM0Z1NwZEpfcVZ6UzBBY0Q5a1dhY2Z1OXloVWN1UGRaRzFwS3FwdFJDblFiUGxweFA4RnZuR1F1YVVRZnpPMFBLQzRKN2dtMmJyaEFRVFhHWHl5TUJCdHFMUzh1?oc=5",
+      "published": "Wed, 30 Dec 2026 01:05:42 GMT",
+      "source": "DW.com"
     },
     {
       "category": "Science",
@@ -203,51 +211,43 @@
     },
     {
       "category": "Politics",
-      "region": "UK",
-      "title": "Burnham avoids risk of retaliation by pulling punches over Trump’s Cuba strikes - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQeFN4eUIzOVdTZzA4NDZtY2llM2dHMzlHdjhUUjRUN0ZKcExMaGxmNWs5azIwWDF5T3FZOC1kV2JTR3h4cTZkRzNqa0h2OGZud1dIaDg5cDR2bGFFM1ByRTBlam40TG13N1Rsc3ZqaU0xeUI5TlYwbUxoSkkweWRFUHhlcE95SWtCSmc4bGVkdnZnUk4wa09famRhOWMzcjBRVi1ENk56SUxHNzY2YnZTdkFGNml0Ui1NV2dDVE1zblhYZ3l2QWpnVjl2TGRRUQ?oc=5",
-      "published": "Tue, 29 Dec 2026 20:57:00 GMT",
-      "source": "The Guardian"
-    },
-    {
-      "category": "Politics",
-      "region": "India",
-      "title": "As Radomir Saicic wins Serbia's presidency, Student List protest movement gets to work - DW.com",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNR0E2eHNCbVVHM2UyQ0Y3WnliSFlUTkRrUjRKY0p3N19hVlRUYlhoa2x4LXp0SGg1X0tZMTNiZFFXOGMyV1R2WDR1eG4tUlVna0RaeWhSTXhiOC0wSUZDZERaYk9WYmN1YllfR3JEM1d2RERVSHQ0ZElfUEJpakdiOFhtOU1qMjNrR2RYU0hqS1NFX0NidjFlbUJFaE45alkx0gGgAUFVX3lxTE1sTnlXUF9Td0VCdExVQk9Xa3QzTHppdlRwWHJCRTJmWlNDekFnYjgzNjJ3bUR1eG41U1FLM0o3ZDlOOHJmTEJoNC1zVy1WVG4yeG4yTEhGallBdnhkR05mTk82UlI3dWFleEpzaFZGcTNmY0FUTUFWY2xCQkN6c29IZmU4Wkk3RjF5UnhxLXRKZEk2SjZucF9yTnZ1U2hXZFg?oc=5",
-      "published": "Tue, 29 Dec 2026 20:31:35 GMT",
-      "source": "DW.com"
-    },
-    {
-      "category": "Politics",
-      "region": "Pakistan",
-      "title": "Argentina raises price of ‘golden passport’ offering investors citizenship - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOXVGWUdmdkZBbUI4WmJhRWg1NXMwR0FkTk1sRTJGOVJfb0hJRmZfOFppZWN1R09BWDRFUm9DZkp4cFlwT3E4T1hLbjZyc1RuNUxhbUx3NjFUUEV5cmlXTXRpWkVhZnVRcWlEZ0RMS2xZSWJTTjF3ckhTUlp3UGNqb0JlLVZYVmo1NVRPUFY0dk93UU84b0Z6OUtEQVQzczlpdXoyRWpaNmpVY1VxOXNWWjQwc1TSAboBQVVfeXFMTlRmMkRXbWZ4a1duMWhBUDhpTkRNV2lJYlJyMTVSLTRfa0JEaHVKMjlsWDd1UW04ZnVqcUNLdHV5bkJkTlBGN0N2ai1NZEtsU1JaUzVQdzNaVFE1Yk9tblphMlVhSmNYeU9zQkFVNWpHd0txN3UyQ090VmdJMGV2TmRQUDEwNnM3RWZrbVZGT2JxdEotT1U2RV9YNEtFeVdNN3FIUWEwbW5sS2VRekR2MWtIcVF2V0FyTThR?oc=5",
-      "published": "Tue, 29 Dec 2026 20:21:02 GMT",
+      "region": "World",
+      "title": "‘Keeps hope alive’: A year of seeking accountability for US foreign policy - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTE1YX3BuWjQ5RnBFUUhkVEZDZE5MYkJaaTFRUEdwaDk1Q1FpLWY4dUkxRkhWN0ZPLURHal93eXJkbDZVV0tlcUcxME1kalUzZ3BSUHVmelJXZy1fS2tMSWprSjNYTjRRcVpSMmE1NFZSODJxU3lsQTVMejdpc1ZRTTdjb2RWTjREN0lLQ2JiM2V3UEFmRFpfNG03djRKR25qRkhnNUt0N1Vma28yVE1lSzc2MNIBuAFBVV95cUxNRV9jLVJtQ0FISERvMzRaaW5XOWt6SHJHZEM5el9zaGdiWm1ibnJjX3F1eFp1WmFvMlpJZ0pET1h6RjZHNVV5OG5iV1pveEpPMW5aS0ZLcUdWS0VvdUpiVlNrdExfajJ3UVR5NmUtTW5zYnc0MndHdkJaUHZKQUFSeFBsVzRiZ256UGJtejVRUzk1eEVLUFJpa2x5SEo4ZHk5eGJtNkZnSVl2Q3VjbnlkYzZobVdwTFFp?oc=5",
+      "published": "Wed, 30 Dec 2026 00:51:51 GMT",
       "source": "Al Jazeera"
+    },
+    {
+      "category": "Science",
+      "region": "Pakistan",
+      "title": "Watch Weighing the Future of Data Centers in Space - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUGk3TG85Y1VlYkxvZmJzWjdxclNybW5TOXE4ZEVNQkhZR21aZmR2c2tEX05qd251TTVmdVZXZWo4bloyTWp3RUc1ckQwQTkzQjNaVG10a29nWVlZN1U1d1NLcHB5eUVhUlRmS1NwZ29xTEFLSlRiSUxkYVNoS1pxWEkwUGlSNTVJWmFJU2R1NjZkMjYwNldSQU55dTFON2Vr?oc=5",
+      "published": "Tue, 29 Dec 2026 19:04:17 GMT",
+      "source": "Bloomberg.com"
+    },
+    {
+      "category": "Politics",
+      "region": "UK",
+      "title": "UK determined to ‘break link’ with fossil fuels, energy minister says as Rosebank decision looms - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNkpWRUJ5bTZ3Nl9zWllaQTh5WGZ0UEJLVkdQUDlRd0RnVVZWMWJ2clRjWEt3eEN3WWhlQWFKNGw5VzVVTUxKRUtWeGxuWUNoUi1adDVlN1hOV1d6QUFRTDZQaWM5WmJONEd4b2gzTFd5MjFJTkdjdGFGLWx3MFUxWTlvTTdvU2ZzVERHRFB3UGN2ekNiMW1GUGdHVEI4bEJ6TkFvdU5YLXd3Zk5XUk9kZFYwQk9KbGRHV3NSWWFULTZMNU0?oc=5",
+      "published": "Wed, 30 Dec 2026 02:31:00 GMT",
+      "source": "The Guardian"
     },
     {
       "category": "Climate",
       "region": "World",
-      "title": "Climate link found in 19 of 24 extreme events studied in 2026 - Townpress Newspaper",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQS0xPVmZqQm9IYjhNSkNheWw2d2h0VnFtenBCQnpITW15YlJqc0NHU3NnM3Y3b0hOQ3prS0toRWtoaVIwdzRYRm5sMTRNRm9uNEUwOF9fVklyT05BTkRBWVo4NTJ3dm92VE1PdjJHckFCMUstemtOVldUUnBTRk5KS0h0NWxIenhnUGZyY3BMUQ?oc=5",
-      "published": "Tue, 29 Dec 2026 16:12:08 GMT",
-      "source": "Townpress Newspaper"
-    },
-    {
-      "category": "Politics",
-      "region": "World",
-      "title": "'Bigger than Barack Obama's election': Scholars reflect on Mississippi Senate race - NPR",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTXp6WDUteXdmcGYwN3lIekVzM2JVaWo2MjVJb180eHVrZzZhNllELVBsaGFIdUlubjd0MW9IMzJqc2t6cWRVVi1ZQUgxblVUc3U2d2ZiV2NpM0VTcGZ1N0hzY2VTMXRzQjVDb3ZlVkpsNmw1VE9HMzR6Y3RoTGRNbkNqTkdFTE5UU0tXeGtVOHNMZmJtdWpCa1ZKRzRaenFUNWVTQ190Y2xjWTlEQ25mdUwtVWx2bk9xci02Ui1VU0c?oc=5",
-      "published": "Tue, 29 Dec 2026 15:52:49 GMT",
-      "source": "NPR"
+      "title": "Climate change linked to 19 of 24 extreme weather events in 2026: Report - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVkZUdnAxNEU4VTdGVkxJcnhYdlVHMmt3OFdFRGNkS1J5c183YWV1V3J0cVVzYUczVkRfZTVVbjVLWUxZRVBGZThDb2tiWERqU2JMbm4zclRwSkhXVXB0TC1QdkVoYVBrXzJkYTV5OUdiaE1Ya0hINlRUSGlGLUg0UHFFTG1EZS1NYlJHZVFkeTJMNkp6SXlYMkppejd4WWgzOFRwQmdmdFFRWm5IRU11OFF6Y9IBuAFBVV95cUxNaUFEbVdzd2dfb25wdWZZYTRHNUJlYnV6NHJ3WG5IYkZkNmstc0Mwd2pXTFRPcjJST2dfaEs5ZzhoZERJbDdGWWl6RG1Ld0dVU3UwLXNoRDJoaWhqeHZPRVVzRWVjd1B1ZEhZWnVUZE9wZUFQMW52Ulg5aDVMRHMtUGpTd2FuYXhaRUdrdVpVS1lKZTd2bVhqWjBjSzZJbmoyTVVvc0RpekFzemhUN2pNZmhkNjhTc2Jf?oc=5",
+      "published": "Tue, 29 Dec 2026 06:28:15 GMT",
+      "source": "Al Jazeera"
     }
   ],
   "selected": {
-    "category": "Politics",
+    "category": "Climate",
     "region": "World",
-    "title": "Newly released government files show concerns over George Best's funeral funding - BBC",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBaQTY4dF9pYXJsQnUxMy1nV0xrdFF6OUlOWDNFNFpWbHhLNjVTc2VNcHkzOWpPWmN2YVplY05JTTZFY2YyNnk5Z01xRUFYVWhoZFJjSFZHaXgwQTA?oc=5",
-    "published": "Wed, 30 Dec 2026 01:20:21 GMT",
-    "source": "BBC"
+    "title": "War, Extreme Weather Put Crops on Track for Best Year Since 2021 - Bloomberg.com",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOHR5eXFDeUh5anVRNlMtaFF0RU1CN3EyNFF3NDhJRXl1Q1N2bmV2c2daZFcxakpKdDRXa2tkNWdTMEN1MzFBYmdqUGxDWmU1QXRUdFlSLURJNkM4eDhOdUpnVjZXZkdwcXowWnZhYWUyX0o2ZnpqOGxhczVlYUxyc3BLNWo4eml3RkhSSjllRjloSmJJWEx6dURMRy1NOWkzdkZSYVZFZFVCZGp4blN5NTJjSjQ?oc=5",
+    "published": "Wed, 30 Dec 2026 06:00:00 GMT",
+    "source": "Bloomberg.com"
   }
 }
