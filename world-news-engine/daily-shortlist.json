@@ -1,21 +1,125 @@
 {
-  "updated_at": "2026-12-31T08:02:31.802583+00:00",
+  "updated_at": "2026-12-31T11:39:19.012539+00:00",
   "candidates": [
     {
-      "category": "Climate",
+      "category": "Science",
       "region": "World",
-      "title": "China extends tariff suspensions on Canadian farm, seafood goods through 2028 - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNb1kxZEU2Y3dhRHB0N0pvOUhITno0dE5ESzBjSHVib1AxRE1tc2NRaWZaUW15c09OLXdJX1RaOXNVUV9DS1hZZkJaQ09LdjdFRHVDaTEzV1ZuSzVVNmZBVU5QcFdKd0RkbHJfYkVHMEs0ZVBqWjdtdGl2R04wTlBReWZ3X2wtMEN3eWl4M1ZFa0tDS0R4akd1WldwVTlHR1ZDbFotcFcySmpXUHFhTU9zd2poZllTZw?oc=5",
-      "published": "Thu, 31 Dec 2026 03:50:22 GMT",
-      "source": "Reuters"
+      "title": "Biggest space stories of 2026 – from Artemis II to Voyager, strange signals, black holes and... a potato - BBC Sky at Night Magazine",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9CUGtuejJXNUdxT0dsUF9EaFJ2NG5MQl94NzdpdDJVeVZ0SUZSY2V3UUJpTGZSR1Bld1AzUUkyelFDQ1Y5d1YwUTBqWFo2NlhSTVotLTYwUGpqZGxsMEFpWWNBb1VyeWhKTHdfQXZEWlhmV3NSSGRtNA?oc=5",
+      "published": "Thu, 31 Dec 2026 11:01:00 GMT",
+      "source": "BBC Sky at Night Magazine"
+    },
+    {
+      "category": "Science",
+      "region": "World",
+      "title": "Ahead of new era of space exploration, advocates look to expand aerospace medicine - NPR",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSkROLW1QMlFULXNJOGE1SGVicVBrNVk4VnFoaGg4OXctaGtLdnlBTTIwWkt6VzhBWWNEVmdOSzc0YmVwMGxoWEJvdGc5ZW5VV1RjUWo4V3A5T0xhbkktUUhyZV9MbFVqTllJb2JfTEh1Z1FmSkVRZjVRMWZfZ2h2TWU2NTY2NnhvVXlheFZBSE1EYWo1RUpYN3k4ZUdrOGJZVW5Ec0ZJNE9OVlFPVXd2VnpmWDZTVDUxbVRYeE53N19DUkZs?oc=5",
+      "published": "Thu, 31 Dec 2026 09:48:26 GMT",
+      "source": "NPR"
+    },
+    {
+      "category": "Science",
+      "region": "Pakistan",
+      "title": "PIDE seminar seeks national research agenda to turn evidence into action - | Associated Press Of Pakistan",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcFVTNEJkZ3ZWXzl4TldjQ044Q0tSOUlod1daQmpCdzZqd0JZVW1qcTAzOTZDQmVfTTB3SFl3NnkzWnFUOGxLRGowcDhqOVFhNHdzSFFCZFJHeHN1WjE3WjhZcmo3RFdaNU9CM2x3T3VxNFBfazJPbXdwSjZ6dk1lQzB3UDdOUWxuY21aX3p4aTF1WWtjZXJkWHo4Y0laWUVaSHJycjlWUU4?oc=5",
+      "published": "Thu, 31 Dec 2026 10:49:04 GMT",
+      "source": "| Associated Press Of Pakistan"
+    },
+    {
+      "category": "Science",
+      "region": "World",
+      "title": "Brighton astronaut wants to inspire young women into STEM careers - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZRnVpSzlkRVpBT0RObV93dExjWWNKdWpOZGltbFFyQjh6TlRNVGVDYnZOWHVjWV9LTG1lU0RRUEM3VkQ0QVJLWThPazVXLUYxSFdfMklFelhjbkk?oc=5",
+      "published": "Thu, 31 Dec 2026 06:14:43 GMT",
+      "source": "BBC"
+    },
+    {
+      "category": "Science",
+      "region": "World",
+      "title": "New restaurants and retail space are planned near Riverwood Plantation as work moves forward on comm - WRDW",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQ1JMVXlWY0t0dmRadUVYd1pYZmhfc3JFWV9mN3NHU240Y2p3OTZBbTk0YWVGQXdULVJ2V2ZIamtpMWpXRl9oeWp3aHltMGZ3R1ZlazVXVDc2dkxKR01ldlo1cXRURF9fNUVfOGJBakVyeUh0dHhuUXJaSVpkNV9ZbkMwX3k3UnVlcGU4U3E0SjR2VUFSdWxlcmVBMWFsdmE1WUtER1kxcjkzYzBZOFZrYmM3amtkc0F2SHE4OVc1QmdMUUZIVzktMg?oc=5",
+      "published": "Thu, 31 Dec 2026 05:16:00 GMT",
+      "source": "WRDW"
+    },
+    {
+      "category": "Science",
+      "region": "UK",
+      "title": "Scientists taking ingenious steps in search for aliens - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOUx0THMtMy1EY0lzb2FIZzNET21DT3ljQ3BnVDdidWQ5RTAxVGRUTEVnazFZV1h5bVBubkVNclRmeDhlSlJCZVdMTllSX2JXNlR3anVUSWtlcXpOQXBzTkJpQUp4T0llYlBCbk56TzZIMXZscTFhVFZ5UW85Z0o2TElxVm5KUjBtZ3BkVFFMTDJrYzJmUmIydFV4cTJXU3hVSUtDTw?oc=5",
+      "published": "Thu, 31 Dec 2026 08:02:00 GMT",
+      "source": "The Guardian"
+    },
+    {
+      "category": "Science",
+      "region": "UK",
+      "title": "Ramsgate traders fear for high street as 65 shops stand empty - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB5TUI1R3h6ZHBkd0ZrZmU2WUtSblFtV2xnVHBKOHlHeFZHdk5LYVJzbW5SRlhsX05XM1M3OHYyWjVxVl8weFlDSnFMckZsTlNhUjBIYnpLTXZlUnc?oc=5",
+      "published": "Thu, 31 Dec 2026 06:07:10 GMT",
+      "source": "BBC"
+    },
+    {
+      "category": "Science",
+      "region": "UK",
+      "title": "Artist sketches Cerne Abbey dig at feet of chalk giant - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE10S1dzVVdxU3lkeDY4S182aDJhSkx0N1ZyOEpGR1pVVUI2Y3A0Q1hWcnJNU3JQQkpIdC10c2ZaUEZXVXNsOTlQZll1WS10dmtyVlFzVlRPZThNelE?oc=5",
+      "published": "Thu, 31 Dec 2026 06:06:39 GMT",
+      "source": "BBC"
+    },
+    {
+      "category": "Politics",
+      "region": "World",
+      "title": "Ban on Czech beer? Czech Republic looks to restrict nighttime alcohol sales - DW.com",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeDlfQVZaWGFPWFlsS0EwalZSa3dvLUZnaUwyNFBqQWZNMXhxVjE3ZUxldmFxcXpwWmtRM2ExMEc0RTRUWFp3Q2Judy1OZ2t3dTE5TWxvNVZwSHY1Sk5PSy1wbzdZVXAycEszUTVXLW1SMU5KWFhBQkZBeDFEdVNYYTNOOUI5a05IYTRNTVNRVUROTndiRFloQdIBmAFBVV95cUxNWkdRRjdoNVVFX3M0Ykw1Y19wYjVzS3lnbmpFNmJfM0NSLWoycENBcUN3NEowQnJ0RkNJVUNTU0FXS3g2UjNfTEdiQ09tdzBNbV9TZ29PblZ6eXF0MUJSU1VER3ktWGlxV3hxcjU0NnZ4c2l6bU9RTDE1X3dLVVBOaUQ4ZkJWWC1YT0ZIdmFJZFNrWTNfZjhoUw?oc=5",
+      "published": "Thu, 31 Dec 2026 09:51:35 GMT",
+      "source": "DW.com"
     },
     {
       "category": "Climate",
       "region": "World",
-      "title": "Rose Parade postponed as potentially ‘life-threatening’ storm to hit southern California - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZkZ2cGtsckMzRlBIb3NpRlJfWVYwUkEweVB3bXA2TkJrZGJkREFfdnlBVFNMWHN4R1VwSFZhSFBZbE4xdFVCRGlueFB4Q3EzTkNoTWZpVHJQcEVPWVZJMjFWWkNOUWFKVzhmRnNTeElLU2lSWmtpb0E3ekZ4SW4zVExB?oc=5",
-      "published": "Thu, 31 Dec 2026 00:13:00 GMT",
-      "source": "The Guardian"
+      "title": "US west coast hit by extreme weather — is El Niño to blame? - DW.com",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOV29OaFpZVU9ETkthTlJ0am9adEpmQW42M2NiYTdmYng4clpGbmVTaGJuMFJXZ1hWLTA1eTBVcHZFeU5hUUdJODZqNzFCN1lEUDNqblVFempNakJwaFVSOFJvZ3dLV3Z3VlpWc3oydk9Ja0x5ai1UQlJSbS1HOVRvbGgxM3BwbjV4Tzk0X0ZiVGJHczEwVzlDVDBzVlQ1Mnc?oc=5",
+      "published": "Thu, 31 Dec 2026 09:50:32 GMT",
+      "source": "DW.com"
+    },
+    {
+      "category": "Politics",
+      "region": "World",
+      "title": "Former U.S. ambassador on Trump's foreign policy positions and the new Congress - NPR",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMFAzX2FjXzJQSHBoZE1sM2JPT1hFTU9sMkgxcm9iZWdHdjFvSENGeDdvZVhVTE1QYS1SRWZHUlVHQkJ3b3dPU2Y0LXhpLWtZbWU5RkgtRXhEYVdvVUNJSkp3UHhUT2ttUFhiT2lQdDNHOVJMaGxiZ1dCUFZjNDNsdzFWU3ZVQTdOb1RMVTd3eThZLXdJNGVLV2RuR3BYSFpzUmNjQXQ3M3cxaUoxWWluQ3VIOFZrUjZudUdxYlIwZw?oc=5",
+      "published": "Thu, 31 Dec 2026 09:47:47 GMT",
+      "source": "NPR"
+    },
+    {
+      "category": "Business",
+      "region": "World",
+      "title": "Markets in 2026: Bombs, bonds and bots - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54Z0pIOVdzYjJmaVJvVWxDUmdvSjRBbDhkR0MzQ0Z0dnJnNlE5MW9NajhHYUNPOTJXaTl0YjhyU3NnbmNjd3JxRmkxTXJGRURVWXRYRUFrdEc2Y2pHa0x6aWFxdkJVem5XUHFkYkhLVV9CcjVNNVBmdEtEWQ?oc=5",
+      "published": "Thu, 31 Dec 2026 09:46:50 GMT",
+      "source": "Reuters"
+    },
+    {
+      "category": "Politics",
+      "region": "World",
+      "title": "Meloni government becomes longest-serving in postwar Italy - DW.com",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeXhWbVZ4UzJtLVExRVdpV3dVckZWLXR4LUtiaUh3d1hCRC03ZTJmVnpsaFo2aWtkdUltT3l5aGhBcl9UMXZBbk9NS3diLUJzMV9fWFB5b3RKVDFTcnAyc2NodE5HcERQSjlacTZkS3BLYjUybENxaDY0Vy1IUW9pWDdoOEhWbjZGTVZ2akZfVTJoWnkxS0HSAZYBQVVfeXFMTzBPeTE2bzlJWXVLTWg3Q2N1WUZoV1U5cWFrcmJ1b2p3Ykp2Q3NONTNSME1NbjBUOG9pOHphWktWNkxrOTZoZ1YxZGNhcTFNaFJfMGwwUUVnY1hDVXFvR1d1SzIxY0lWb0hoTHU3Rl9sOUxXNVdiRVI0WWswLVhlMWFwdURmVXpGellsZ2RYX0hfWDEzT19R?oc=5",
+      "published": "Thu, 31 Dec 2026 09:21:17 GMT",
+      "source": "DW.com"
+    },
+    {
+      "category": "Politics",
+      "region": "World",
+      "title": "Reform says it would sell Channel 4 to help fund stripped back BBC - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QZTM2ZEJnQ3RxUUhhZE1kSDlENEdXWVR5c1FvQThENjhCOENaSzgzLVBERDI5ZHc0RE4zNVVmS1EycHpMQVpIREllUDdKaWtabW5HZWIxT3BoelE?oc=5",
+      "published": "Thu, 31 Dec 2026 08:54:54 GMT",
+      "source": "BBC"
+    },
+    {
+      "category": "Politics",
+      "region": "World",
+      "title": "Trump signs legislation to ban Chinese cars through at least 2042 - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcGhweTVpTDFOaDlWeDkzLUdjODRUWmhEN0I2M2p0Z0NQMTVHa3M3ellEc05fUGtZR25ULTgtR1ZJX2szT2VkU0tNZktpdG5DWnRMOE1JSjlKVGRTOVpOWEtCWHZPSzAzUGlTVTBqbXIwSUFjTmtOQTNSS3lxdHc5TkRpZTU5YlA2Mzk5UHVtTWFGREQzM0FHQUc0Y2haX1N4ZVg5YW4xQQ?oc=5",
+      "published": "Thu, 31 Dec 2026 08:29:41 GMT",
+      "source": "Reuters"
     },
     {
       "category": "Politics",
@@ -27,27 +131,35 @@
     },
     {
       "category": "Politics",
-      "region": "World",
-      "title": "Trump signs legislation to ban Chinese cars through at least 2042 - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcGhweTVpTDFOaDlWeDkzLUdjODRUWmhEN0I2M2p0Z0NQMTVHa3M3ellEc05fUGtZR25ULTgtR1ZJX2szT2VkU0tNZktpdG5DWnRMOE1JSjlKVGRTOVpOWEtCWHZPSzAzUGlTVTBqbXIwSUFjTmtOQTNSS3lxdHc5TkRpZTU5YlA2Mzk5UHVtTWFGREQzM0FHQUc0Y2haX1N4ZVg5YW4xQQ?oc=5",
-      "published": "Thu, 31 Dec 2026 06:48:38 GMT",
-      "source": "Reuters"
+      "region": "UK",
+      "title": "Trump cannot replicate Venezuela strategy in Cuba, says Florida Republican - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVnIwYmZraUJPNEpKU1BFZ0VWYml5T2J3aEJodGgtSDRmTW1hMDhnR0h3MDNTdm9ub0hvQkFiMk1JU3VDWWpPY2dpejluaXBqRnRrNXBXbEd2dFB2cFo2NFV6Q01STlVkSDJaUmFqR3RiTjVVeVdhbXE4NGFMUmFiVUs1UU0teG9hMjRvUFc1X0NybkFVUlZpMjZB?oc=5",
+      "published": "Thu, 31 Dec 2026 11:00:00 GMT",
+      "source": "The Guardian"
     },
     {
       "category": "Science",
-      "region": "World",
-      "title": "New restaurants and retail space are planned near Riverwood Plantation as work moves forward on comm - WRDW",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQ1JMVXlWY0t0dmRadUVYd1pYZmhfc3JFWV9mN3NHU240Y2p3OTZBbTk0YWVGQXdULVJ2V2ZIamtpMWpXRl9oeWp3aHltMGZ3R1ZlazVXVDc2dkxKR01ldlo1cXRURF9fNUVfOGJBakVyeUh0dHhuUXJaSVpkNV9ZbkMwX3k3UnVlcGU4U3E0SjR2VUFSdWxlcmVBMWFsdmE1WUtER1kxcjkzYzBZOFZrYmM3amtkc0F2SHE4OVc1QmdMUUZIVzktMg?oc=5",
-      "published": "Thu, 31 Dec 2026 05:16:00 GMT",
-      "source": "WRDW"
+      "region": "UK",
+      "title": "‘You’re risking your life’: experts warn against buying weight-loss drugs from unregulated sellers - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdHp4a2NLX2tHS2QtS21reWZJMHhBNFNxTktHVnBTZTYtNnl5N2RhdllEbWhuS2o2QmUtNDREdEUzcTIxMmFoMWw4ekFQYzN2bVlNcmtKN2hnSkt2RlB3Mm9fb0NiNkN6eFcxZTRHenZGZWFNYVpCS0FOYW5ad2drS0taaGdCejRVZDZSX0QzVUhNREpjd3FXeXJJem83MXNzM3VWYVlwaGwwTkdu?oc=5",
+      "published": "Thu, 31 Dec 2026 02:30:00 GMT",
+      "source": "The Guardian"
     },
     {
-      "category": "Health",
+      "category": "Climate",
       "region": "World",
-      "title": "Rising costs, weak infrastructure widen Nigeria’s healthcare gap - The Guardian Nigeria News",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTUQ1UWRtMURVdzRUVktURGtlY2t5ZHVhVEVTRXNZd2NlVVVuejE3YXJ2QXZqTVV3NjVXRTBES2Jqa0NZNlRwNXNaeTdadFRobnQ1cFkzTlhMMUFEUXRWVUJfSWV4Tm01aGV3SHlPMzBhS1JnWFFFSktob0dtM0FvN0pEVmF4N3FkQWV3bWxvTF93UlRBV0NRNG5MZ19MdlZs?oc=5",
-      "published": "Thu, 31 Dec 2026 03:40:09 GMT",
-      "source": "The Guardian Nigeria News"
+      "title": "China Says Climate Adaptation May Cost Over $500 Billion a Year - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMGJGem1XR3ZpTklIMGFsVmM5LUNzUzNzTXFTQmd5enJWMjJiN2dPRFNLWVBZcmFkM3FuV25KU1dUVWstUXdyNjk1ZVNLNVlYelM2UkpKTGJHeHNhYWxRWnB4ams4Y3poM24zTUo2R0NfckJMYmZJQ0hjZVYtbXNEUE04NDIwNFJqQUdVMHQzWEdLTG5DTVdQdFBKTWdZY085T3U4NHh4MXZKVDJfWkVtYlV5NA?oc=5",
+      "published": "Thu, 31 Dec 2026 04:21:00 GMT",
+      "source": "Bloomberg.com"
+    },
+    {
+      "category": "Politics",
+      "region": "UK",
+      "title": "A party, a movement and a bitter row - a year in Jersey politics - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA4ODBJSG0xWUJIemhld0JsOXNDSFI4NG5YNWpOWllvYkNUcHFGS2FUYW5LWFNwZjBrMmJ2X2N2eGliYXJyQUMweXlxb00wX05vdkJ3WlN3YnhtOUxDQkE?oc=5",
+      "published": "Thu, 31 Dec 2026 06:36:00 GMT",
+      "source": "BBC"
     },
     {
       "category": "Business",
@@ -58,12 +170,12 @@
       "source": "The Guardian"
     },
     {
-      "category": "Science",
-      "region": "UK",
-      "title": "Brighton astronaut wants to inspire young women into STEM careers - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9WTExGUDNjaFMwbmhyeDd1dVYzczlCVjNpcl82WFJyT1VCSU1TeGV6eFM2azVHMlVybFR1YWhzQUE0ZHBIaWdtcy1fb2JmeXRTVDVxNWNFU0VqRlhFU0E?oc=5",
-      "published": "Thu, 31 Dec 2026 06:14:43 GMT",
-      "source": "BBC"
+      "category": "Climate",
+      "region": "World",
+      "title": "California Floods Surge Before Fierce El Niño Storm Hits LA - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNd1lSWm1GNGVJZkI5aENRLU9CS1laeG1JY1VkTlpPdS04RjlvUHhnMnZ0cnlvdTlHUUhiTUdoWkRuNkVpeG1sTWU2YXJrVkRXc0VtYi05RXhGVUgyQ2FHdmxrb0RuR2tsRHdSSXJSMk43NEEwSDkwbi1PT0ZGUHh3UlFvRFU0MVdHaWhKdG1hOGVRU0dMT0lIQlZLT2JycENERGR0b2FDa2dkZW1PMGd1ZVhmRQ?oc=5",
+      "published": "Thu, 31 Dec 2026 02:13:00 GMT",
+      "source": "Bloomberg.com"
     },
     {
       "category": "Politics",
@@ -82,28 +194,20 @@
       "source": "The Guardian"
     },
     {
-      "category": "Politics",
+      "category": "Climate",
+      "region": "World",
+      "title": "Rose Parade postponed as potentially ‘life-threatening’ storm to hit southern California - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZkZ2cGtsckMzRlBIb3NpRlJfWVYwUkEweVB3bXA2TkJrZGJkREFfdnlBVFNMWHN4R1VwSFZhSFBZbE4xdFVCRGlueFB4Q3EzTkNoTWZpVHJQcEVPWVZJMjFWWkNOUWFKVzhmRnNTeElLU2lSWmtpb0E3ekZ4SW4zVExB?oc=5",
+      "published": "Thu, 31 Dec 2026 00:13:00 GMT",
+      "source": "The Guardian"
+    },
+    {
+      "category": "Health",
       "region": "UK",
-      "title": "Trump signs bill banning Chinese car sales in US until at least 2042 - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMjkwX015VV9RMW93aU9RSUZEamFnNnRMdzNJVDQzQ19lWEIwZDFoXzV5SS1RYzVmMTF4UG1RYU1iT1pXQVoyNThnRVBIUk50TUhSRmJ3SXN0N0ZSRkF1VnBaNFBWWllIRUVxTWdYR1lPM1p5SVBKWWZrakRjR1lXcFFKX09GVngtNVZQb2xUV2RIVy1yU0xZUTBOYjVaVFBwUkljVEFEVnR6M1RP?oc=5",
-      "published": "Thu, 31 Dec 2026 05:15:00 GMT",
-      "source": "The Guardian"
-    },
-    {
-      "category": "Climate",
-      "region": "World",
-      "title": "WATCH: Los Angeles officials give update on New Year's Eve weather as powerful storm rolls in - PBS",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQeDNzM2ZFbGg1bHdDQkt1TjVORmU4ZUxWUk1paXhzY3BCSzZfV3hvUWtoSHI3YkNxVm1QaTM1d2w1b1poMmNWcHM0cjZpNzlIcHVNZEJGazRWSDZKb3plbURkQkxxY2ZoYmxWLUNyMWxkNTVWNzIyMC1ScXM1Z3hEYjU5R2dJanU5X0dXOTJ4dnoyUkJjamtSQXRBd0c5VlJaejcyaE1VNkpiYjVja0lFYzM1d0haallUekFVUnBaLXNwbHJLM2xyOGJ4Smg?oc=5",
-      "published": "Wed, 30 Dec 2026 16:03:50 GMT",
-      "source": "PBS"
-    },
-    {
-      "category": "Climate",
-      "region": "World",
-      "title": "Global temperatures rise again as record-breaking El Niño wreaks havoc - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRW1jY3QyN1VJOTNxQ0hCdlBwejdMUzFBbUhqN0NoOUpIaFFoSHdna1ktc3dVNW9Ua0o5U3RDV0dXSEoyeXdrSFF2eUFEMVVDbjR0N183Sl9Id19zdWRaejBiTXNMVDR6ZTU4aHhkRDUtUDRKNTR4dVNFQi1zRExXcGhoRC1OX1E1c21YMlBUMEcyZllZWGJfMjJMR2FuR1V3TDBJZlFKUQ?oc=5",
-      "published": "Wed, 30 Dec 2026 16:02:00 GMT",
-      "source": "The Guardian"
+      "title": "Rising costs, weak infrastructure widen Nigeria’s healthcare gap - The Guardian Nigeria News",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTUQ1UWRtMURVdzRUVktURGtlY2t5ZHVhVEVTRXNZd2NlVVVuejE3YXJ2QXZqTVV3NjVXRTBES2Jqa0NZNlRwNXNaeTdadFRobnQ1cFkzTlhMMUFEUXRWVUJfSWV4Tm01aGV3SHlPMzBhS1JnWFFFSktob0dtM0FvN0pEVmF4N3FkQWV3bWxvTF93UlRBV0NRNG5MZ19MdlZs?oc=5",
+      "published": "Thu, 31 Dec 2026 03:40:09 GMT",
+      "source": "The Guardian Nigeria News"
     },
     {
       "category": "Politics",
@@ -136,118 +240,14 @@
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQ25MRy1kX2JBczlwcDQxVTJlY2cxTTk3bnFqeF9UeDN6Y0Y1dkY4WkVoWEVCU3QzbXN5bXQ5OGdDWU1oeFVHQktNUnM3TXRFdzhSMXhQQnJYM0NoVzFMN3hlbXFVbnhLYTdFUjRURlVTNlRsMXVoY2FSN3BRTHBnNlVBdHdKLTFlNEUxbDRETVlvRHBwVEk4NkdpcmsyTGpMWXhUd2c0YU5xZGtldXJySkxjTzU?oc=5",
       "published": "Wed, 30 Dec 2026 23:00:00 GMT",
       "source": "Bloomberg.com"
-    },
-    {
-      "category": "Politics",
-      "region": "UK",
-      "title": "Burnham ‘downgrading aspirations’ on housebuilding, says former Starmer policy chief - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRmd2NkFFby16Y004U0ZWNXgwemk2MWhTeDB0dFJEdkRpdC15SmZrZTh5dVI3RldqazZTT2tMVTR2NW42SEY5b3VsREhUZm1zX05EdXdpeG5fcUVLcTNCSV9WZGlmeWhNNHFiTjh4bER4WGxXR2RQb1M5bUpzZDRLX2lseWZ2c3d3SlRpSGs5OGljS2xaRlp0V3gxbw?oc=5",
-      "published": "Thu, 31 Dec 2026 02:30:00 GMT",
-      "source": "The Guardian"
-    },
-    {
-      "category": "Science",
-      "region": "UK",
-      "title": "‘You’re risking your life’: experts warn against buying weight-loss drugs from unregulated sellers - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdHp4a2NLX2tHS2QtS21reWZJMHhBNFNxTktHVnBTZTYtNnl5N2RhdllEbWhuS2o2QmUtNDREdEUzcTIxMmFoMWw4ekFQYzN2bVlNcmtKN2hnSkt2RlB3Mm9fb0NiNkN6eFcxZTRHenZGZWFNYVpCS0FOYW5ad2drS0taaGdCejRVZDZSX0QzVUhNREpjd3FXeXJJem83MXNzM3VWYVlwaGwwTkdu?oc=5",
-      "published": "Thu, 31 Dec 2026 02:30:00 GMT",
-      "source": "The Guardian"
-    },
-    {
-      "category": "Politics",
-      "region": "Pakistan",
-      "title": "France under 'unprecedented' wave of AI-powered cyberattacks, PM Lecornu says - DW.com",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNd0JRMUc1eVVpU1BPNmxBY1lBWWU4SUtnVDhoYUtqVUR2Q3NRUW0welFUZ2FRczZuZjRiSWhSN0xnWXdVZW9mSzRTa0VxcW5WWXJjaXQwWXcxSFlwUjZaRWtjeEVmcHoyMVBMaFhWQ1k0OWZuZVplSmkyWEdfTXN4dkw5djlwU2xVMm5FU2Z6N0Y3a1VEZURYcG9R0gGaAUFVX3lxTFB6bk9qOGk3TGFxY2VYMmVEeS0zVlVoTjViaXY3TWxQcU9mRG5LMFBJN2ZFMVU3QmdVTnVLZFJ6R21zM2FhOGhMeVVGMm1MNnJsbUEwdWF2RW9oTVJGVGpCZWNLb2c2clNWZjRJMDY3SS03aGZYSHpFRnRZakhfcmhrRkwxREI5NU1LNUlpMWIxajdNRzhKM25sNVE?oc=5",
-      "published": "Thu, 31 Dec 2026 02:20:11 GMT",
-      "source": "DW.com"
-    },
-    {
-      "category": "Science",
-      "region": "UK",
-      "title": "Hangover cure: Your go-to food could be making you feel worse - four swaps to try after drinking - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4wR0NMMDhuejFNbDJSRnA4LUhyTGk3eXdXaVhLdldSZGx3d3dSczlISU9FVFh6aTJraXZ1VUZxZmRyeXRsNU5KQ3pyN01TY2pDRl8yOWE1cXUweTg?oc=5",
-      "published": "Thu, 31 Dec 2026 02:10:25 GMT",
-      "source": "BBC"
-    },
-    {
-      "category": "Politics",
-      "region": "World",
-      "title": "Rams QB Stetson Bennett suspended for violating PED policy - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcmY5ZzZUUVd3ZVBqX3JMbVpuVFFGNGVRUFpPQ2RVenhxM05XTkZqUXBGVFA3ZDd1ajN6Y2hDTGNsNDhjaFJXaTNndmd0TkdxdDBsMEt0TVdFdm0xN0VpZHZyRl8yZ1ZFM29hVVpmZ1hXcXhCRjhoSlViRnVpUGRfX2R4dXVlOGg1VzBBakZnOVFLUVp2QldkWFNLY1N1alNOWXFGYg?oc=5",
-      "published": "Wed, 30 Dec 2026 21:55:55 GMT",
-      "source": "Reuters"
-    },
-    {
-      "category": "Politics",
-      "region": "UK",
-      "title": "Malaysia’s UMNO Delays Decision on Future in Anwar Government - Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMm4xR2Y0dGVNOEtNUzlQOWEtVm9RaUpVZDd1S0hUc2JGc3VJaG9wLW5ZY2ladWJLOGRpbzFVTF9iZFkyY3FlZVI0MkxXcnlpc2F2cEQ3eTNjbl9NQkJBbm1jczV1cFU4cC1CYm02SG5MdUJIOUo2QnFKMTJySUhFMGZRY0ptT0U1dWswYTY4V0h2aHprZ1NuYXdESVViSHZhV19DVlpLUFd2RFRJMTFuNlVR?oc=5",
-      "published": "Thu, 31 Dec 2026 01:52:00 GMT",
-      "source": "Bloomberg.com"
-    },
-    {
-      "category": "Politics",
-      "region": "UK",
-      "title": "Australia’s arts sector sounds alarm on AI copyright plans after invite-only government briefing - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOLWg1ZnAzZWItNnlPeDBhc0hWU3RMTk51VlB6eUlXLUF1cC1URFc1aTI4NnBVNUViTkVydjhZMFI3NU5ONDJGdHNqbFJyRHNiY1BydG9mVHU4RWRrNFE2MkhUcS03QlMyekU5bTN0OUpTd20yR0dlM0pobnpWUlM4UGtMbEFLc1JXMV9jdzJnaXFKMHFvTENVTnNQSV9JUm02ZlZfSThocmNVa202UjdJc29CSmtnMlhZOTdlZkZxNmVVYkNRQlNwRVJBRWZQUTVnelBtMWZpMGE5VU5NdFZvTnFELTQ?oc=5",
-      "published": "Thu, 31 Dec 2026 01:13:00 GMT",
-      "source": "The Guardian"
-    },
-    {
-      "category": "Politics",
-      "region": "Pakistan",
-      "title": "NFL fines Cowboys WR George Pickens $100K for violating media policy - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSXJKdFhxd3E2a2E1QTBJMTZmc2RlamFuX1B4SDI4LW1Ud1pHSTY1S0V2eTVfVzZKZWllOTNQMURjdThLNkNjZW5DRWd0dDI4VDJoTGU1S3BIUWwyMVNBVzFUazc2djZjbWlNdXhEOE5qSkdFWk10bjBMeXdZS25SYk5jSXRPem5MM085VTdKcDlmclE3R3gxdXpnMHRobDV4WUN4ZzdWOWRlYzBLQnpZZA?oc=5",
-      "published": "Thu, 31 Dec 2026 00:21:43 GMT",
-      "source": "Reuters"
-    },
-    {
-      "category": "Politics",
-      "region": "World",
-      "title": "Massachusetts voters said they want more government transparency. Lawmakers say not for them. - PBS",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOYllOSkRYUmdqdnZLY0J5QzBBRjA0c0oxY3Jqb2tPQzYtZm9ldjQ1WWRCQVg3dDkwNzJSS2tKRjJkeU9IWWhhU3lIbmZyNndmX09Rb1FiN080cG9rVW5HdXJINFF1dVJFQ1BWRWVleWNrSVo4X3NCS2dVM21NbVBsQUNnRzJwQ0dtbTYwX1JtdVlwbDhmR012Ri1YM0ZkQ2JtWkZlQlF1NDdBTXBxOV93Q281STAzenM5NVZReVp0Y3M2YzQxWFQ2aw?oc=5",
-      "published": "Wed, 30 Dec 2026 20:07:28 GMT",
-      "source": "PBS"
-    },
-    {
-      "category": "Politics",
-      "region": "World",
-      "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWSmxTLXp4cWtaUm4zeV9IQ2x3RnkwUGRjSDM2ZFBJdVQ2UTk3QnZ3R05lZGFlbzdHVTRONzV5QkhwRE5fUWNhaldEclY1SEZoYWpQWHQ3STRydzA?oc=5",
-      "published": "Wed, 30 Dec 2026 18:49:24 GMT",
-      "source": "BBC"
-    },
-    {
-      "category": "Politics",
-      "region": "UK",
-      "title": "Reform says it would sell Channel 4 to help fund stripped back BBC - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QZTM2ZEJnQ3RxUUhhZE1kSDlENEdXWVR5c1FvQThENjhCOENaSzgzLVBERDI5ZHc0RE4zNVVmS1EycHpMQVpIREllUDdKaWtabW5HZWIxT3BoelE?oc=5",
-      "published": "Wed, 30 Dec 2026 22:00:12 GMT",
-      "source": "BBC"
-    },
-    {
-      "category": "Politics",
-      "region": "World",
-      "title": "Meta drops appeal against €25 million fine for Italy election data collection - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSHE5Si0xWjM5SnJpNWpMT2YyX1lHVjZRbFhoVkI1X2JpeHAzVThmYWo2R3lRcnAzNU5nak9NMnhwYmZYZTI3UGNIZXIxT01OcVItYVcyOFp4bmZjREtsb2NpZ3B3MHdlSS1jV0ZpWjdlb1dwaUtyX3ExUW0zd0dfbFRhRDVCamk5ODVXcFE0cTJpSWlQWmhmN2NCY1d1S3JkaDBiWC1wa055dXI2dk5Xb3lhR016Y2NBWVBZ?oc=5",
-      "published": "Wed, 30 Dec 2026 17:22:54 GMT",
-      "source": "Reuters"
-    },
-    {
-      "category": "Politics",
-      "region": "World",
-      "title": "Greek government bans ministers from testifying in court over wiretapping scandal - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObmczVk92aC1ySUtSMnlYMm9nN1cxZlRPRHQ5VHI3YWhzakV2VnZXNmdZS1BBSXRhWVU1cXBwbzBOZFdhVHN2S0JieDVrOWZ5eVJvaDFKMFhYRG82ZzFiY2VXb1M1dkxFSktfNksydERBdXgwWVkzX0VfWUFxWHdReDExdlhsSGxQdEN4LTBzQTYzT3RqckNOcW9MdlZieEpOM0x3ZHRzSTNRZ0YyU2dHamVDc2xkSTNVbEZ3SW1xZTlxc0RL?oc=5",
-      "published": "Wed, 30 Dec 2026 14:46:09 GMT",
-      "source": "Reuters"
     }
   ],
   "selected": {
-    "category": "Climate",
+    "category": "Science",
     "region": "World",
-    "title": "China extends tariff suspensions on Canadian farm, seafood goods through 2028 - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNb1kxZEU2Y3dhRHB0N0pvOUhITno0dE5ESzBjSHVib1AxRE1tc2NRaWZaUW15c09OLXdJX1RaOXNVUV9DS1hZZkJaQ09LdjdFRHVDaTEzV1ZuSzVVNmZBVU5QcFdKd0RkbHJfYkVHMEs0ZVBqWjdtdGl2R04wTlBReWZ3X2wtMEN3eWl4M1ZFa0tDS0R4akd1WldwVTlHR1ZDbFotcFcySmpXUHFhTU9zd2poZllTZw?oc=5",
-    "published": "Thu, 31 Dec 2026 03:50:22 GMT",
-    "source": "Reuters"
+    "title": "Biggest space stories of 2026 – from Artemis II to Voyager, strange signals, black holes and... a potato - BBC Sky at Night Magazine",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9CUGtuejJXNUdxT0dsUF9EaFJ2NG5MQl94NzdpdDJVeVZ0SUZSY2V3UUJpTGZSR1Bld1AzUUkyelFDQ1Y5d1YwUTBqWFo2NlhSTVotLTYwUGpqZGxsMEFpWWNBb1VyeWhKTHdfQXZEWlhmV3NSSGRtNA?oc=5",
+    "published": "Thu, 31 Dec 2026 11:01:00 GMT",
+    "source": "BBC Sky at Night Magazine"
   }
 }
