@@ -9,8 +9,16 @@ MODEL = os.environ.get("GEMINI_MODEL", "gemini-3.8-flash")
 FEEDS = []
 for region, hl, gl, ceid in [("US","en-US","US","US:en"),("UK","en-GB","GB","GB:en"),("India","en-IN","IN","IN:en")]:
     FEEDS.append(("Trading", "https://news.google.com/rss/search?q="+urllib.parse.quote('(trading OR stock market OR forex OR cryptocurrency OR commodities) when:2d')+f"&hl={hl}&gl={gl}&ceid={ceid}"))
-    FEEDS.append(("AI", "https://news.google.com/rss/search?q="+urllib.parse.quote('(\"artificial intelligence\" OR AI OR machine learning OR generative AI) when:2d')+f"&hl={hl}&gl={gl}&ceid={ceid}"))
-UA = "DARKSTAR-NewsEngine/1.0 (news research; contact: site owner)"
+    FEEDS.append(("AI", "https://news.google.com/rss/search?q="+urllib.parse.quote('("artificial intelligence" OR AI OR machine learning OR generative AI) when:2d')+f"&hl={hl}&gl={gl}&ceid={ceid}"))
+
+BACKUP_FEEDS = [
+    ("Trading", "https://feeds.bbci.co.uk/news/business/rss.xml"),
+    ("Trading", "https://www.cnbc.com/id/100003114/device/rss/rss.html"),
+    ("Trading", "https://feeds.marketwatch.com/marketwatch/topstories/"),
+    ("Trading", "https://www.coindesk.com/arc/outboundfeeds/rss/"),
+    ("AI", "https://techcrunch.com/feed/"),
+    ("AI", "https://www.theverge.com/rss/index.xml"),
+]UA = "DARKSTAR-NewsEngine/1.0 (news research; contact: site owner)"
 
 def get(url):
     # Retry transient RSS throttling/network failures with bounded exponential backoff.
@@ -39,42 +47,55 @@ def get(url):
 
 def collect():
     items=[]
-    for category,url in FEEDS:
+    def add_feed(category, url, label):
         try:
             root=ET.fromstring(get(url))
-            for node in root.findall(".//item"):
-                title=(node.findtext("title") or "").strip()
-                link=(node.findtext("link") or "").strip()
-                pub=(node.findtext("pubDate") or "").strip()
+            nodes=root.findall(".//item")
+            if not nodes:
+                nodes=[node for node in root.iter() if node.tag.rsplit("}",1)[-1]=="entry"]
+            added=0
+            for node in nodes:
+                def child_text(names):
+                    for child in list(node):
+                        if child.tag.rsplit("}",1)[-1] in names:
+                            value=(child.text or "").strip()
+                            if value: return value
+                    return ""
+                title=child_text({"title"})
+                link=child_text({"link"})
+                if not link:
+                    for child in list(node):
+                        if child.tag.rsplit("}",1)[-1]=="link":
+                            link=child.attrib.get("href","").strip()
+                            if link: break
+                pub=child_text({"pubDate","published","updated","date"})
                 source=node.find("source")
                 publisher=(source.text or "").strip() if source is not None else urllib.parse.urlparse(link).netloc
                 if title and link:
-                    items.append({"category":category,"title":title,"url":link,"published":pub,"source":publisher})
+                    items.append({"category":category,"title":title,"url":link,"published":pub,"source":publisher or label})
+                    added+=1
+            print(label, category, "items:", added)
         except Exception as e:
-            print("Google News feed error",category,str(e))
-            # Independent RSS backup source when Google News is throttled or unavailable.
-            terms=("stocks OR forex OR cryptocurrency OR commodities OR trading" if category=="Trading"
-                   else "artificial intelligence OR generative AI OR machine learning OR AI")
-            backup_url="https://www.bing.com/news/search?q="+urllib.parse.quote(terms)+"&format=rss&setlang=en-us"
-            try:
-                backup_root=ET.fromstring(get(backup_url))
-                added=0
-                for node in backup_root.findall(".//item"):
-                    title=(node.findtext("title") or "").strip()
-                    link=(node.findtext("link") or "").strip()
-                    pub=(node.findtext("pubDate") or "").strip()
-                    source=node.find("source")
-                    publisher=(source.text or "").strip() if source is not None else urllib.parse.urlparse(link).netloc
-                    if title and link:
-                        items.append({"category":category,"title":title,"url":link,"published":pub,"source":publisher})
-                        added+=1
-                print("Bing RSS backup",category,"items:",added)
-            except Exception as backup_error:
-                print("Backup RSS feed also unavailable",category,str(backup_error))
+            print(label, category, "feed unavailable:", str(e)[:240])
+
+    for category,url in FEEDS:
+        add_feed(category,url,"Google News")
+    counts={cat:sum(1 for x in items if x["category"]==cat) for cat in ("Trading","AI")}
+    tried={}
+    for category,url in BACKUP_FEEDS:
+        if counts.get(category,0)>=8 or tried.get(category,0)>=3:
+            continue
+        before=len(items)
+        add_feed(category,url,urllib.parse.urlparse(url).netloc)
+        counts[category]=counts.get(category,0)+(len(items)-before)
+        tried[category]=tried.get(category,0)+1
+
     seen=set(); unique=[]
     for x in items:
         key=re.sub(r'[^a-z0-9]+','',x["title"].lower())
-        if key and key not in seen: seen.add(key); unique.append(x)
+        if key and key not in seen:
+            seen.add(key)
+            unique.append(x)
     return unique
 
 def rank_score(item):
@@ -161,7 +182,7 @@ def slugify(s):
 def main():
     if not API_KEY: raise SystemExit("Missing NEWS_GEMINI_API_KEY GitHub Actions secret.")
     candidates=collect()
-    if not candidates: raise SystemExit("No fresh news candidates were retrieved; nothing published.")
+    if not candidates:\n        print("No news candidates from any configured feed; preserving existing articles and exiting successfully.")\n        return
     # Rank by freshness, source reputation signals and headline relevance.
     trading=sorted((x for x in candidates if x["category"]=="Trading"),key=rank_score,reverse=True)[:5]
     ai=sorted((x for x in candidates if x["category"]=="AI"),key=rank_score,reverse=True)[:5]
