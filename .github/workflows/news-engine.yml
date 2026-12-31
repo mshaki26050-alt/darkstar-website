@@ -1,6 +1,11 @@
 name: DARKSTAR Global Trading + AI News Engine
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - 'news-engine/engine.py'
+      - '.github/workflows/news-engine.yml'
   schedule:
     # Five scheduled runs daily at 00:00, 04:00, 08:00, 12:00 and 16:00 Pakistan time (UTC+5).
     - cron: "0 19,23,3,7,11 * * *"
