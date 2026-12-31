@@ -18,7 +18,8 @@ BACKUP_FEEDS = [
     ("Trading", "https://www.coindesk.com/arc/outboundfeeds/rss/"),
     ("AI", "https://techcrunch.com/feed/"),
     ("AI", "https://www.theverge.com/rss/index.xml"),
-]UA = "DARKSTAR-NewsEngine/1.0 (news research; contact: site owner)"
+]
+UA = "DARKSTAR-NewsEngine/1.0 (news research; contact: site owner)"
 
 def get(url):
     # Retry transient RSS throttling/network failures with bounded exponential backoff.
