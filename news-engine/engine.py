@@ -184,7 +184,9 @@ def slugify(s):
 def main():
     if not API_KEY: raise SystemExit("Missing NEWS_GEMINI_API_KEY GitHub Actions secret.")
     candidates=collect()
-    if not candidates:\n        print("No news candidates from any configured feed; preserving existing articles and exiting successfully.")\n        return
+    if not candidates:
+        print("No news candidates from any configured feed; preserving existing articles and exiting successfully.")
+        return
     # Rank by freshness, source reputation signals and headline relevance.
     trading=sorted((x for x in candidates if x["category"]=="Trading"),key=rank_score,reverse=True)[:5]
     ai=sorted((x for x in candidates if x["category"]=="AI"),key=rank_score,reverse=True)[:5]
