@@ -19,6 +19,7 @@ BACKUP_FEEDS = [
     ("AI", "https://techcrunch.com/feed/"),
     ("AI", "https://www.theverge.com/rss/index.xml"),
 ]
+# Syntax validation trigger: feed fallback configuration above.
 UA = "DARKSTAR-NewsEngine/1.0 (news research; contact: site owner)"
 
 def get(url):
