@@ -1,40 +1,60 @@
 {
-  "generated_at": "2027-01-01T04:07:37.843089+00:00",
-  "status": "content_ready_not_auto_published",
+  "generated_at": "2027-01-01T23:48:12.671553+00:00",
+  "status": "campaign_assets_ready_distribution_requires_connected_accounts",
   "campaigns": {
     "global_news": {
-      "audience": "Global readers interested in AI, technology and trading",
-      "destination": "https://www.darkstar.us.mw/news/",
+      "audience": "Global readers interested in AI, technology, markets and verified world news",
+      "destination": "https://darkstar-website.pages.dev/news/",
       "article_posts": [
+        {
+          "article_title": "Google AI Search Adaptation Enters Real Estate as Sector Adjusts to 2027 Discovery Standards",
+          "category": "AI",
+          "url": "https://darkstar-website.pages.dev/news/?utm_source=darkstar_global_news&utm_medium=social&utm_campaign=daily_traffic#google-ai-search-adaptation-enters-real-estate-as-sector-adjusts-to-2027-di",
+          "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRnh5cW43UjhudWo5dG9KNk1PMzhMV2tBQ21Ha0xVQzEwNkt0UTVXbllJSXZoV3VTa3FuVWg1QmJmWnozNW9zdy1nUnZycjh2RG9iOWRVbTduZVJQS21Ca05SREt4czlVcFRLQ2pDbmVZRDdwbUtCQnhrN0ZGbktnc0ZtZ0NlSjVuYkp4dEdZTGx0MkU?oc=5",
+          "facebook": "Google AI Search Adaptation Enters Real Estate as Sector Adjusts to 2027 Discovery Standards\\n\\nHaute Living has issued an AI search checklist aimed at real estate agents navigating Google's evolving discovery ecosystem in 2027, arriving amid broader workplace and systemic shifts driven by artificial intelligence.\\n\\nRead the source-linked report: https://darkstar-website.pages.dev/news/?utm_source=darkstar_global_news&utm_medium=social&utm_campaign=daily_traffic#google-ai-search-adaptation-enters-real-estate-as-sector-adjusts-to-2027-di\\n\\n#WorldNews #AI #Technology",
+          "linkedin": "Google AI Search Adaptation Enters Real Estate as Sector Adjusts to 2027 Discovery Standards\\n\\nHaute Living has issued an AI search checklist aimed at real estate agents navigating Google's evolving discovery ecosystem in 2027, arriving amid broader workplace and systemic shifts driven by artificial intelligence.\\n\\nRead the report and sources: https://darkstar-website.pages.dev/news/?utm_source=darkstar_global_news&utm_medium=social&utm_campaign=daily_traffic#google-ai-search-adaptation-enters-real-estate-as-sector-adjusts-to-2027-di\\n\\n#Technology #GlobalNews #AI",
+          "short_video_script": "Hook: Google AI Search Adaptation Enters Real Estate as Sector Adjusts to 2027 Discovery Standards.\\n\\nWhat the linked report says: Haute Living has issued an AI search checklist aimed at real estate agents navigating Google's evolving discovery ecosystem in 2027, arriving amid broader workplace and systemic shifts driven by artificial intelligence.\\n\\nRead the source-linked report at DARKSTAR: https://darkstar-website.pages.dev/news/?utm_source=darkstar_global_news&utm_medium=social&utm_campaign=daily_traffic#google-ai-search-adaptation-enters-real-estate-as-sector-adjusts-to-2027-di",
+          "disclosure": "AI-assisted editorial summary. Check original sources; developing reports may change."
+        },
+        {
+          "article_title": "India Equity Outlook 2027: Tushar Pradhan Highlights Opportunities in a Directionless Market",
+          "category": "Trading",
+          "url": "https://darkstar-website.pages.dev/news/?utm_source=darkstar_global_news&utm_medium=social&utm_campaign=daily_traffic#india-equity-outlook-2027-tushar-pradhan-highlights-opportunities-in-a-dire",
+          "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYlRWYjhLZHpqWVNnazlyUl9SU1MxdjFtVUZxakY1Ri1pTi1GdnIwX2djU2UzS0RubTc1Z1ZyT0FBY2Q4RHBtLXM0ZGFhcXlsd2lNX2lPU0xsQVBoaTYtOGVlcVd4Ry1wR3dZTW5ZVWh6WFdYM3h5UEhyZkd1MURuTU1IQVhnX3pWQmZXanl4UndqQkw4VnfSAZsBQVVfeXFMUEdmRjZBVkVVcWFlTGJVY0kyY3d1MFZ1R0FkYXpFQVNaZUdYamo2eXh3MmltbXFaSGVOQzBFYTNhS2x5YlZwWnk3bVlrNktvdXhrNm9JeFJmMGR5X0ZPeFlFTGgyNW15X0xKLXFxRlA0RnZFbHBoYTNHYW1TTlptOVN6eW9Rc3lTQS1aTFV6R3VzT0tPOF9tcnduRUU?oc=5",
+          "facebook": "India Equity Outlook 2027: Tushar Pradhan Highlights Opportunities in a Directionless Market\\n\\nAs Indian equity markets begin 2027 with benchmark indices testing key levels, market veteran Tushar Pradhan notes that selective opportunities remain available despite a perceived absence of clear macro direction.\\n\\nRead the source-linked report: https://darkstar-website.pages.dev/news/?utm_source=darkstar_global_news&utm_medium=social&utm_campaign=daily_traffic#india-equity-outlook-2027-tushar-pradhan-highlights-opportunities-in-a-dire\\n\\n#WorldNews #AI #Technology",
+          "linkedin": "India Equity Outlook 2027: Tushar Pradhan Highlights Opportunities in a Directionless Market\\n\\nAs Indian equity markets begin 2027 with benchmark indices testing key levels, market veteran Tushar Pradhan notes that selective opportunities remain available despite a perceived absence of clear macro direction.\\n\\nRead the report and sources: https://darkstar-website.pages.dev/news/?utm_source=darkstar_global_news&utm_medium=social&utm_campaign=daily_traffic#india-equity-outlook-2027-tushar-pradhan-highlights-opportunities-in-a-dire\\n\\n#Technology #GlobalNews #AI",
+          "short_video_script": "Hook: India Equity Outlook 2027: Tushar Pradhan Highlights Opportunities in a Directionless Market.\\n\\nWhat the linked report says: As Indian equity markets begin 2027 with benchmark indices testing key levels, market veteran Tushar Pradhan notes that selective opportunities remain available despite a perceived absence of clear macro direction.\\n\\nRead the source-linked report at DARKSTAR: https://darkstar-website.pages.dev/news/?utm_source=darkstar_global_news&utm_medium=social&utm_campaign=daily_traffic#india-equity-outlook-2027-tushar-pradhan-highlights-opportunities-in-a-dire",
+          "disclosure": "AI-assisted editorial summary. Check original sources; developing reports may change."
+        },
+        {
+          "article_title": "Nature Spotlights Robust AI in Drug Discovery as Infrastructure Demands Surge",
+          "category": "AI",
+          "url": "https://darkstar-website.pages.dev/news/?utm_source=darkstar_global_news&utm_medium=social&utm_campaign=daily_traffic#nature-spotlights-robust-ai-in-drug-discovery-as-infrastructure-demands-sur",
+          "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBTZy1WQnJIY2RsZGtIbEVIdkw4Tlc0NDducW5QZVJRWUc0TXgxN3RyZWJYRkZiejRKNU1qcVhWdVM4Z1ZrNFJETVl5eGhsUEswd0tZWGJMbUc2b3l4TTAtR28zbU5obWtWUUVzem04TUxtLWxfZzQ0Tw?oc=5",
+          "facebook": "Nature Spotlights Robust AI in Drug Discovery as Infrastructure Demands Surge\\n\\nA new editorial feature from Nature highlights the urgent push for robust and generalizable artificial intelligence in biopharma, framing model reliability against massive global compute investments.\\n\\nRead the source-linked report: https://darkstar-website.pages.dev/news/?utm_source=darkstar_global_news&utm_medium=social&utm_campaign=daily_traffic#nature-spotlights-robust-ai-in-drug-discovery-as-infrastructure-demands-sur\\n\\n#WorldNews #AI #Technology",
+          "linkedin": "Nature Spotlights Robust AI in Drug Discovery as Infrastructure Demands Surge\\n\\nA new editorial feature from Nature highlights the urgent push for robust and generalizable artificial intelligence in biopharma, framing model reliability against massive global compute investments.\\n\\nRead the report and sources: https://darkstar-website.pages.dev/news/?utm_source=darkstar_global_news&utm_medium=social&utm_campaign=daily_traffic#nature-spotlights-robust-ai-in-drug-discovery-as-infrastructure-demands-sur\\n\\n#Technology #GlobalNews #AI",
+          "short_video_script": "Hook: Nature Spotlights Robust AI in Drug Discovery as Infrastructure Demands Surge.\\n\\nWhat the linked report says: A new editorial feature from Nature highlights the urgent push for robust and generalizable artificial intelligence in biopharma, framing model reliability against massive global compute investments.\\n\\nRead the source-linked report at DARKSTAR: https://darkstar-website.pages.dev/news/?utm_source=darkstar_global_news&utm_medium=social&utm_campaign=daily_traffic#nature-spotlights-robust-ai-in-drug-discovery-as-infrastructure-demands-sur",
+          "disclosure": "AI-assisted editorial summary. Check original sources; developing reports may change."
+        },
+        {
+          "article_title": "Indian Equities Eye 25,500 Milestone as Markets Enter 2027",
+          "category": "Trading",
+          "url": "https://darkstar-website.pages.dev/news/?utm_source=darkstar_global_news&utm_medium=social&utm_campaign=daily_traffic#indian-equities-eye-25-500-milestone-as-markets-enter-2027",
+          "source_url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNaEtjc1FhRHNZc0F5UTAxLUZIQXdhaXRsU002MUk4TzRjb3V2a3N0TEs3ODI2MTJXNEJzUzFGT2tHWjVQUXJoNkdXSnlFcGN3b3dUNkhaYmNpaG9qWWsxaUlpSU00a0RPbFh2Q3lxVEJpWHJMVzJJT2xtMnZTTzdab0hNdVYtWDQxeXRoeHRwS096aWdNakFUZ29EUWxESHpKaTNid2x6ZnFkWFo3ZG1PWUlaOTBMaHQwZEJ5WkQxN2RvdGp6OGdCSGhzWExGQ0toUzR3WVZWQmlJUkhCejgtNjBRR3VpaEdxamZvUTRfTkRxSHpDN19HMGktMURKZVpUcUg4UkZFdGFVY0RCWVU00gGPAkFVX3lxTE1oS2NzUWFEc1lzQXlRMDEtRkhBd2FpdGxTTTYxSThPNGNvdXZrc3RMSzc4MjYxMlc0QnNTMUZPa0daNVBRcmg2R1dKeUVwY3dvd1Q2SFpiY2lob2pZazFpSWlJTTRrRE9sWHZDeXFUQmlYckxXMklPbG0ydlNPN1pvSE11Vi1YNDF5dGh4dHBLT3ppZ01qQVRnb0RRbERIekppM2J3bHpmcWRYWjdkbU9ZSVo5MExodDBkQnlaRDE3ZG90ano4Z0JIaHNYTEZDS2hTNHdZVlZCaUlSSEJ6OC02MFFHdWloR3FqZm9RNF9ORHFIekM3X0cwaS0xREplWlRxSDhSRkV0YVVjREJZVTQ?oc=5",
+          "facebook": "Indian Equities Eye 25,500 Milestone as Markets Enter 2027\\n\\nAt the start of 2027, Indian market coverage pointed to early optimism for the Nifty index targeting the 25,500 level, following divergent year-end performances across global single stocks.\\n\\nRead the source-linked report: https://darkstar-website.pages.dev/news/?utm_source=darkstar_global_news&utm_medium=social&utm_campaign=daily_traffic#indian-equities-eye-25-500-milestone-as-markets-enter-2027\\n\\n#WorldNews #AI #Technology",
+          "linkedin": "Indian Equities Eye 25,500 Milestone as Markets Enter 2027\\n\\nAt the start of 2027, Indian market coverage pointed to early optimism for the Nifty index targeting the 25,500 level, following divergent year-end performances across global single stocks.\\n\\nRead the report and sources: https://darkstar-website.pages.dev/news/?utm_source=darkstar_global_news&utm_medium=social&utm_campaign=daily_traffic#indian-equities-eye-25-500-milestone-as-markets-enter-2027\\n\\n#Technology #GlobalNews #AI",
+          "short_video_script": "Hook: Indian Equities Eye 25,500 Milestone as Markets Enter 2027.\\n\\nWhat the linked report says: At the start of 2027, Indian market coverage pointed to early optimism for the Nifty index targeting the 25,500 level, following divergent year-end performances across global single stocks.\\n\\nRead the source-linked report at DARKSTAR: https://darkstar-website.pages.dev/news/?utm_source=darkstar_global_news&utm_medium=social&utm_campaign=daily_traffic#indian-equities-eye-25-500-milestone-as-markets-enter-2027",
+          "disclosure": "AI-assisted editorial summary. Check original sources; developing reports may change."
+        },
         {
           "article_title": "Modernizing Public Education: Andhra Pradesh Ties AI Learning and Infrastructure to Enrolment Gains",
           "category": "AI",
-          "url": "https://www.darkstar.us.mw/news/?utm_source=darkstar_global_news&utm_medium=social&utm_campaign=daily_traffic#modernizing-public-education-andhra-pradesh-ties-ai-learning-and-infrastruc",
+          "url": "https://darkstar-website.pages.dev/news/?utm_source=darkstar_global_news&utm_medium=social&utm_campaign=daily_traffic#modernizing-public-education-andhra-pradesh-ties-ai-learning-and-infrastruc",
           "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOU1lWdjB3aWxydGk0NEtvcXZPeUFoUjV0ZFVMTFFMRy1USG9mcU5lNGNoZGMzekxzNk5Tb2dZbGU4VXVlRTRJTTdYRlhETDJmYWlqWU0zMVg1MWNFcE9DWXFwZzF5Wi1BQy1SaExORk9QY2Y0MzhqdTk5NlRLR2NUT1RUSzI1R1F0cERiLXBWWkZFT2tBbUIwQ2lldGNIeGptYllDdHFKUmR1OGVmeThGdGFxLWFWZWNqc2FpQ2RB?oc=5",
-          "linkedin": "Modernizing Public Education: Andhra Pradesh Ties AI Learning and Infrastructure to Enrolment Gains\n\nState-run schools in Andhra Pradesh are seeing a boost in enrolment following upgrades to physical facilities, the introduction of AI-assisted learning, and enhanced nutrition programs, reflecting broader regional shifts in education technology and workforce preparation.\n\nRead the source-linked analysis: https://www.darkstar.us.mw/news/?utm_source=darkstar_global_news&utm_medium=social&utm_campaign=daily_traffic#modernizing-public-education-andhra-pradesh-ties-ai-learning-and-infrastruc\n\n#AI #Technology #GlobalMarkets",
-          "facebook": "Modernizing Public Education: Andhra Pradesh Ties AI Learning and Infrastructure to Enrolment Gains\n\nState-run schools in Andhra Pradesh are seeing a boost in enrolment following upgrades to physical facilities, the introduction of AI-assisted learning, and enhanced nutrition programs, reflecting broader regional shifts in education technology and workforce preparation.\n\nRead more: https://www.darkstar.us.mw/news/?utm_source=darkstar_global_news&utm_medium=social&utm_campaign=daily_traffic#modernizing-public-education-andhra-pradesh-ties-ai-learning-and-infrastruc",
-          "short_video_script": "Hook: Modernizing Public Education: Andhra Pradesh Ties AI Learning and Infrastructure to Enrolment Gains.\nContext: State-run schools in Andhra Pradesh are seeing a boost in enrolment following upgrades to physical facilities, the introduction of AI-assisted learning, and enhanced nutrition programs, reflecting broader regional shifts in education technology and workforce preparation.\nRead the full source-linked analysis at DARKSTAR Global News.",
-          "disclosure": "AI-assisted editorial content; verify the linked sources before sharing."
-        },
-        {
-          "article_title": "When Crisis Catalyzes Commitment: Analyzing Bloomberg’s 1987 Crash Retrospective",
-          "category": "Trading",
-          "url": "https://www.darkstar.us.mw/news/?utm_source=darkstar_global_news&utm_medium=social&utm_campaign=daily_traffic#when-crisis-catalyzes-commitment-analyzing-bloomberg-s-1987-crash-retrospec",
-          "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaDZmWlNvTm05TU9pcUNaSURHcktnLWV0bTA2Mi1pekNUVHNwTENIa2F2LVFEckxjS2lDenZ3WndxUVROSkp6ZHBqNUhZd1NTdVBpRGF4Tkc4dnZTMkR5WExQSk82d0g2MFFXLUlwZ2g2Q0tFdGVvclFCdDhObTVZcUtSM2h4cklzbW82NzE3S1drUDZLRHNEQ29NV0tGWGtIR1dfb3EwMjB4MVp6?oc=5",
-          "linkedin": "When Crisis Catalyzes Commitment: Analyzing Bloomberg’s 1987 Crash Retrospective\n\nA Bloomberg retrospective highlights how the historic 1987 stock market crash culminated in a marriage proposal, illustrating the unexpected personal milestones that emerge during severe market disruptions.\n\nRead the source-linked analysis: https://www.darkstar.us.mw/news/?utm_source=darkstar_global_news&utm_medium=social&utm_campaign=daily_traffic#when-crisis-catalyzes-commitment-analyzing-bloomberg-s-1987-crash-retrospec\n\n#AI #Technology #GlobalMarkets",
-          "facebook": "When Crisis Catalyzes Commitment: Analyzing Bloomberg’s 1987 Crash Retrospective\n\nA Bloomberg retrospective highlights how the historic 1987 stock market crash culminated in a marriage proposal, illustrating the unexpected personal milestones that emerge during severe market disruptions.\n\nRead more: https://www.darkstar.us.mw/news/?utm_source=darkstar_global_news&utm_medium=social&utm_campaign=daily_traffic#when-crisis-catalyzes-commitment-analyzing-bloomberg-s-1987-crash-retrospec",
-          "short_video_script": "Hook: When Crisis Catalyzes Commitment: Analyzing Bloomberg’s 1987 Crash Retrospective.\nContext: A Bloomberg retrospective highlights how the historic 1987 stock market crash culminated in a marriage proposal, illustrating the unexpected personal milestones that emerge during severe market disruptions.\nRead the full source-linked analysis at DARKSTAR Global News.",
-          "disclosure": "AI-assisted editorial content; verify the linked sources before sharing."
-        },
-        {
-          "article_title": "Nvidia's AI Accelerator Dominance Faces Pressure as Google and AMD Gain Ground",
-          "category": "AI",
-          "url": "https://www.darkstar.us.mw/news/?utm_source=darkstar_global_news&utm_medium=social&utm_campaign=daily_traffic#nvidia-s-ai-accelerator-dominance-faces-pressure-as-google-and-amd-gain-gro",
-          "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOX052T242T29yYkJDNkRjLUxJLUk5UmNTSTRxVEJjTDBtcXZMMklLNWw5SXRuSW8waUhNWVdlM0hFQ1VBQkpZRmsxRWl4aTBjVlpZc1M1UkdjTFZIdzhJeDhkWWVzUFFMR0pCNGM2SjhnMURieXZNX0gxXzZoUmNtampPYjg2ZEJrWlhnTkRaZTRTY05RS0E?oc=5",
-          "linkedin": "Nvidia's AI Accelerator Dominance Faces Pressure as Google and AMD Gain Ground\n\nA report indicates that Nvidia's commanding grip on the artificial intelligence semiconductor sector is beginning to loosen amid rising competition from Google and AMD.\n\nRead the source-linked analysis: https://www.darkstar.us.mw/news/?utm_source=darkstar_global_news&utm_medium=social&utm_campaign=daily_traffic#nvidia-s-ai-accelerator-dominance-faces-pressure-as-google-and-amd-gain-gro\n\n#AI #Technology #GlobalMarkets",
-          "facebook": "Nvidia's AI Accelerator Dominance Faces Pressure as Google and AMD Gain Ground\n\nA report indicates that Nvidia's commanding grip on the artificial intelligence semiconductor sector is beginning to loosen amid rising competition from Google and AMD.\n\nRead more: https://www.darkstar.us.mw/news/?utm_source=darkstar_global_news&utm_medium=social&utm_campaign=daily_traffic#nvidia-s-ai-accelerator-dominance-faces-pressure-as-google-and-amd-gain-gro",
-          "short_video_script": "Hook: Nvidia's AI Accelerator Dominance Faces Pressure as Google and AMD Gain Ground.\nContext: A report indicates that Nvidia's commanding grip on the artificial intelligence semiconductor sector is beginning to loosen amid rising competition from Google and AMD.\nRead the full source-linked analysis at DARKSTAR Global News.",
-          "disclosure": "AI-assisted editorial content; verify the linked sources before sharing."
+          "facebook": "Modernizing Public Education: Andhra Pradesh Ties AI Learning and Infrastructure to Enrolment Gains\\n\\nState-run schools in Andhra Pradesh are seeing a boost in enrolment following upgrades to physical facilities, the introduction of AI-assisted learning, and enhanced nutrition programs, reflecting broader regional shifts in education technology and workforce preparation.\\n\\nRead the source-linked report: https://darkstar-website.pages.dev/news/?utm_source=darkstar_global_news&utm_medium=social&utm_campaign=daily_traffic#modernizing-public-education-andhra-pradesh-ties-ai-learning-and-infrastruc\\n\\n#WorldNews #AI #Technology",
+          "linkedin": "Modernizing Public Education: Andhra Pradesh Ties AI Learning and Infrastructure to Enrolment Gains\\n\\nState-run schools in Andhra Pradesh are seeing a boost in enrolment following upgrades to physical facilities, the introduction of AI-assisted learning, and enhanced nutrition programs, reflecting broader regional shifts in education technology and workforce preparation.\\n\\nRead the report and sources: https://darkstar-website.pages.dev/news/?utm_source=darkstar_global_news&utm_medium=social&utm_campaign=daily_traffic#modernizing-public-education-andhra-pradesh-ties-ai-learning-and-infrastruc\\n\\n#Technology #GlobalNews #AI",
+          "short_video_script": "Hook: Modernizing Public Education: Andhra Pradesh Ties AI Learning and Infrastructure to Enrolment Gains.\\n\\nWhat the linked report says: State-run schools in Andhra Pradesh are seeing a boost in enrolment following upgrades to physical facilities, the introduction of AI-assisted learning, and enhanced nutrition programs, reflecting broader regional shifts in education technology and workforce preparation.\\n\\nRead the source-linked report at DARKSTAR: https://darkstar-website.pages.dev/news/?utm_source=darkstar_global_news&utm_medium=social&utm_campaign=daily_traffic#modernizing-public-education-andhra-pradesh-ties-ai-learning-and-infrastruc",
+          "disclosure": "AI-assisted editorial summary. Check original sources; developing reports may change."
         }
       ],
       "channels": [
@@ -43,27 +63,31 @@
         "YouTube Shorts",
         "TikTok"
       ],
-      "note": "Posts are prepared for review. No social account is auto-posted until an approved publishing integration is connected."
+      "note": "Share selectively where permitted. No spam, fake engagement, automated comments or click incentives."
     },
     "us_business": {
-      "audience": "US shops, hotels, schools and local businesses",
-      "destination": "https://www.darkstar.us.mw/?utm_source=darkstar_us_business&utm_medium=social&utm_campaign=daily_traffic#contact",
-      "daily_topic": "A website should answer three questions quickly",
-      "linkedin": "A website should answer three questions quickly\n\nCan a visitor understand what you offer, where you serve, and how to contact you within a few seconds? Review your homepage on mobile, simplify the next step, and make contact details easy to find.\n\nNeed help reviewing your website or business workflow? Talk to DARKSTAR: https://www.darkstar.us.mw/?utm_source=darkstar_us_business&utm_medium=social&utm_campaign=daily_traffic#contact\n\n#SmallBusiness #WebsiteDesign #BusinessAutomation",
-      "facebook": "A website should answer three questions quickly\n\nCan a visitor understand what you offer, where you serve, and how to contact you within a few seconds? Review your homepage on mobile, simplify the next step, and make contact details easy to find.\n\nNeed help reviewing your website or business workflow? Talk to DARKSTAR: https://www.darkstar.us.mw/?utm_source=darkstar_us_business&utm_medium=social&utm_campaign=daily_traffic#contact\n\n#SmallBusiness #WebsiteDesign #BusinessAutomation",
-      "short_video_script": "Opening: A website should answer three questions quickly.\n\nCan a visitor understand what you offer, where you serve, and how to contact you within a few seconds? Review your homepage on mobile, simplify the next step, and make contact details easy to find.\n\nCall to action: Ask DARKSTAR for a website or workflow review.",
+      "audience": "US shops, hotels, schools and local service businesses",
+      "destination": "https://darkstar-website.pages.dev/?utm_source=darkstar_us_business&utm_medium=social&utm_campaign=daily_traffic#contact",
+      "daily_topic": "Turn website visits into qualified enquiries",
+      "linkedin": "US small-business owners: does your website turn visitors into enquiries? Make your services, service area, trust proof and contact route clear on mobile. DARKSTAR builds websites and practical business automations. Request a review: https://darkstar-website.pages.dev/?utm_source=darkstar_us_business&utm_medium=social&utm_campaign=daily_traffic#contact\\n\\n#SmallBusiness #WebDesign #BusinessAutomation",
+      "facebook": "US small-business owners: does your website turn visitors into enquiries? Make your services, service area, trust proof and contact route clear on mobile. DARKSTAR builds websites and practical business automations. Request a review: https://darkstar-website.pages.dev/?utm_source=darkstar_us_business&utm_medium=social&utm_campaign=daily_traffic#contact",
+      "short_video_script": "Hook: Your website should generate enquiries, not just look good.\\n\\nShow three checks: clear service, trust proof and easy mobile contact.\\n\\nCTA: Request a DARKSTAR website review.",
       "channels": [
         "Facebook",
         "LinkedIn",
         "YouTube Shorts",
         "TikTok"
       ],
-      "note": "Educational content only. No automated cold messages, scraped lead lists, or mass outreach."
+      "note": "Educational content only. No scraped lead lists, unsolicited bulk DMs or misleading claims."
     }
   },
   "measurement": {
     "utm_campaign": "daily_traffic",
-    "analytics": "Not connected yet; visitor totals must come from a real analytics provider.",
-    "next_step": "Connect privacy-conscious website analytics and approved social publishing accounts."
+    "analytics": "Not connected; generated links are not visitor counts.",
+    "distribution": "Content assets are generated. Automatic posting requires authenticated platform integrations and user approval.",
+    "global_articles_used": 56,
+    "worldwide_articles_used": 0,
+    "unique_articles_used": 56,
+    "revenue": "Never estimated from content or clicks; use provider-verified reports only."
   }
-}
+}\n
