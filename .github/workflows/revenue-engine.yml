@@ -1,0 +1,69 @@
+name: DARKSTAR Revenue Readiness Engine
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'revenue-engine/**'
+      - 'revenue/config.json'
+      - 'traffic/daily-pack.json'
+      - 'news/articles.json'
+      - 'world-news/articles.json'
+      - '.github/workflows/revenue-engine.yml'
+  schedule:
+    - cron: "30 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: darkstar-revenue-engine
+  cancel-in-progress: false
+
+jobs:
+  build-revenue-status:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Download revenue engine and public operational inputs
+        run: |
+          mkdir -p revenue-engine revenue traffic news world-news
+          curl --fail --location --retry 3 https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/main/revenue-engine/engine.py -o revenue-engine/engine.py
+          curl --fail --location --retry 3 https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/main/revenue/config.json -o revenue/config.json
+          curl --fail --location --retry 3 https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/main/traffic/daily-pack.json -o traffic/daily-pack.json || true
+          curl --fail --location --retry 3 https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/main/news/articles.json -o news/articles.json || true
+          curl --fail --location --retry 3 https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/main/world-news/articles.json -o world-news/articles.json || true
+      - name: Build revenue readiness status
+        run: python revenue-engine/engine.py
+      - name: Publish public operational status
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPOSITORY: ${{ github.repository }}
+        run: |
+          python - <<'PY'
+          import os, json, base64, urllib.request, urllib.error
+          repo=os.environ["REPOSITORY"]; token=os.environ["GH_TOKEN"]
+          path="revenue/status.json"
+          raw=open(path,"rb").read()
+          headers={"Authorization":"Bearer "+token,"Accept":"application/vnd.github+json","X-GitHub-Api-Version":"2022-11-28","User-Agent":"DARKSTAR-RevenueEngine"}
+          url=f"https://api.github.com/repos/{repo}/contents/{path}"
+          try:
+              req=urllib.request.Request(url,headers=headers)
+              with urllib.request.urlopen(req) as response: current=json.loads(response.read())
+              if base64.b64decode(current["content"])==raw:
+                  print("Revenue status unchanged."); raise SystemExit(0)
+              sha=current["sha"]
+          except urllib.error.HTTPError as e:
+              if e.code!=404: raise
+              sha=None
+          payload={"message":"Update DARKSTAR revenue readiness status","content":base64.b64encode(raw).decode(),"branch":"main"}
+          if sha: payload["sha"]=sha
+          req=urllib.request.Request(url,data=json.dumps(payload).encode(),headers={**headers,"Content-Type":"application/json"},method="PUT")
+          with urllib.request.urlopen(req) as response: result=json.loads(response.read())
+          print("Revenue readiness published:",result["commit"]["sha"])
+          PY
