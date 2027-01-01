@@ -45,9 +45,9 @@ def main():
             "category": article.get("category", "World"),
             "url": url,
             "source_url": article.get("source_url", ""),
-            "facebook": f"{title}\\n\\n{summary}\\n\\nRead the source-linked report: {url}\\n\\n#WorldNews #AI #Technology",
-            "linkedin": f"{title}\\n\\n{summary}\\n\\nRead the report and sources: {url}\\n\\n#Technology #GlobalNews #AI",
-            "short_video_script": f"Hook: {title}.\\n\\nWhat the linked report says: {summary}\\n\\nRead the source-linked report at DARKSTAR: {url}",
+            "facebook": f"{title}\n\n{summary}\n\nRead the source-linked report: {url}\n\n#WorldNews #AI #Technology",
+            "linkedin": f"{title}\n\n{summary}\n\nRead the report and sources: {url}\n\n#Technology #GlobalNews #AI",
+            "short_video_script": f"Hook: {title}.\n\nWhat the linked report says: {summary}\n\nRead the source-linked report at DARKSTAR: {url}",
             "disclosure": "AI-assisted editorial summary. Check original sources; developing reports may change."
         })
 
@@ -72,9 +72,9 @@ def main():
                 "audience": "US shops, hotels, schools and local service businesses",
                 "destination": business_url,
                 "daily_topic": "Turn website visits into qualified enquiries",
-                "linkedin": business_copy + "\\n\\n#SmallBusiness #WebDesign #BusinessAutomation",
+                "linkedin": business_copy + "\n\n#SmallBusiness #WebDesign #BusinessAutomation",
                 "facebook": business_copy,
-                "short_video_script": "Hook: Your website should generate enquiries, not just look good.\\n\\nShow three checks: clear service, trust proof and easy mobile contact.\\n\\nCTA: Request a DARKSTAR website review.",
+                "short_video_script": "Hook: Your website should generate enquiries, not just look good.\n\nShow three checks: clear service, trust proof and easy mobile contact.\n\nCTA: Request a DARKSTAR website review.",
                 "channels": ["Facebook", "LinkedIn", "YouTube Shorts", "TikTok"],
                 "note": "Educational content only. No scraped lead lists, unsolicited bulk DMs or misleading claims."
             }
@@ -90,7 +90,7 @@ def main():
         }
     }
     Path("traffic").mkdir(exist_ok=True)
-    Path("traffic/daily-pack.json").write_text(json.dumps(pack, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+    Path("traffic/daily-pack.json").write_text(json.dumps(pack, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"Traffic pack generated: {len(posts)} news assets; US business campaign ready.")
     print("Distribution remains disabled until social integrations are connected.")
 
