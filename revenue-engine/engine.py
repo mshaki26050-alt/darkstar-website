@@ -29,10 +29,10 @@ report = {
     "integrations": {
         "adsterra": {
             "account_status": ad.get("account_status", "unknown"),
-            "tracking_status": "needs_ad_unit_code",
+            "tracking_status": "ad_unit_configured_pending_provider_analytics" if ad.get("ad_unit_code_configured") else "needs_ad_unit_code",
             "verified_revenue": None,
             "currency": "USD",
-            "next_action": "Add the approved Adsterra ad unit using its official code and confirm the site is allowed in the account."
+            "next_action": "Confirm the site is approved in Adsterra and connect/import official impression and earnings reports; never infer revenue from page views."
         },
         "partnerstack": {
             "account_status": partner.get("account_status", "unknown"),
@@ -55,7 +55,7 @@ report = {
         "note": "Article and campaign counts are operational inputs, not visitor or earnings figures."
     },
     "revenue_streams": [
-        {"name": "Display advertising", "status": "setup_required", "verified_revenue": None, "currency": "USD"},
+        {"name": "Display advertising", "status": "ad_unit_configured_pending_provider_verification" if ad.get("ad_unit_code_configured") else "setup_required", "verified_revenue": None, "currency": "USD"},
         {"name": "Affiliate commissions", "status": "pending_partner_approval", "verified_revenue": None, "currency": "USD"},
         {"name": "Invoice Chaser AI subscriptions", "status": "product_not_live", "verified_revenue": None, "currency": "USD"},
         {"name": "Web agency leads and projects", "status": "lead_tracking_not_connected", "verified_revenue": None, "currency": "USD"}
