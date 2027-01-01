@@ -1,0 +1,22 @@
+{
+  "adsterra": {
+    "account_status": "approved",
+    "account_site_approval": "needs_confirmation",
+    "account_id_configured": false,
+    "ad_unit_code_configured": false
+  },
+  "partnerstack": {
+    "account_status": "pending",
+    "reporting_integration_configured": false
+  },
+  "social_publishing": {
+    "account_status": "not_connected",
+    "auto_publish": false
+  },
+  "policy": {
+    "allow_incentivized_clicks": false,
+    "allow_automated_clicks": false,
+    "require_affiliate_disclosure": true,
+    "require_provider_verified_revenue": true
+  }
+}
