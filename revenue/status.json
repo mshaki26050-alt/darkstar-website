@@ -1,0 +1,66 @@
+{
+  "generated_at": "2027-01-01T23:12:01.466925+00:00",
+  "engine": "DARKSTAR Revenue Readiness Engine",
+  "mode": "readiness_only",
+  "financial_truth": "No earnings are inferred. Revenue remains unverified until official provider reports or payment records are imported.",
+  "integrations": {
+    "adsterra": {
+      "account_status": "approved",
+      "tracking_status": "needs_ad_unit_code",
+      "verified_revenue": null,
+      "currency": "USD",
+      "next_action": "Add the approved Adsterra ad unit using its official code and confirm the site is allowed in the account."
+    },
+    "partnerstack": {
+      "account_status": "pending",
+      "tracking_status": "blocked_pending_approval",
+      "verified_commission": null,
+      "currency": "USD",
+      "next_action": "Wait for approval; then connect an official reporting/export integration and add disclosed affiliate links."
+    },
+    "social_publishing": {
+      "account_status": "not_connected",
+      "auto_publish": false,
+      "next_action": "Connect approved platform publishing integrations before enabling automatic posting."
+    }
+  },
+  "traffic_inputs": {
+    "daily_campaign_pack_available": true,
+    "global_news_articles": 55,
+    "worldwide_news_articles": 25,
+    "visitor_analytics_verified": false,
+    "note": "Article and campaign counts are operational inputs, not visitor or earnings figures."
+  },
+  "revenue_streams": [
+    {
+      "name": "Display advertising",
+      "status": "setup_required",
+      "verified_revenue": null,
+      "currency": "USD"
+    },
+    {
+      "name": "Affiliate commissions",
+      "status": "pending_partner_approval",
+      "verified_revenue": null,
+      "currency": "USD"
+    },
+    {
+      "name": "Invoice Chaser AI subscriptions",
+      "status": "product_not_live",
+      "verified_revenue": null,
+      "currency": "USD"
+    },
+    {
+      "name": "Web agency leads and projects",
+      "status": "lead_tracking_not_connected",
+      "verified_revenue": null,
+      "currency": "USD"
+    }
+  ],
+  "controls": {
+    "fake_traffic_or_clicks": "prohibited",
+    "automatic_social_publishing": false,
+    "revenue_guarantee": false,
+    "provider_reports_required": true
+  }
+}
