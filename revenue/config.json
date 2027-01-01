@@ -3,7 +3,7 @@
     "account_status": "approved",
     "account_site_approval": "needs_confirmation",
     "account_id_configured": false,
-    "ad_unit_code_configured": false
+    "ad_unit_code_configured": true
   },
   "partnerstack": {
     "account_status": "pending",
