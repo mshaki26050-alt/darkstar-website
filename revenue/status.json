@@ -1,15 +1,15 @@
 {
-  "generated_at": "2027-01-01T23:12:01.466925+00:00",
+  "generated_at": "2027-01-01T23:44:41.478489+00:00",
   "engine": "DARKSTAR Revenue Readiness Engine",
   "mode": "readiness_only",
   "financial_truth": "No earnings are inferred. Revenue remains unverified until official provider reports or payment records are imported.",
   "integrations": {
     "adsterra": {
       "account_status": "approved",
-      "tracking_status": "needs_ad_unit_code",
+      "tracking_status": "ad_unit_configured_pending_provider_analytics",
       "verified_revenue": null,
       "currency": "USD",
-      "next_action": "Add the approved Adsterra ad unit using its official code and confirm the site is allowed in the account."
+      "next_action": "Confirm the site is approved in Adsterra and connect/import official impression and earnings reports; never infer revenue from page views."
     },
     "partnerstack": {
       "account_status": "pending",
@@ -26,15 +26,15 @@
   },
   "traffic_inputs": {
     "daily_campaign_pack_available": true,
-    "global_news_articles": 55,
-    "worldwide_news_articles": 25,
+    "global_news_articles": 56,
+    "worldwide_news_articles": 26,
     "visitor_analytics_verified": false,
     "note": "Article and campaign counts are operational inputs, not visitor or earnings figures."
   },
   "revenue_streams": [
     {
       "name": "Display advertising",
-      "status": "setup_required",
+      "status": "ad_unit_configured_pending_provider_verification",
       "verified_revenue": null,
       "currency": "USD"
     },
