@@ -1,46 +1,74 @@
 {
-  "generated_at": "2027-01-02T10:43:11.933684+00:00",
+  "generated_at": "2027-01-02T11:25:24.861570+00:00",
   "engine": "DARKSTAR Revenue Readiness Engine",
   "mode": "readiness_only",
   "financial_truth": "No earnings are inferred. Revenue remains unverified until official provider reports or payment records are imported.",
   "integrations": {
     "adsterra": {
       "account_status": "approved",
-      "tracking_status": "ad_unit_configured_pending_provider_analytics",
+      "site_approval": "approved",
+      "site_id": "6335164",
+      "active_ad_units": [
+        {
+          "format": "Native Banner",
+          "id": "33244870",
+          "status": "active"
+        },
+        {
+          "format": "Social Bar",
+          "id": "33244899",
+          "status": "active"
+        },
+        {
+          "format": "Banner 320x50",
+          "id": "33244900",
+          "status": "active"
+        }
+      ],
+      "tracking_status": "site_approved_units_active_provider_earnings_not_imported",
+      "provider_earnings_import_configured": false,
       "verified_revenue": null,
       "currency": "USD",
-      "next_action": "Confirm the site is approved in Adsterra and connect/import official impression and earnings reports; never infer revenue from page views."
+      "next_action": "Adsterra website and ad units are approved/active. Import the official Adsterra statistics or connect a supported reporting export to verify impressions, clicks and earnings."
     },
     "partnerstack": {
-      "account_status": "pending",
-      "tracking_status": "blocked_pending_approval",
+      "account_status": "rejected",
+      "tracking_status": "blocked_rejected",
       "verified_commission": null,
       "currency": "USD",
-      "next_action": "Wait for approval; then connect an official reporting/export integration and add disclosed affiliate links."
+      "next_action": "PartnerStack application was rejected; remove it from the active earning forecast and apply to a suitable alternative partner program."
     },
     "social_publishing": {
       "account_status": "not_connected",
       "auto_publish": false,
-      "next_action": "Connect approved platform publishing integrations before enabling automatic posting."
+      "next_action": "Connect an approved publishing integration for the chosen social accounts; campaign drafts are ready but are not automatically published."
+    },
+    "analytics": {
+      "ga4_tag_installed": true,
+      "measurement_id": "G-H8HCVYJ1VB",
+      "reporting_import_configured": false,
+      "visitor_analytics_verified": false,
+      "next_action": "GA4 tag is installed, but visitor metrics are not imported into this dashboard. Connect GA4 reporting before displaying verified visitor totals."
     }
   },
   "traffic_inputs": {
     "daily_campaign_pack_available": true,
     "global_news_articles": 57,
-    "worldwide_news_articles": 27,
+    "worldwide_news_articles": 28,
     "visitor_analytics_verified": false,
+    "distribution_status": "campaign_assets_ready_distribution_requires_connected_accounts",
     "note": "Article and campaign counts are operational inputs, not visitor or earnings figures."
   },
   "revenue_streams": [
     {
       "name": "Display advertising",
-      "status": "ad_unit_configured_pending_provider_verification",
+      "status": "site_approved_units_active_provider_earnings_not_imported",
       "verified_revenue": null,
       "currency": "USD"
     },
     {
       "name": "Affiliate commissions",
-      "status": "pending_partner_approval",
+      "status": "blocked_rejected",
       "verified_revenue": null,
       "currency": "USD"
     },
