@@ -145,6 +145,20 @@ th,td{border-bottom-color:#edf0f4}
  </section>
  <section class="section" id="finance"><div class="sectionhead"><div><div class="eyebrow">ENGINE 08</div><h2>Finance & Company Valuation</h2><p>Realized income, expenses, cash position, liabilities and estimated business value.</p></div><span class="tag">VERIFIED FINANCIAL INPUTS REQUIRED</span></div>
   <div class="cards"><div class="stat"><span>Total company income</span><strong>—</strong><small>All revenue streams</small></div><div class="stat"><span>Operating expenses</span><strong>—</strong><small>Tools, hosting and operations</small></div><div class="stat"><span>Net operating profit</span><strong>—</strong><small>Income minus expenses</small></div><div class="stat"><span>Cash / bank balance</span><strong>—</strong><small>Manually reconciled</small></div><div class="stat"><span>Outstanding receivables</span><strong>—</strong><small>Client invoices due</small></div><div class="stat"><span>Estimated company value</span><strong>—</strong><small>Assets + defensible earnings-based estimate</small></div></div>
+  <div class="panel" id="adsterraPanel" style="margin-top:14px">
+   <div class="sectionhead" style="margin-bottom:10px"><div><h3 style="margin:0 0 5px">Adsterra Publisher Earnings</h3><p>Official publisher API report · verified sync from GitHub Actions</p></div><span class="tag" id="adsterraStatus">LOADING REPORT…</span></div>
+   <div class="cards">
+    <div class="stat"><span>Reported earnings (period)</span><strong id="adsterraRevenue">$—</strong><small>Provider-reported revenue; not account balance</small></div>
+    <div class="stat"><span>Ad impressions</span><strong id="adsterraImpressions">—</strong><small>From official Adsterra statistics</small></div>
+    <div class="stat"><span>Ad clicks</span><strong id="adsterraClicks">—</strong><small>Provider-reported clicks only</small></div>
+    <div class="stat"><span>Click-through rate</span><strong id="adsterraCtr">—</strong><small>Calculated from reported impressions</small></div>
+   </div>
+   <div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:14px;color:var(--muted);font-size:11px">
+    <span id="adsterraPeriod">Reporting period: —</span><span id="adsterraUpdated">Last API sync: —</span>
+   </div>
+   <div class="tablewrap" style="margin-top:12px"><table style="min-width:480px"><thead><tr><th>Date</th><th>Impressions</th><th>Clicks</th><th>CTR</th><th>CPM</th><th>Revenue</th></tr></thead><tbody id="adsterraRows"><tr><td colspan="6" class="empty">Loading official Adsterra report…</td></tr></tbody></table></div>
+   <p style="color:var(--muted);font-size:10px;line-height:1.6;margin:12px 0 0">This panel reads the last successful automated API snapshot. It does not simulate traffic or earnings. Adsterra account balance and payout status are not included in this report.</p>
+  </div>
  </section>
  <section class="section" id="operations"><div class="sectionhead"><div><div class="eyebrow">ENGINE 09</div><h2>Operations, Security & Reliability</h2><p>Monitor automation runs, failures, uptime, backups, access and incidents.</p></div><span class="tag">MONITORING NOT CONNECTED</span></div>
   <div class="cards"><div class="stat"><span>Automation workflows</span><strong>—</strong><small>Active / paused</small></div><div class="stat"><span>Successful runs</span><strong>—</strong><small>Today / 30 days</small></div><div class="stat"><span>Failed runs</span><strong>—</strong><small>Needs attention</small></div><div class="stat"><span>Website uptime</span><strong>—</strong><small>Availability monitoring</small></div><div class="stat"><span>Open incidents</span><strong>—</strong><small>Errors and client tickets</small></div><div class="stat"><span>Last backup</span><strong>—</strong><small>Database and configuration</small></div></div>
@@ -187,6 +201,7 @@ th,td{border-bottom-color:#edf0f4}
   <tr><td>Google Sheets</td><td>Initial operations database</td><td>Not verified</td><td>Authorize read/write sync</td></tr>
   <tr><td>Cloudflare Pages / Workers</td><td>Website, secure API and admin access</td><td>Website previously deployed</td><td>Protect /admin route and configure API</td></tr>
   <tr><td>Google Analytics</td><td>Traffic and engagement</td><td>Not connected</td><td>Connect property and reporting API</td></tr>
+  <tr><td>Adsterra Publisher API</td><td>Verified ad impressions, clicks, CPM and revenue</td><td>API sync active · latest snapshot available</td><td>Dashboard reads revenue/adsterra-stats.json</td></tr>
   <tr><td>Google Search Console</td><td>Search clicks, impressions, keywords</td><td>Not connected</td><td>Verify domain property</td></tr>
   <tr><td>Broker / exchange API</td><td>Trading performance</td><td>Not connected</td><td>Read-only keys first; never expose secrets</td></tr>
   <tr><td>CRM / email provider</td><td>Agency outreach and replies</td><td>Not connected</td><td>Connect mailbox and lead records</td></tr>
@@ -311,6 +326,105 @@ automationEl('automationRows')?.addEventListener('click',async event=>{
  }catch(error){automationEl('automationMessage').textContent=error.message;button.disabled=false;button.textContent='Run now';}
 });
 
+async function loadAdsterraDashboard(){
+ const status=automationEl('adsterraStatus');
+ try{
+  const response=await fetch('/revenue/adsterra-stats.json?ts='+Date.now(),{cache:'no-store'});
+  if(!response.ok)throw new Error('Report HTTP '+response.status);
+  const report=await response.json();
+  const items=Array.isArray(report?.data?.items)?report.data.items:[];
+  const sum=key=>items.reduce((total,item)=>total+(Number(item?.[key])||0),0);
+  const impressions=sum('impression'),clicks=sum('clicks'),revenue=sum('revenue');
+  const ctr=impressions>0?(clicks/impressions*100):0;
+  automationEl('adsterraRevenue').textContent='
+ const status=automationEl('trafficPackStatus');
+ try{
+  const response=await fetch('/traffic/daily-pack.json?ts='+Date.now(),{cache:'no-store'});
+  if(!response.ok)throw new Error('Campaign pack not published yet');
+  const data=await response.json();
+  const globalPosts=data?.campaigns?.global_news?.article_posts||[];
+  automationEl('trafficGlobalCount').textContent=String(globalPosts.length);
+  automationEl('trafficUsTopic').textContent=data?.campaigns?.us_business?.daily_topic||'—';
+  automationEl('trafficPackTime').textContent='Content generated: '+newsDate(data.generated_at)+' · '+(data.status==='content_ready_not_auto_published'?'Ready for review; not auto-posted':'Status: '+(data.status||'unknown'));
+  status.textContent='● CONTENT READY';
+ }catch(error){
+  status.textContent='WAITING FOR FIRST RUN';
+  automationEl('trafficPackTime').textContent=error.message+'. Use the Run Traffic Engine link after deployment.';
+ }
+}
+loadTrafficCampaigns();
+loadAdsterraDashboard();
+setInterval(()=>{if(!document.hidden)loadAdsterraDashboard();},5*60*1000);
+newsEl('newsRefresh')?.addEventListener('click',loadNewsDashboard);
+// Keep the admin dashboard synchronized without manual refresh.
+loadNewsDashboard();
+setInterval(()=>{if(!document.hidden)loadNewsDashboard();},5*60*1000);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)loadNewsDashboard();});
+</script>
+</body></html>+revenue.toFixed(4);
+  automationEl('adsterraImpressions').textContent=impressions.toLocaleString();
+  automationEl('adsterraClicks').textContent=clicks.toLocaleString();
+  automationEl('adsterraCtr').textContent=ctr.toFixed(2)+'%';
+  const period=report.period||{};
+  automationEl('adsterraPeriod').textContent='Reporting period: '+(period.start||'—')+' to '+(period.end||'—');
+  automationEl('adsterraUpdated').textContent='Last API sync: '+newsDate(report.generated_at);
+  automationEl('adsterraRows').innerHTML=items.slice().reverse().slice(0,14).map(item=>{
+   const n=Number(item.impression)||0,k=Number(item.clicks)||0;
+   const rate=n>0?(k/n*100):0;
+   return '<tr><td>'+automationEsc(item.date||'—')+'</td><td>'+n.toLocaleString()+'</td><td>'+k.toLocaleString()+'</td><td>'+rate.toFixed(2)+'%</td><td>
+ const status=automationEl('trafficPackStatus');
+ try{
+  const response=await fetch('/traffic/daily-pack.json?ts='+Date.now(),{cache:'no-store'});
+  if(!response.ok)throw new Error('Campaign pack not published yet');
+  const data=await response.json();
+  const globalPosts=data?.campaigns?.global_news?.article_posts||[];
+  automationEl('trafficGlobalCount').textContent=String(globalPosts.length);
+  automationEl('trafficUsTopic').textContent=data?.campaigns?.us_business?.daily_topic||'—';
+  automationEl('trafficPackTime').textContent='Content generated: '+newsDate(data.generated_at)+' · '+(data.status==='content_ready_not_auto_published'?'Ready for review; not auto-posted':'Status: '+(data.status||'unknown'));
+  status.textContent='● CONTENT READY';
+ }catch(error){
+  status.textContent='WAITING FOR FIRST RUN';
+  automationEl('trafficPackTime').textContent=error.message+'. Use the Run Traffic Engine link after deployment.';
+ }
+}
+loadTrafficCampaigns();
+newsEl('newsRefresh')?.addEventListener('click',loadNewsDashboard);
+// Keep the admin dashboard synchronized without manual refresh.
+loadNewsDashboard();
+setInterval(()=>{if(!document.hidden)loadNewsDashboard();},5*60*1000);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)loadNewsDashboard();});
+</script>
+</body></html>+(Number(item.cpm)||0).toFixed(4)+'</td><td>
+ const status=automationEl('trafficPackStatus');
+ try{
+  const response=await fetch('/traffic/daily-pack.json?ts='+Date.now(),{cache:'no-store'});
+  if(!response.ok)throw new Error('Campaign pack not published yet');
+  const data=await response.json();
+  const globalPosts=data?.campaigns?.global_news?.article_posts||[];
+  automationEl('trafficGlobalCount').textContent=String(globalPosts.length);
+  automationEl('trafficUsTopic').textContent=data?.campaigns?.us_business?.daily_topic||'—';
+  automationEl('trafficPackTime').textContent='Content generated: '+newsDate(data.generated_at)+' · '+(data.status==='content_ready_not_auto_published'?'Ready for review; not auto-posted':'Status: '+(data.status||'unknown'));
+  status.textContent='● CONTENT READY';
+ }catch(error){
+  status.textContent='WAITING FOR FIRST RUN';
+  automationEl('trafficPackTime').textContent=error.message+'. Use the Run Traffic Engine link after deployment.';
+ }
+}
+loadTrafficCampaigns();
+newsEl('newsRefresh')?.addEventListener('click',loadNewsDashboard);
+// Keep the admin dashboard synchronized without manual refresh.
+loadNewsDashboard();
+setInterval(()=>{if(!document.hidden)loadNewsDashboard();},5*60*1000);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)loadNewsDashboard();});
+</script>
+</body></html>+(Number(item.revenue)||0).toFixed(4)+'</td></tr>';
+  }).join('')||'<tr><td colspan="6" class="empty">No daily Adsterra statistics have been reported yet.</td></tr>';
+  status.textContent='● API REPORT CONNECTED';
+ }catch(error){
+  status.textContent='REPORT UNAVAILABLE';
+  automationEl('adsterraRows').innerHTML='<tr><td colspan="6" class="empty">'+automationEsc(error.message)+' — run the Adsterra Earnings Sync workflow.</td></tr>';
+ }
+}
 async function loadTrafficCampaigns(){
  const status=automationEl('trafficPackStatus');
  try{
