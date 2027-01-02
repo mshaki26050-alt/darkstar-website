@@ -9,23 +9,45 @@ jobs:
   sync-adsterra:
     runs-on: ubuntu-latest
     steps:
-      - name: Check out the current main branch
-        uses: actions/checkout@v5
-        with:
-          ref: main
-          fetch-depth: 1
+      - name: Download source without Git checkout
+        run: |
+          curl -fsSL "https://api.github.com/repos/${{ github.repository }}/tarball/${{ github.sha }}" -o source.tar.gz
+          mkdir source
+          tar -xzf source.tar.gz -C source --strip-components=1
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
       - name: Import official Adsterra publisher statistics
+        working-directory: source
         env:
           ADSTERRA_API_TOKEN: ${{ secrets.ADSTERRA_API_TOKEN }}
           ADSTERRA_DOMAIN_ID: "6335164"
         run: python revenue-engine/sync_adsterra.py
-      - name: Publish verified provider report
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add revenue/adsterra-stats.json
-          git diff --cached --quiet || git commit -m "Sync official Adsterra earnings report"
-          git push origin HEAD:main
+      - name: Publish verified provider report through GitHub API
+        uses: actions/github-script@v8
+        with:
+          script: |
+            const fs = require('fs');
+            const content = fs.readFileSync('source/revenue/adsterra-stats.json', 'utf8');
+            let sha;
+            try {
+              const existing = await github.rest.repos.getContent({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                path: 'revenue/adsterra-stats.json',
+                ref: 'main'
+              });
+              if (!Array.isArray(existing.data)) sha = existing.data.sha;
+            } catch (error) {
+              if (error.status !== 404) throw error;
+            }
+            await github.rest.repos.createOrUpdateFileContents({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              path: 'revenue/adsterra-stats.json',
+              message: 'Sync official Adsterra earnings report',
+              content: Buffer.from(content, 'utf8').toString('base64'),
+              branch: 'main',
+              ...(sha ? { sha } : {})
+            });
+            core.info('Official Adsterra statistics committed through GitHub Contents API.');
