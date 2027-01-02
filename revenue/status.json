@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T23:44:50.068478+00:00",
+  "generated_at": "2027-01-02T10:43:11.933684+00:00",
   "engine": "DARKSTAR Revenue Readiness Engine",
   "mode": "readiness_only",
   "financial_truth": "No earnings are inferred. Revenue remains unverified until official provider reports or payment records are imported.",
@@ -26,8 +26,8 @@
   },
   "traffic_inputs": {
     "daily_campaign_pack_available": true,
-    "global_news_articles": 56,
-    "worldwide_news_articles": 26,
+    "global_news_articles": 57,
+    "worldwide_news_articles": 27,
     "visitor_analytics_verified": false,
     "note": "Article and campaign counts are operational inputs, not visitor or earnings figures."
   },
