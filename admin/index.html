@@ -370,6 +370,9 @@ async function loadTrafficCampaigns(){
   automationEl('trafficPackTime').textContent=error.message+'. Use the Run Traffic Engine link after deployment.';
  }
 }
+loadAdsterraDashboard();
+setInterval(()=>{if(!document.hidden)loadAdsterraDashboard();},5*60*1000);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)loadAdsterraDashboard();});
 loadTrafficCampaigns();
 newsEl('newsRefresh')?.addEventListener('click',loadNewsDashboard);
 // Keep the admin dashboard synchronized without manual refresh.
