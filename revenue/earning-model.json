@@ -1,0 +1,68 @@
+{
+  "currency": "USD",
+  "type": "scenario_estimate_not_forecast",
+  "formula": "monthly_revenue = monthly_pageviews * monetized_ad_impressions_per_page / 1000 * assumed_effective_CPM",
+  "assumptions": {
+    "monetized_ad_impressions_per_page": [
+      1,
+      2,
+      3
+    ],
+    "effective_CPM_USD": [
+      0.2,
+      0.5,
+      1,
+      2
+    ],
+    "fill_rate": "Not independently estimated; actual provider impressions should be used",
+    "traffic": "No visitor volume assumed; insert measured monthly pageviews"
+  },
+  "examples": [
+    {
+      "monthly_pageviews": 1000,
+      "ad_impressions_per_page": 1,
+      "effective_CPM_USD": 0.2,
+      "estimated_monthly_revenue_USD": 0.2
+    },
+    {
+      "monthly_pageviews": 10000,
+      "ad_impressions_per_page": 2,
+      "effective_CPM_USD": 0.5,
+      "estimated_monthly_revenue_USD": 10
+    },
+    {
+      "monthly_pageviews": 50000,
+      "ad_impressions_per_page": 2,
+      "effective_CPM_USD": 1,
+      "estimated_monthly_revenue_USD": 100
+    },
+    {
+      "monthly_pageviews": 100000,
+      "ad_impressions_per_page": 3,
+      "effective_CPM_USD": 2,
+      "estimated_monthly_revenue_USD": 600
+    }
+  ],
+  "exclusions": [
+    "No guaranteed earnings",
+    "No fake or incentivized traffic",
+    "Taxes, invalid-traffic deductions and payment thresholds excluded"
+  ],
+  "other_revenue_streams": [
+    {
+      "name": "Web agency projects",
+      "model": "Qualified leads × close rate × average project fee",
+      "status": "Lead tracking not yet connected"
+    },
+    {
+      "name": "Invoice Chaser AI SaaS",
+      "model": "Paying subscribers × monthly subscription price",
+      "status": "Product not live"
+    },
+    {
+      "name": "Affiliate commissions",
+      "model": "Approved referred sales × provider commission",
+      "status": "PartnerStack rejected; alternative partner approval required"
+    }
+  ]
+}
