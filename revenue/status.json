@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T11:25:33.953524+00:00",
+  "generated_at": "2027-01-02T11:25:54.543460+00:00",
   "engine": "DARKSTAR Revenue Readiness Engine",
   "mode": "readiness_only",
   "financial_truth": "No earnings are inferred. Revenue remains unverified until official provider reports or payment records are imported.",
@@ -39,7 +39,7 @@
       "next_action": "PartnerStack application was rejected; remove it from the active earning forecast and apply to a suitable alternative partner program."
     },
     "social_publishing": {
-      "account_status": "not_connected",
+      "account_status": "partially_connected",
       "auto_publish": false,
       "next_action": "Connect an approved publishing integration for the chosen social accounts; campaign drafts are ready but are not automatically published."
     },
