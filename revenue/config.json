@@ -1,17 +1,29 @@
 {
   "adsterra": {
     "account_status": "approved",
-    "account_site_approval": "needs_confirmation",
+    "account_site_approval": "approved",
+    "site_id": "6335164",
+    "active_ad_units": [
+      {"format": "Native Banner", "id": "33244870", "status": "active"},
+      {"format": "Social Bar", "id": "33244899", "status": "active"},
+      {"format": "Banner 320x50", "id": "33244900", "status": "active"}
+    ],
     "account_id_configured": false,
-    "ad_unit_code_configured": true
+    "ad_unit_code_configured": true,
+    "provider_earnings_import_configured": false
   },
   "partnerstack": {
-    "account_status": "pending",
+    "account_status": "rejected",
     "reporting_integration_configured": false
   },
   "social_publishing": {
     "account_status": "not_connected",
     "auto_publish": false
+  },
+  "analytics": {
+    "ga4_tag_installed": true,
+    "measurement_id": "G-H8HCVYJ1VB",
+    "reporting_import_configured": false
   },
   "policy": {
     "allow_incentivized_clicks": false,
