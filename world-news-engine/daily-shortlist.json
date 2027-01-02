@@ -1,20 +1,180 @@
 {
-  "updated_at": "2027-01-01T23:26:30.739506+00:00",
+  "updated_at": "2027-01-02T09:56:37.424535+00:00",
   "candidates": [
     {
-      "category": "Health",
+      "category": "Business",
       "region": "World",
-      "title": "Immigration Enforcement and Health Care Entities - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbXJ5MUhIYWdpSGRoTmtabEtnc3RoWnNROGU1TzVuc3EwSk9zaERvUXhIdDNzYXVWeDNHdC1WVjFnOG5DSE56djFqbHVCQVJ0NnByMXdjUDdIZTFpYjF6T0ZWNEVjUm5sSHphTFRxMkZsZG0zcjJjUmlFUC0xVVhReGN0SEVadmpRSlJzR0NIbm40YnAwd1BKdDlmVUlPZHRjbmhFWGp3Tkkxb2Iwb3d2MUpuaHB6a3Boc1dKMA?oc=5",
-      "published": "Fri, 01 Jan 2027 11:56:59 GMT",
+      "title": "US, Israel strike Iran in major escalation of 10-month-old war - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
+      "published": "Sat, 02 Jan 2027 09:44:02 GMT",
       "source": "Reuters"
+    },
+    {
+      "category": "Business",
+      "region": "World",
+      "title": "Rich countries holding up global treaty to tax oil and gas profits, Greenpeace says - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNUExb29yQU9DemF0ZUNMRmExdUUzMUxGdUJudWs0UnluV0d5ZHVHM2xNOVZYTDJOZFd3OWZpejRxbnAzV0NEVHJGUjRreTRZdE9ORWVZRGswMV91alpzejRMazUtWFhMbkd5TklHM01HS2pEdTROWExUVlZ6Ym80NkJDbEFaSTJFZ3RLZWVoNzFxSWF3ai0xc0t1NWVaaW53WWxPLTNIY0tHQkN5WUdTTVlpYWNQMkhFT2RnUDdPdi1JbGxKSDk4OEVlZnlOZmtBMVo0QXZiYlY?oc=5",
+      "published": "Sat, 02 Jan 2027 08:00:00 GMT",
+      "source": "The Guardian"
+    },
+    {
+      "category": "Business",
+      "region": "World",
+      "title": "How Sharmadean Reid went from teenage waitress to global beauty entrepreneur - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5iQ2NLVDNCMmdnbTd0cVZYeUhQMGdUc0U3VS1Ydm5rSU1idzBfb0szbE5nVDFGaGxEbW15S0hDemlESFZMWVpDWWNkRk1PY0FDQU4xaFRVaFBlVGs?oc=5",
+      "published": "Sat, 02 Jan 2027 07:21:35 GMT",
+      "source": "BBC"
+    },
+    {
+      "category": "Science",
+      "region": "World",
+      "title": "North East Biking Vikings raise £100k for Brain Tumour Research - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5PblB5aTBXb2ZxSUx1T2ZneVRLTE9qSGdxejRvQk9ONHFabVdBUUtoN0diYXlJZmF1NE1ldW9wU2VRclN5SjV0VHd6bWhhZnVDLUQyOXR0b043c00?oc=5",
+      "published": "Sat, 02 Jan 2027 07:11:48 GMT",
+      "source": "BBC"
+    },
+    {
+      "category": "Science",
+      "region": "UK",
+      "title": "Break-in at dog breeding site near Huntingdon sees seven arrested - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBPUWhyUDBOMVBRLU1vV3k1VEhjWlFoVUN0YWVwRVFHTkJENFJJZVpFNDh3REdjNDRpV3hhUGpHa2hrLXNjendUU21rQUU0WHBQNzlNRHFyOGpkdUZIYlE?oc=5",
+      "published": "Sat, 02 Jan 2027 09:15:18 GMT",
+      "source": "BBC"
+    },
+    {
+      "category": "Science",
+      "region": "World",
+      "title": "Science is showing us a way out of the darkness of dementia - Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdGdLOThEbjFoUjhha2l1dkxQRlJzUEZQVU9Mb0VOSDlkYTVmQ0o4TWhHc3JBUG1uVklwN0dfTmxWcmFNNzFBakRrMEU0VFYwd281d2hyWDhMTF9BdmVWMzlBQmRxc1d6dXREcXN3TmdvTTZYSkhtbTRRTzY2cHlaV19haS0?oc=5",
+      "published": "Sat, 02 Jan 2027 05:01:31 GMT",
+      "source": "Financial Times"
     },
     {
       "category": "Climate",
       "region": "World",
       "title": "‘Sunshine Saturday’: Britons’ holiday plans clouded by Iran war, AI and climate crisis - The Guardian",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWVZWTHhELTQyOXE2Y0JteVpnU3hwckExYnR3OXNTOVJ5ZmlKRzBJYVk2WWFwSkVmOC1PRHZMVGo4WFlvSlA4dTRudjM4eVdMSHJaTElKM01nRVVKeFI2VDV0cGdrUnNoazdmS1B3Wm5HaHRZMXNTSXNkaVE1eGdFYkxSdkVxSlpNaHp4UFBwNDI3cGEtN1VOWTF2ZmhVTXVhRUtTdVR1R2l2WkE?oc=5",
-      "published": "Fri, 01 Jan 2027 18:21:00 GMT",
+      "published": "Sat, 02 Jan 2027 02:30:00 GMT",
+      "source": "The Guardian"
+    },
+    {
+      "category": "Climate",
+      "region": "World",
+      "title": "Perth temperature exceeds 44C as extreme heatwave grips WA and northern Australia - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPQzJPYmotaUVOdDMzSUw0STBMeVhBN1Qta2lQU0J6YlVwRWxiSzB2UVdRZmZwRnNPZjdxelhXVkdrVHktVS12ckdYRE44V0ZibUdaUzNOUUlDZW1sTjJPYVpieDM5NWV3eFVPYnJzYkNyNlc1VWdQUHlidEpxeldsODBPb1JmajY4TURxVzhWaWpFbWgwNVl3QTFYVnN0MFlzNnF3OTNxMEM5bFExVEJQR3BfcjczZHhTWU9FTTVGSFV6XzdWWUJjV1NjWVdaemRaOEljWVFoZ0lpb0dsTXRN?oc=5",
+      "published": "Sat, 02 Jan 2027 01:52:00 GMT",
+      "source": "The Guardian"
+    },
+    {
+      "category": "Politics",
+      "region": "World",
+      "title": "Taiwan vice president visited Austria in rare 'cultural diplomacy' trip - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZWJKUGZUa1dOT1NHaVEyV2QzOW9EVVU4cUxrR1k0S3FtTmd2MnRiUGQ1MTF5bkZLWlV1MS1OQXZqVFo5NEtHekNzZ1JyR3hWSF9aZ0oxV0FXaWVxb3JHNjd3VUtBLWhONURiZmU4dnpzdV9JSjZmdWwzaFQ5aHZuTHR1VzU1Rl9ETlJua0YwZ0pxakt0d09rTXJsOWt3ZTU1Q2VkdW53T19meTlTNXc?oc=5",
+      "published": "Sat, 02 Jan 2027 08:40:32 GMT",
+      "source": "Reuters"
+    },
+    {
+      "category": "World",
+      "region": "World",
+      "title": "Saudi Arabia Urges Diplomacy as US and Israel Attack Iran - cwibc.co.id",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE40YnhSWVRrSlEtNnBKUW01dVlKN2NVR0tnY3NaWnhZOVk4MHlLR19pSUJKSGc1THpSTVM1ZHNxbFdWRVpvUlBBeFV1RnRGc2prZWg4YlAzdVdld2MwY3U5ZVh5a3U0dXM?oc=5",
+      "published": "Sat, 02 Jan 2027 09:40:20 GMT",
+      "source": "cwibc.co.id"
+    },
+    {
+      "category": "World",
+      "region": "World",
+      "title": "Current Affairs Today, 2 January 2027: Important National and International News Updates - Education Times",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOWk9ZYlI3eE9fbEp5U29TMWhwR0Y3SUU5b0pDdVkxNTcxOUtzeVh2ZGJrZEFRdmFsTEFGN0I2amVOc2NuNEJReFdxNTZuU01DZnVBd2EtTEw3QnNQQXozTmlMcE1ZQjg3WEh0VU1zYjMzVFRKaS04dktoRnhnNHplSVVKNkt1WWhoUkZILWFpOUpMM2F6MEpVc2NBYmV3S1FxcVlQNTNxYmJ2QVpkbVBxSGtCdXQxLUczM1BfSF9VU2wxR0p0Z1Bxbmo5SXJkZmltMGFkc1hmQjZpRHJFX0dsQ2dzQmpjMk3SAewBQVVfeXFMTl9uUGR2eERSemFCT1Z3OVJNUjdLVld5b2ZNVlhvRThneEczcEh6LWhKcEdfU3U4bWRYSEZjWmVQVktjVjBXTi0yYkdfMGd2TktsazZzbW9pZEZRUjRtYkZIeWhOek1MZS1fNXF0NUwxa2xnc3lYYkd4YVZBV2dJa3VicW8xMUEyQVh5cktfeGE4WEFLZTAyeXo0emhreVpEdFg1MHIxMVp2QkhSbkhaLWxCazZuZjhqTWN5WURfRTg1ZnRvcnFkVC1aMHdsbUozRl9aY3pWZ0JQM2lPN1JRUnB0cnl4bGRpMlRIeHo?oc=5",
+      "published": "Sat, 02 Jan 2027 09:19:00 GMT",
+      "source": "Education Times"
+    },
+    {
+      "category": "World",
+      "region": "World",
+      "title": "Metema: Ethiopian border town empties as Sudan war spreads - Howl.link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBXZXg2Wklta3VoZTlTUXNIeGxzeTJ4Y0RlWnh6ZEZfaGlBaUJ0MHdYUjR1TThlc1djUENz?oc=5",
+      "published": "Sat, 02 Jan 2027 09:17:44 GMT",
+      "source": "Howl.link"
+    },
+    {
+      "category": "Climate",
+      "region": "World",
+      "title": "Storm washes out New Year celebrations across California - DW.com",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOemxSd0xhdURuYkE2TjQzTUlXdzNYSE5RbGVmbjdYWGE0NUMtaXRjTW1kZVJkVkQwV29JcEQ2V3UxLVAxb1owbnNMVnFxVW5fdUtaV3EwMDZkWVVHeW1GVjdJcHNkR0lfQVJFZFl3dDlpM1JYX01VWUtOdVgxMkFvYjM2cVpKWlJxbWNadElhNHUtWmVtdDdYU3ZXRVnSAZwBQVVfeXFMTmZnQjVuM3hIWmNCSzhyOXdGWHNKNlBENi1uYVc3dG5XRi1SckNDLXkzRElpZndzX0c0WG1Td1dlbEpTZGladDVFQ0xNbEYzVWJ2bUlyQWFXbGhMU1FpTEkzRjJoaXRaNDRmV3J2ZUNFSVE2a1NQRmdoUHNZd0dVdmJWX2pYQVBpY0NYbXZaN3ZqYWhCa0UwMXJDeFFu?oc=5",
+      "published": "Fri, 01 Jan 2027 23:41:50 GMT",
+      "source": "DW.com"
+    },
+    {
+      "category": "World",
+      "region": "World",
+      "title": "Vietnam's multilateral diplomacy at the United Nations: Stronger, more confident. - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZUtXc0R3R2V3Q1MtQXYxd1RJd3JBaDBobUJGZ0licnVCZF9GZzNpSld6aVFJSG45SWRnaXYzUHNNU0czd0lyZk9sRHB1VEhGRVhKUWF0SVljeHhsa2tveVcwdVhVTlMtVWl4cnpxazZlcVZRX0dOOVBLa0Zlekw5WlMyTFV0dHRuX281NC1nTy1kNWFjekFWQkZnaWV5T3c?oc=5",
+      "published": "Sat, 02 Jan 2027 08:24:12 GMT",
+      "source": "Vietnam.vn"
+    },
+    {
+      "category": "World",
+      "region": "World",
+      "title": "Mojtaba Khamenei: Who Is Iran's Supreme Leader, and Was He Killed in the Strike? - Diplomacy and Law",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8xekVKcTdtRVZiYU9jR0toRmt2RmpFOUhFb3k0Q0lLcU93S3g1V2RQQ3gzQUxvX01JTmlwUE1tZS1qOVVRZlFmZVJna3E3UFVMQlVHR1VuSDZTeXpBN2hIVU9Tdw?oc=5",
+      "published": "Sat, 02 Jan 2027 08:05:50 GMT",
+      "source": "Diplomacy and Law"
+    },
+    {
+      "category": "World",
+      "region": "World",
+      "title": "Abbas Araghchi: The Carpet Merchant’s Son Wrote the Book on Negotiation. Now Iran Is at War - Open Magazine",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOR0dXbHlYWE1oQ3BtXzczYWVRZzNqZXI3cVIxUDY0NjNPOW54V19vWmEzS0xjck1EaG5BRUMxWGIxU1pkX1lrMWVIUlVCQzJBUThGSkNpbi16cWEtRkVlc3Zmd1VmVmVtdUhVaHF3YkVkQXZsN3ZSakwzclVJLWJld3QwMk9IaVFoNlc0d0hFYVdXNG5FcjBSSEtqSU5qamdCcV9tVzhzYldBMERGUkxWN01DSUJ5d1A1Rm02cW9xSQ?oc=5",
+      "published": "Sat, 02 Jan 2027 07:27:48 GMT",
+      "source": "Open Magazine"
+    },
+    {
+      "category": "World",
+      "region": "World",
+      "title": "2027 Major World Events Calendar: 280 Global Events You Won’t Want To Miss, From Davos, COP32, Australian Open And Oscars To Met Gala And Formula 1 - The Sunday Guardian",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPMWg3dGlBOG5mdjh4dWxVejhyMm1uaVlwSG1YdmlITGRHU0RLM0hicUlNNll3LUd0X0dlY2tmTUpzR1RfV1AzVk5VSFpzUFdSTS1kcGN0eFFkRWxTZy01Z3FJYzZUTHBuRGdralgzdGFaSXZQMVh5OGRWS3M1X2xvcS1FdGtGTnEzTWY2cG9QeUs3OEVxeU1nbzRUeUFZZEd2VF9kSjlYZ0lYYWVZY01pM0IzZkxwVDdjTzdOaDRabFlWUlZ6cHpwQ1U4RExON3pwaXhIUjc4ZWJRLTVJZy1yN04tYTNsRlNRZncwN1JTRFNLXzA0MGxoZFBYUm9kSVVieHByV25IRGtiZld3ZkxXTl9ZWXg2UQ?oc=5",
+      "published": "Sat, 02 Jan 2027 06:58:34 GMT",
+      "source": "The Sunday Guardian"
+    },
+    {
+      "category": "Politics",
+      "region": "World",
+      "title": "US restricts China's access to AI chips following Nvidia scandal - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUGkxZzlfdE9kQkx0d01taGduM05ZVU9vS1M3QkloeldPVGVUNmNPMjd5VTR1LVd4ZVFUS2NtajFENnV6YXFUcXdYT1FFV000bmFiRGx1MlJJRFZFc3FJejg4SHRpdjhiVmxkVGtqcUpGUkNERlExSlNfcDFaVmlJZU92Y3JyUWpiTTZtODlVRW9Ed1RFQy1VUjFzanEtZnpPYXBIWWE3dEpZSmJ5VGtKN3NjczJPVFhQMEE?oc=5",
+      "published": "Sat, 02 Jan 2027 05:49:06 GMT",
+      "source": "Reuters"
+    },
+    {
+      "category": "Business",
+      "region": "Pakistan",
+      "title": "China’s 1.25tr yuan biomanufacturing boom set to reshape global industry - | Associated Press Of Pakistan",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOLXRrTXQ0cTF3cFI2VjhyVHZxSTNNVUJQN1BxOG5VWm5ESnB0UDdselBSVzJreHdhR0RINXVILTlOTmMwdWhNWlRRT2FocWh0SzM4Qkl2LVhPVUtuSlBabDhlQVhJeUZRQmhNNzZqaUdCR1JlZUxIV1hSaGRxRmY4UkdMY0d4cVVQcmZaYWc1dDk2OXlCNzZUVnppNTJfYU5BMWc0aE5rNA?oc=5",
+      "published": "Fri, 01 Jan 2027 16:45:07 GMT",
+      "source": "| Associated Press Of Pakistan"
+    },
+    {
+      "category": "World",
+      "region": "World",
+      "title": "ISLAMABAD (TNS) First Day of 2027, Pakistan’s Diplomacy and Message of Peace - Times International News Service",
+      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE94M2ZVQ0VCMGg1TWtqbGVidElna29qbTNiS24xeGJOQVR4UDV0bTRpVnoxc0JCbHkxQnRhMkd3RnA?oc=5",
+      "published": "Sat, 02 Jan 2027 05:00:57 GMT",
+      "source": "Times International News Service"
+    },
+    {
+      "category": "Politics",
+      "region": "World",
+      "title": "Democrats Say They’ll Try to Curb Trump’s Escalation in Iran - Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNWxTek5hY2RXekxZWkhRVFI0dHJZd2s4aGgybFBHcllWc1FCZTlIVV9QTEswNGI4amMwYjBlb1o5aUE3eU1xOEJFSTI4cGlUSkg1Yk0xZHM5YS1FUEZpTFAzbUxpVnNJdGEteDNmVVNHS2dnQmhPUDk0amJwMExGVmZTc1VmWlRsdHBGMDc1Zl9LMHFqa0FQTmVqT2dHbWhXZC10UHF4TUtBcFJUdWxzakVHWWM?oc=5",
+      "published": "Sat, 02 Jan 2027 02:58:00 GMT",
+      "source": "Bloomberg"
+    },
+    {
+      "category": "Politics",
+      "region": "World",
+      "title": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBIQ0pUb3BfVXpsUW1KTktUdHdSdFRUNno4WjdQVVZFRXlEbHVadGdINjhPQ2hrSjBNTWZ0Qk1IYXVOWlVubEE5TFpJQS1wTlVVUldZclhFRmJ5eVR3enRmZ3F1X1Z3RXpESm1mb1BKQWZjdy12Y05mMDNDeWE?oc=5",
+      "published": "Sat, 02 Jan 2027 02:30:00 GMT",
       "source": "The Guardian"
     },
     {
@@ -26,228 +186,68 @@
       "source": "France 24"
     },
     {
-      "category": "Politics",
-      "region": "World",
-      "title": "Democrats Tee Up Tariff Legislation as Part of First-Week Agenda - Bloomberg Government News",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRFVMdlpXNVp3dDdjbkpVU2Q5UDJVUVBPQ3ZPa3FOTGY3ZHE5V2NHNkY5c2R2dDZPYTZERGtrcHdlOUs0bjZlSnI2RGJTMElJTnFJWDUtY2dDVHA4amEzV1gtY0xwaXA3d0FkUlp2bFRQc2NhRlUyakkzVjRwYVBqbG9nd2Y2azVDT2wzRmF3TWNNcEJFdlhwUGtET2ZXWHNEa28xU3dXRXo1dWVpOHZWbENB?oc=5",
-      "published": "Fri, 01 Jan 2027 23:08:00 GMT",
-      "source": "Bloomberg Government News"
-    },
-    {
-      "category": "Politics",
-      "region": "World",
-      "title": "Democrats Tee Up Tariff Legislation as Part of First-Week Agenda - Bloomberg Tax",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOFdJbmxxSEJoOGlDc1k1MVhDeGVqa2pHZHNKU3hUSzU5dUl5S1R2SXl5d25xbHVvNkt2LVE1RU1UUi1xSGtCVmVUN3I2Q25ZaFMxd2N0RGhGb1JLX2NUMDNxaTlaOEw2MVY0YkEyTTYyUEJ4b0NSbEJwRWs4b1ZnV216VzhqT0lILTd1MlpsSUpOWGNlMHgxUjNYdkhHVklYZ2xNd0t0dEpuNjdMTmlhTzlxVjdkXzlB?oc=5",
-      "published": "Fri, 01 Jan 2027 23:08:00 GMT",
-      "source": "Bloomberg Tax"
-    },
-    {
-      "category": "Politics",
-      "region": "World",
-      "title": "Burnham holds Iran meeting as UK government evacuates diplomats, Bloomberg News reports - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORnJTeldGZkdqSXJsdzI3dWRERXJzZlIxclBuOTQ2eklNTnV3N2dDS2poblBFNTFsQ3lmckNxdEtGVENrZjZrWFludmJNQmVURWV2LUZ0aUdlSzFtSTMyaVhFUTltZ1FSUjJrWmRrcVEyME1HZHJ6d3paUXM3MjNZZFktZ1h4QXRreDRoUWRNUkhnUVdVTFVPWHMySUFoSklNVk8xSmpyZllvR2RKRk11aFE5LXFlcDVncmhuYWdVcmJMQQ?oc=5",
-      "published": "Fri, 01 Jan 2027 22:15:02 GMT",
-      "source": "Reuters"
-    },
-    {
       "category": "Science",
-      "region": "UK",
-      "title": "The Guardian view on early-onset cancer: a medical mystery and a societal wake-up call | Editorial - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNM2RITnI1TnJfbTNhNXRzc25Ya3RDN3hUS1V5TzA1Z2p2NlQyTW05NklGYVhlSFYzdE9MdE9HNUpuSFJyU2ZjaHRiMWM3MUVQSFhwdzBYeW9VWHFaUGRUTzQzR2l4M24zZUFnVWR4WTJ0OEVBUGVUel9vUkNBRmxtcVBncFZtS2RtLWJ4TkxISHZyS2NVZEdIRFNKUjhsWEdtREhURUtsSnNuRWV0MTRVaDRyckszM3NXYWNZVlZad0NVbmtZaVo5cDVqcmtRRzVfRTZzbkJn?oc=5",
-      "published": "Fri, 01 Jan 2027 17:38:00 GMT",
-      "source": "The Guardian"
-    },
-    {
-      "category": "Science",
-      "region": "UK",
-      "title": "CT scans on asymptomatic patients are not the best use of resources | Letter - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUWNoa2QzZTFXQ1pUT00tQWRHWUVVNlpXR2hMa2NOQmRVdDUwd0lyelh0MkpnNE9BSmI1YkZkUjR3UkNIQXBROE51MXBlVGhnbTBoX0ZiYnRQWjhnbDNJbV8zM2xEdVg0azdSVlZtbTNwcExpWWtjSUFWMGVFWVdEU2NnVW5oZnNWTVpoSWQ5ZlpFUnY0d2txLU4wWlJCRnZoVEs1eWVydi1FdjU3cW9IZUZDaEpVUQ?oc=5",
-      "published": "Fri, 01 Jan 2027 17:35:00 GMT",
-      "source": "The Guardian"
-    },
-    {
-      "category": "Politics",
       "region": "World",
-      "title": "Burnham Holds Iran Meeting as UK Government Evacuates Diplomats - Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbDFRT3h4eU84ZHJ5a1VIUG4wbEZGR1JZcXhnX1lQM3Q0M3NLc3Y0S0ZBYUtZMmVGNE5ibk9oNm1OMXNON0NFcjNKNTMzN1J2ZE1HLS1ZeS1LODM2MXpRMVllbkszVVR1Wl9ISlh4a1p4b2xrdlBOS09pQXY0bDBHVmc2ZXE2N1czaWtKaGw2SVNEQXN4anhqR1NEekswUzFKR0YzdmtCeWVUWEZVOU01SS1jdFg?oc=5",
-      "published": "Fri, 01 Jan 2027 21:17:38 GMT",
-      "source": "Bloomberg"
-    },
-    {
-      "category": "Politics",
-      "region": "World",
-      "title": "Historic election gains put new faces in power as Congress convenes - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWXVydEphNWRhVVlsVnFuM2dOb1dhYVRPTVFUbFhLanBuN1VrSTU3cDVuRXcxTklxdlJOZ1VLakFsb2lKWXFWWWdGcU9HSmphS1NCREQ4T2pXTkVkTHNUM1ZDcDJzVTA2YXNhZEtlZWlvQWpsRjNOeGdza0xUMzZqNlo1Sm03bnI1aVFMNFNIREhRQVNtVVpJVlp2a01QMkttSjZJdTl5d2FsUQ?oc=5",
-      "published": "Fri, 01 Jan 2027 20:32:35 GMT",
-      "source": "Reuters"
+      "title": "Solving complex challenges through a systems-level lens - Nature",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5lRF9BQzZUUld4UndlRnJaQjB6S2V0bENHOTRRY3pNYUZxSlhOUl9yTXp1RDZhTDd1UUNOazdjRXQ0dTVpSHpGOGpqMUtOeUhMMmhEendxMzBLbEZaaXh3?oc=5",
+      "published": "Fri, 01 Jan 2027 17:42:13 GMT",
+      "source": "Nature"
     },
     {
       "category": "World",
       "region": "World",
-      "title": "Ukraine and Russia claiming New Year truce has been broken - The Weekly Times",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNb2JNZFBRbkZxd3hLVW10cnZkLUJXaVBZcGc4OGhNczVxWVU4ZTNkU1k0SkJiUDYwYV83V2NZT0ZBdWtDWlI0UUstMXFfSl9YaVZGRVp6VDhyNlAyWV96MXFfeTg1TlpvSjRickFDM3JleWJ3WUgyQUhacHh1cFFhSFZzSmV4d0ZDWE1SbXZNeW5pMkgzUnEweS1qd18waDZDa0NHeWZpRFVVSzJNSkg1RDRwMlZHOGk5RWdaQWhwOE1aS2pockhTakUycTJieUJqZkxlOXBRUnlmQQ?oc=5",
-      "published": "Fri, 01 Jan 2027 20:36:53 GMT",
+      "title": "US-Israel strikes on Iran: What we know so far - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYUdWY2o5UFdWODlpb0VzMG9UcE83LWQxYWhPYTY1bnltWkQ5NHZLMWZjOXZ0WHVjOGtnYkRGRFV1V0EtVmFYSkJyMGpOT3lBQ3kyWktEQlJEVlZXcE45MFZ0bWI5V3Z4WFpjOU9CcXpyanBtWkg3OVVXOTI1dGE4cVpQd0xUN2pEdDZ4WDVxOGNrZmfSAaYBQVVfeXFMUEFFRnk3Q1psOER3TjlKOVE4WjBmN2JQLXpBcmJHOHhQbkdLX2hUc3dOQS1PRFZDc2RiTjV6VU40dGxEeDRnRVJVTmJ5Sm9ybWdWTVQzNC1tdmp4RnNPVkVBYVowM0pYcTJHNmxNaDNGVjFUeWc1WFVRNVBKeWh6WlNOWUd0dXliYXBFQUdJZUJQNnJUYmFNOGlNeVhUTmd5RURNM3hsZw?oc=5",
+      "published": "Sat, 02 Jan 2027 01:30:21 GMT",
+      "source": "Gulf News"
+    },
+    {
+      "category": "Business",
+      "region": "World",
+      "title": "Air Travel Demand is expected to Grow in 2027 as Fares Rise - Global Trade Magazine",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQk40elJJYzVGSHl3WFpiQnM2T0pOZVZYOU9zY2FMZXQ3TGJIc21DYWJzMnNaN1NYYmxlMG1BVmYtYjh4LVV5aTk1Nmk4MFlEX3NWTkZ3WDlybjRBU0dRaHkyVEJTTEFEd0pkVzNveXBObGlIYzFTS0Y1LWlSd2ltUGc4cFBSUW13Q29uZ05UZ2ZWbjFxd2c?oc=5",
+      "published": "Sat, 02 Jan 2027 09:22:15 GMT",
+      "source": "Global Trade Magazine"
+    },
+    {
+      "category": "World",
+      "region": "World",
+      "title": "Trump declassifies Iran documents to ‘justify’ latest strikes on Iran - The Weekly Times",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUVlOc3N0eXUtOEpPNnZ2Q0xSUmU1dVJlenJxcUI0Snk5eUF3OEU3SFpnaTRlUFFjVURmLVBiSURyQm44ZGF1WW1XZkZMN0tSaGgtSmlZdTU0Zlo2clhyNFh6U0NvUFVpbGQ5Q1p2Q1BIa1RCZmplSWk1aWViNzBhenpTWXhVZ0ZfYUFOTHdQZzd5Y1B6TTg0cUNuSS1uUUZ5LVNEVmZRUUlHbjhlRzg5ZjViajBXVktBazNFbWVFSHhlbTkyQUNvRDFuYk82blJFazgxVDl2TkdZaE1LYXZETVVqWFVjZw?oc=5",
+      "published": "Sat, 02 Jan 2027 01:17:48 GMT",
       "source": "The Weekly Times"
     },
     {
-      "category": "Science",
-      "region": "India",
-      "title": "India's space start-ups struggle to lift off commercially despite sector boom and global ambitions - DW.com",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQVBEMno4YjJTNDRzRk5ILXhRc3JDQXpaSnA5ekhQOWhYU3FNYTNLNUR0MWJQQ29MaXlBUFZHSGVDTG5HUU5rZks0ZDlSd2xFUFc4Y254am1oeFU3dzdyb1VhaDJYeGtLcS1kUUljbE9manRMaFJRLWkzeXNON3ZGeXJVcWpGaGV2NFMzS1ozb1pEWkHSAZMBQVVfeXFMTm5wbkdBRUZjYVE5aG9oUG1TdlZRNGk1a1k5cW1EZi1BNkpUUUZUWEJEcEFsQlA5UW1YS1ExSFRMdWYzbzZwOEdVazlhcGFWcnhubnVjR2l2TkwxWFR6UUI0NThGXzAxZDNVa3BDRjRVNkE1ZUxka0pDWDVEY3VqRTVUdk5mRGVSdlZlT0JOZERnZTdB?oc=5",
-      "published": "Fri, 01 Jan 2027 14:49:17 GMT",
-      "source": "DW.com"
-    },
-    {
-      "category": "Politics",
+      "category": "Business",
       "region": "World",
-      "title": "Government accuses Houthis of shelling mosque in Yemen’s Taiz - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQS1JbXMydnhBWHhNSnM1a3l1X0FKRzg1X2lJRWRzVmdQeFl6NTFDVFJyRHJTQzB2Mmt1LU8xRUI2aVJxcjJIdmdNZVRPRzJGWkVNSktEblhqc2dnN0RwMi1uRXNEM3k3enc4N0VoR280SV9DMlZLa1FyU1VlTDZEYU1VMDVzOWtib01OM25FSXVOa0R5Z3l2OXFlemt2SGJPYWfSAacBQVVfeXFMTjFfaWZKRUJ2XzJweUM4TVlBQ29hRW5uLThVYTZvRVgzU2ROUS10R21XSE5TLVdWOGN4QjNVQTdZV2RCN2xGcV9qMlBwcC1kc2RXcTdMa2RqVnJYSlI3dVZnTWJvQmpaMlN6eTQ2VUN5ZXQ1amM4Y3lDbUxEMHlMS0dJZ19VdUU3QVpRLUpsQ1BIU1RsY0Zwc29JM3dEanBsc2hodFhzTzg?oc=5",
-      "published": "Fri, 01 Jan 2027 18:20:55 GMT",
-      "source": "Al Jazeera"
-    },
-    {
-      "category": "Politics",
-      "region": "Pakistan",
-      "title": "Britain enacts groundbreaking law to create a smoke-free generation - PBS",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZk50M2ZnMmtoeDBhRWF4SGhYanRSV0NUS2xLdUtJWHgzMGU5eERfUlQ3UGlNTmR2Rk1tQ3J4Rk80SDhYRnhtc0M1TmhUaWFUeXhna3RwUHpZdXladWtQclBORTZCRVdrT3MtMWZQemQwR2FibnpLeUMtOXZoMTBzTC15REVRUW1HTmNFMm9XRlI2Snh5UkxyWmZ5bi12Q01kWGIxNQ?oc=5",
-      "published": "Fri, 01 Jan 2027 21:42:50 GMT",
-      "source": "PBS"
-    },
-    {
-      "category": "Politics",
-      "region": "World",
-      "title": "Nuclear plant could be built in south Wales without UK government signoff - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcDlOUmd3aFl2MlVFek9LdndkTHNDQnI3ZWRWdTFnV2pENGVleWFCVEtfY0FoWGM5NnpMU05QUVVNc3ZERzNheWJwdVY4RnA5eWt0cGpWTjU5U01wMWRjUUJ6MVBxaE5zWGR6alRaRXlTcG0weWJlaHBKczFCU1pXbjd4NTdMMm9zWDJZWURmRWhOZG42OVNpWXhoVGFSQk9sX2hiWWxtYWZ4RWl2RWREREYzS0k2cFZWMnVDY2NKX1k0VTA?oc=5",
-      "published": "Fri, 01 Jan 2027 17:35:00 GMT",
-      "source": "The Guardian"
-    },
-    {
-      "category": "World",
-      "region": "World",
-      "title": "Experts discuss global tensions and uncertainty during Trump's presidency - India Today - India Today",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcGliak1xZ2ZyalJxZm5FWWVrd1dHWVNDTlpYTm10clcxcmN2M0hvYVRFWVhfdmFHa19xRS10OFh2dDJxV1kwMno1SHJxdTlqcFdOM0xwUHhlNzZuaXdLb3FOdUtzVUV4ODI3aHpUUElRTEVqZjZ6NGRTZ0NNNTYwdVpCVklQRkJfNDlzNnBTR1A2UUwtbDRRT2NCZmtRUUJyV2VRSWRGdTJzTTBiTmxZckVOYUhiYnhRRVlHamJDV3p3UE1QNEw2bFNUY3RhempvQ2FV0gHYAUFVX3lxTE5hVjU1UERvYVlYYVh3R2JheUpaYlQyUzk2bmEwNnFqaF9icUlBZVVGR2FkN3NuSEdUYk9wOEJKOGJjNDBTWG1KWFlvRjQyc0YwZ3A4WmExZk9DS3hPVE0xdE1kQWlHNl8zUzcydmpMYkZhVWlfT29vTGFaWmFvNXE4SzUyS0REWkh6cmZyNHllRWh4dVM3bm9mcm4wNFJ2MHZ2bF94bk5kZjRtYXp2NVBWdnVWWHpIMWhwdmZhMk9PY3BKZHlESS1SRFQ2UXgtMTNYS1NLUGJacw?oc=5",
-      "published": "Fri, 01 Jan 2027 17:52:01 GMT",
-      "source": "India Today"
-    },
-    {
-      "category": "Science",
-      "region": "World",
-      "title": "Space 2027 – These are the biggest, most important missions you need to follow this year - BBC Sky at Night Magazine",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9hY01saEpwUlk3emtjV0tXZlFkT1NKdUtNM1ZEUnE3bnJFbGJ6UUtTOWZHNVJIcHRYQ08tNFdwZ2VlTTRrM29IbXRsbElsckNhdXJEUm1JR2NkRFFkOGdYMThSOVJSQnZESHRF?oc=5",
-      "published": "Fri, 01 Jan 2027 08:16:00 GMT",
-      "source": "BBC Sky at Night Magazine"
-    },
-    {
-      "category": "World",
-      "region": "World",
-      "title": "Donald trump's potential global disruptions in 2027: geopolitical tensions and unpredictable influence - India Today - India Today",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUkp1c2JNd3did2JCazNyV0RMWTd0dTRwY3R6aFNJRE9ZbUNmWnVNWGQtUU1zVVduQU5ORWhrcjhld1RPamV4RjVJQnNTMVlLbjBQQVI3c3RYU1pnWEkyQUZ5aER0U3ktSmRVemt6bEM1Vk5LUml0SjNsSDRZNHJPNlprRUp1ZTRYQkYyMk40TmhQYjJUQ2k3djExS3dvYVBvQVRCVkN2V2VpYm5PQ0dWZUlwZEHSAboBQVVfeXFMTy1MNTJOeFVFMWdKR3U4bDFhQXZqMDB0czY2NGdnQkROVTFNeFJaYXp5bEJZUE5oajVVTktmanV5SElJSGRhYnF4eDhLams3M2RqNFNaZUJYTXBtUVlBNy1QT3JKbUZGbFU1Q3ZybHFDdnhtRko1X0xHa3ZLZXBUSHVDUUxXdE5vbU9FR1NZTENaMkk5UGJpRWdUUnlGdTdRZldSSXp5bWphTG5kcUlybHpHWTFpa0JLYTBB?oc=5",
-      "published": "Fri, 01 Jan 2027 16:50:22 GMT",
-      "source": "India Today"
-    },
-    {
-      "category": "World",
-      "region": "World",
-      "title": "Pacific islands and Sydney lead global celebrations as 2027 begins - Goa Chronicle",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbGwtcmFOU1RfbHNSV18weGM5Njlud0dMVmNlcDd0dENWQlp2ZjBNa1NqZGRRSlJGdzBOSzFCbkxvakhQdXJhVlF3VGpCNUt5Y2xhTENiSzJtX3doYU1SaExySVh4a3ZmMGdsWnhHN1ZOWmJkU1ZJVUhtNlhtS25OZjdLWC15elAyZUFVbGJQeVF5ZDFkaDlv?oc=5",
-      "published": "Fri, 01 Jan 2027 16:48:55 GMT",
-      "source": "Goa Chronicle"
-    },
-    {
-      "category": "Politics",
-      "region": "World",
-      "title": "Britain becomes first in Europe to enforce generational tobacco sales ban - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSmt3ODRoUnVUUzJDVDY3SDNMa1daZWUwcEJHb292RS0tcnctU3JpNGZNLThsbWhLcGNYaW92dmM5a2RmLTJBNWtRMTFBUW51Z0piMlg5eUxRSEszZGRFclZZN05GRHlabkpDX3ZQWi05X25BYjhMMFVpQzFmUkhVVlhaTTRnLWNJVS1KdUJNWWlqUVQ2czFJMUdQamdDanZ6MkktUHZMTDA5dWpaWmp2VVM4MEdnSGw4Z3hKdU1UekZQSldKeXJ0WVFVU2c5eVZSZkJ6bDdn?oc=5",
-      "published": "Fri, 01 Jan 2027 15:05:15 GMT",
-      "source": "Reuters"
-    },
-    {
-      "category": "Science",
-      "region": "UK",
-      "title": "The promise of AI in 2027 - Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTzBrRlljMWFTcEhxVXV0eHJWRjJNNWFISEpoVXFlQjItc1M4T2MtdjRhZFFuTk1EcFRSblh4eVo4SlJ3MkkyaHZrMkk0Z2F1SXBMdEdQSnhwRno4QXR2SDJYQ1JEM19CTjRkbUctTGt2MU5PZDhlNzFvSy0yb0kzaWx0U18?oc=5",
-      "published": "Fri, 01 Jan 2027 11:00:09 GMT",
-      "source": "Financial Times"
-    },
-    {
-      "category": "World",
-      "region": "World",
-      "title": "2026 Year in Review: Military confrontations, global summits, market turmoil, AI and climate challenges - Times Kuwait",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNN1MtS1dRQkRsWnlPSmNva2JDeXVOQVB1SGxEbVRac1NqUDFWRDlNZHM1VFVNRExaVE42U05BT0RLaGNreWxSUUlxNVdUemotS3NIaExkNlFIVjA5ZGd4M3l2ckU5WW5TUl82SHhhQ0JPOV8tblYyc2xBMXlrcXg0MWtJWi1jZGdxWExxMG13SFpYTHU5N08zdGFmVjQ5MS01RUF5d2xqYWU?oc=5",
-      "published": "Fri, 01 Jan 2027 15:55:34 GMT",
-      "source": "Times Kuwait"
-    },
-    {
-      "category": "World",
-      "region": "World",
-      "title": "Trump has attacked Cuba – what does this mean for the US and its neighbour? - NRI Affairs",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNX09kdE5BbFNEWTVEUnV4dDFGdFB5TjFuWlZ6V0RLSEVpMHRPSG9zbktGandiNzdheC1wVlZMSUlEaUJlc0hDWTdMVFpnNS1TWndyTGJYLUlYTWdNS0pQLUdNLUZjbjJUbjU1cnZ5NERRZmEtWjZCcGprd0c2OWFkZUZndXhablJDYTRDX2Y3NnYtZTQ2bDdEcXZRY25qdEkzclE?oc=5",
-      "published": "Fri, 01 Jan 2027 15:19:33 GMT",
-      "source": "NRI Affairs"
-    },
-    {
-      "category": "Health",
-      "region": "World",
-      "title": "The U.K. Is Leading the Way Toward a Post-Cigarette Future - Jezebel",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeGVmRWYtOFBVZ1NEdU9qelhURldmc3FKLTh5VUN1NXlDb1RDV0VZcHJvT054dGowTnZpZXV5dURkcWtnM1YzWlAxUm9tV3VaaUlpNG5wbW5yN2xuWFJpS1QxYjZqdE55Vmx0STh4R0JBb1doemQ0OU9lUU1DVFJEcFJja25jX0FhYmltRGd1VVJlc19pQlI1QWxUTTg2UnRwcHhESERhRUNQeXJ0XzdjYndVVGZHV28?oc=5",
-      "published": "Fri, 01 Jan 2027 22:50:01 GMT",
-      "source": "Jezebel"
+      "title": "Decade of Sustainable Transport: UN charts course for global industry transformation - TV BRICS",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZVNUZ2MxbTJvOFB5dmZKVTlUbmFiMW5DOWFFQ3c1U044UE5fUUVSN2pjS1RMZWRwYm9nZE9UV3VHSWJVU3JRcUU2RkxGVU9oU2hfRTR6WjFHQnNuUEM4a3ZnZ2tlLUVDSUg2amRrOVQzNmgxVS1rNEpIQWFNWlNPUDdLTktVV2hVbnYtTkVHdFVKb0lUNEdIY3VTekRDNURmOHlLVkQ1aVhJTGdkRmtXek9rTQ?oc=5",
+      "published": "Sat, 02 Jan 2027 09:17:42 GMT",
+      "source": "TV BRICS"
     },
     {
       "category": "Business",
       "region": "World",
-      "title": "Big economies set to withstand AI jobs disruption in 2027, FT poll finds - Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVjV5U1NMME9NZmZUd0UtLWRLV3JCVHB0WFVhRGtpZWY4THhTSHJVaUd3QWZBMGhZU1NsdGVVZ29kSTczck5KczJWRklMMEdWMmhFdDhQUEV6LUZlNy01TEpZODRrVkg3MGhQY1p4bV9mZXlxVExqbjhGZXlIVEpJMEpYRnY?oc=5",
-      "published": "Fri, 01 Jan 2027 05:01:04 GMT",
-      "source": "Financial Times"
+      "title": "Renewed Attacks on Iran Push Oil Prices Toward $100 a Barrel - www.businesstimes-bd.com",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9uYlJQczZhOG13WDhJRVYyejhISGJXdTVTTGZRYmwzM3pTazRSZXYtZWV1X2pfOUt2M2N4TzZsTms2UlNZQ2V3N0NzVjBqeVF1WUVDc1ZfZTRyLWViUXN3V2hrOEpoT1VYVTJNVU0xWQ?oc=5",
+      "published": "Sat, 02 Jan 2027 09:16:51 GMT",
+      "source": "www.businesstimes-bd.com"
     },
     {
       "category": "Business",
       "region": "World",
-      "title": "The world in business for 2027 - Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOck5fRkR2c0YwZkpDMWNyTHdWc0Fra3RfNllUbFdnSmdVN0tLVWJkeFRwenVhdmZsMGZNX2U1NGlHTjF0bVBSd0hCUEpRQ1R2aXBLamFCLTktdjhVV0V5UG11RC1kRndId21pQjYwampxLVU4UG9lNUp4T2pQbmhod1k0c0Q?oc=5",
-      "published": "Fri, 01 Jan 2027 05:00:09 GMT",
-      "source": "Financial Times"
-    },
-    {
-      "category": "Business",
-      "region": "World",
-      "title": "Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027 - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMG5QRTcwRTZJVEZwZkRkcmJHWWVzWHRVS1VLRUhtR1FjYTJ4S0g5cjU5SU4xRXJib3BzSXg2YWJpWGV6QkhkTXdXVUdpZG9pR2ZyUWxaX1R0MDNBSm1mNzVmSXpiWXA2dWprYjczbkh2cHp2SnJrS3hXdlBFaGl1TW1Kdm5feE5UNE5PajJsT1VCRzFzYVA3d1d4YjlYeFRKNVFsTTY2dlVzZXN5a2o1YnQwNnJUakdnRndEQ2N0d0hDUQ?oc=5",
-      "published": "Fri, 01 Jan 2027 05:00:00 GMT",
-      "source": "The Guardian"
-    },
-    {
-      "category": "World",
-      "region": "World",
-      "title": "Can Women Change the Way the World Conducts Diplomacy? - Goa Chronicle",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVXB3WFdKVlJ1QUxyUjVUR1J0RWZRNkcweTc5dnpfdkdjSGtvZU9fNER2SU9mcUgzZjB0RFVoOHRSeF9ZSmxELXF3U2ttQWRqQWF5RV9mWi04TXdtTUVyRGhWcFlDMnQ2aVAwcTdVaWc1R0JqbkZpRnRDa1c4anRTeWNva3g3dw?oc=5",
-      "published": "Fri, 01 Jan 2027 13:46:32 GMT",
-      "source": "Goa Chronicle"
-    },
-    {
-      "category": "World",
-      "region": "World",
-      "title": "Beyond Trending | Understanding faith-based diplomacy through Al-Issa’s India visit - The Indian Express",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQaHNYSF9ybXY2WTZkRlZOQ2pBNmRyQWRQSWRoc0N3REtIcVRpZGVlVkJOSms4V3B2cUtRRGpxZnFmMWp5RGNqclB3UUxfREZ1LWo3ZzA4MWQ2aGprUmpLbzJaYkc4bFZfaWNCdl9SeEVMb2kxcU92QmZEejllRVV3LWthNjZDUjJoU0hvWmFWT2ZhRnhZMjVJTHFMUU8tZFNMM2xvX2R0NTlXemRXZXhXZ1k2UXRIQWtkZk5ZSGFhT2VpQzgwZUNROGFRNNIB0gFBVV95cUxPa3pfdE5ldVFSem5teG1VMGJNVVZScE5YcG55RWdmTjI3MDNkUmZQTm9hbDZnamZZMHc3Rm1vb0pTSHZVX1FCcERLdEVCSk5ZUFltLWVDMVVrOTN6eGZiQVE2MVB4RlBmcE9qR2ZCUTNLQVh2aEU5NzZha0dCQTh5TTdBTnBjSy1sQUUxU2piazY4Y0VmZjU0VEV5TG82Q0tPc3F5M1BWN0ZQY3p1NVNJV0QyNU8wZDBMTGxJZi1xRjhic2VldGlPa01ENTRlOU8yN1E?oc=5",
-      "published": "Fri, 01 Jan 2027 13:43:26 GMT",
-      "source": "The Indian Express"
-    },
-    {
-      "category": "World",
-      "region": "World",
-      "title": "Iran hosts sea-oriented economy conference in Bandar Abbas, eyes maritime diplomacy - Tehran Times",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPR0VMZmN0eUQ3ZHkzWTV0WGRrb1lGZVdxRk5NRW5HQ0tpLUw0LXBOSkhnellVamY1cnhydkxiNXgzQ0p5YTdOWkNqT0RHdHZtT2lGb1NmNzJCazdBZngwU0R3cXpid3ZWMF9YbW5Cbm1JSVF4SWc3X0lZdGVTTXhpaWVucVBpSUpRRm1CZ1RfUUpyaUlkZnp1LWtHTE81WHBrVlBhZEln?oc=5",
-      "published": "Fri, 01 Jan 2027 13:34:49 GMT",
-      "source": "Tehran Times"
+      "title": "News by CNBC TV18 on TradingView, 2027-01-02 — cnbctv:49ec418bb094b:0 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QbTNRZEhJMUxNWjUwaGhUcVVkeUtGbUdDVjBFVzJsTnBwNENaQmFJcThpaGFTQXlYdDdFUk9ORC13ZjVKOWVmdGFsNWthVm02LXhFVlRHdnh0TmhRWXVfTTk3eWhFM1U?oc=5",
+      "published": "Sat, 02 Jan 2027 09:13:57 GMT",
+      "source": "TradingView"
     }
   ],
   "selected": {
-    "category": "Health",
+    "category": "Business",
     "region": "World",
-    "title": "Immigration Enforcement and Health Care Entities - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbXJ5MUhIYWdpSGRoTmtabEtnc3RoWnNROGU1TzVuc3EwSk9zaERvUXhIdDNzYXVWeDNHdC1WVjFnOG5DSE56djFqbHVCQVJ0NnByMXdjUDdIZTFpYjF6T0ZWNEVjUm5sSHphTFRxMkZsZG0zcjJjUmlFUC0xVVhReGN0SEVadmpRSlJzR0NIbm40YnAwd1BKdDlmVUlPZHRjbmhFWGp3Tkkxb2Iwb3d2MUpuaHB6a3Boc1dKMA?oc=5",
-    "published": "Fri, 01 Jan 2027 11:56:59 GMT",
+    "title": "US, Israel strike Iran in major escalation of 10-month-old war - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
+    "published": "Sat, 02 Jan 2027 09:44:02 GMT",
     "source": "Reuters"
   }
 }
