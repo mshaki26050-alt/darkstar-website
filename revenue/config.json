@@ -4,9 +4,21 @@
     "account_site_approval": "approved",
     "site_id": "6335164",
     "active_ad_units": [
-      {"format": "Native Banner", "id": "33244870", "status": "active"},
-      {"format": "Social Bar", "id": "33244899", "status": "active"},
-      {"format": "Banner 320x50", "id": "33244900", "status": "active"}
+      {
+        "format": "Native Banner",
+        "id": "33244870",
+        "status": "active"
+      },
+      {
+        "format": "Social Bar",
+        "id": "33244899",
+        "status": "active"
+      },
+      {
+        "format": "Banner 320x50",
+        "id": "33244900",
+        "status": "active"
+      }
     ],
     "account_id_configured": false,
     "ad_unit_code_configured": true,
@@ -17,7 +29,11 @@
     "reporting_integration_configured": false
   },
   "social_publishing": {
-    "account_status": "not_connected",
+    "account_status": "partially_connected",
+    "automation_provider": "Metricool",
+    "connected_platforms": [
+      "facebook"
+    ],
     "auto_publish": false
   },
   "analytics": {
