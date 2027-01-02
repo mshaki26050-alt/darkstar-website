@@ -1,0 +1,25 @@
+{
+  "generated_at": "2027-01-02T11:42:43.646774+00:00",
+  "provider": "Adsterra",
+  "domain_id": "6335164",
+  "period": {
+    "start": "2026-12-03",
+    "end": "2027-01-01"
+  },
+  "source": "official Adsterra Publisher API",
+  "data": {
+    "items": [
+      {
+        "date": "2027-01-01",
+        "impression": 5,
+        "clicks": 0,
+        "ctr": 0,
+        "cpm": 0.007,
+        "revenue": 0
+      }
+    ],
+    "itemCount": 1,
+    "dbLastUpdateTime": "2027-01-02 11:42:38",
+    "dbDateTime": "2027-01-02 11:42:43"
+  }
+}
