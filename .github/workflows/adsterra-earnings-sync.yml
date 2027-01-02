@@ -1,0 +1,27 @@
+name: DARKSTAR Adsterra Earnings Sync
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 2 * * *"
+permissions:
+  contents: write
+jobs:
+  sync-adsterra:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Import official Adsterra publisher statistics
+        env:
+          ADSTERRA_API_TOKEN: ${{ secrets.ADSTERRA_API_TOKEN }}
+          ADSTERRA_DOMAIN_ID: "6335164"
+        run: python revenue-engine/sync_adsterra.py
+      - name: Publish verified provider report
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add revenue/adsterra-stats.json
+          git diff --cached --quiet || git commit -m "Sync official Adsterra earnings report"
+          git push
