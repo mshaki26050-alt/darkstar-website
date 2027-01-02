@@ -336,32 +336,7 @@ async function loadAdsterraDashboard(){
   const sum=key=>items.reduce((total,item)=>total+(Number(item?.[key])||0),0);
   const impressions=sum('impression'),clicks=sum('clicks'),revenue=sum('revenue');
   const ctr=impressions>0?(clicks/impressions*100):0;
-  automationEl('adsterraRevenue').textContent='
- const status=automationEl('trafficPackStatus');
- try{
-  const response=await fetch('/traffic/daily-pack.json?ts='+Date.now(),{cache:'no-store'});
-  if(!response.ok)throw new Error('Campaign pack not published yet');
-  const data=await response.json();
-  const globalPosts=data?.campaigns?.global_news?.article_posts||[];
-  automationEl('trafficGlobalCount').textContent=String(globalPosts.length);
-  automationEl('trafficUsTopic').textContent=data?.campaigns?.us_business?.daily_topic||'—';
-  automationEl('trafficPackTime').textContent='Content generated: '+newsDate(data.generated_at)+' · '+(data.status==='content_ready_not_auto_published'?'Ready for review; not auto-posted':'Status: '+(data.status||'unknown'));
-  status.textContent='● CONTENT READY';
- }catch(error){
-  status.textContent='WAITING FOR FIRST RUN';
-  automationEl('trafficPackTime').textContent=error.message+'. Use the Run Traffic Engine link after deployment.';
- }
-}
-loadTrafficCampaigns();
-loadAdsterraDashboard();
-setInterval(()=>{if(!document.hidden)loadAdsterraDashboard();},5*60*1000);
-newsEl('newsRefresh')?.addEventListener('click',loadNewsDashboard);
-// Keep the admin dashboard synchronized without manual refresh.
-loadNewsDashboard();
-setInterval(()=>{if(!document.hidden)loadNewsDashboard();},5*60*1000);
-document.addEventListener('visibilitychange',()=>{if(!document.hidden)loadNewsDashboard();});
-</script>
-</body></html>+revenue.toFixed(4);
+  automationEl('adsterraRevenue').textContent='$'+revenue.toFixed(4);
   automationEl('adsterraImpressions').textContent=impressions.toLocaleString();
   automationEl('adsterraClicks').textContent=clicks.toLocaleString();
   automationEl('adsterraCtr').textContent=ctr.toFixed(2)+'%';
@@ -371,53 +346,7 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden)loadNewsDa
   automationEl('adsterraRows').innerHTML=items.slice().reverse().slice(0,14).map(item=>{
    const n=Number(item.impression)||0,k=Number(item.clicks)||0;
    const rate=n>0?(k/n*100):0;
-   return '<tr><td>'+automationEsc(item.date||'—')+'</td><td>'+n.toLocaleString()+'</td><td>'+k.toLocaleString()+'</td><td>'+rate.toFixed(2)+'%</td><td>
- const status=automationEl('trafficPackStatus');
- try{
-  const response=await fetch('/traffic/daily-pack.json?ts='+Date.now(),{cache:'no-store'});
-  if(!response.ok)throw new Error('Campaign pack not published yet');
-  const data=await response.json();
-  const globalPosts=data?.campaigns?.global_news?.article_posts||[];
-  automationEl('trafficGlobalCount').textContent=String(globalPosts.length);
-  automationEl('trafficUsTopic').textContent=data?.campaigns?.us_business?.daily_topic||'—';
-  automationEl('trafficPackTime').textContent='Content generated: '+newsDate(data.generated_at)+' · '+(data.status==='content_ready_not_auto_published'?'Ready for review; not auto-posted':'Status: '+(data.status||'unknown'));
-  status.textContent='● CONTENT READY';
- }catch(error){
-  status.textContent='WAITING FOR FIRST RUN';
-  automationEl('trafficPackTime').textContent=error.message+'. Use the Run Traffic Engine link after deployment.';
- }
-}
-loadTrafficCampaigns();
-newsEl('newsRefresh')?.addEventListener('click',loadNewsDashboard);
-// Keep the admin dashboard synchronized without manual refresh.
-loadNewsDashboard();
-setInterval(()=>{if(!document.hidden)loadNewsDashboard();},5*60*1000);
-document.addEventListener('visibilitychange',()=>{if(!document.hidden)loadNewsDashboard();});
-</script>
-</body></html>+(Number(item.cpm)||0).toFixed(4)+'</td><td>
- const status=automationEl('trafficPackStatus');
- try{
-  const response=await fetch('/traffic/daily-pack.json?ts='+Date.now(),{cache:'no-store'});
-  if(!response.ok)throw new Error('Campaign pack not published yet');
-  const data=await response.json();
-  const globalPosts=data?.campaigns?.global_news?.article_posts||[];
-  automationEl('trafficGlobalCount').textContent=String(globalPosts.length);
-  automationEl('trafficUsTopic').textContent=data?.campaigns?.us_business?.daily_topic||'—';
-  automationEl('trafficPackTime').textContent='Content generated: '+newsDate(data.generated_at)+' · '+(data.status==='content_ready_not_auto_published'?'Ready for review; not auto-posted':'Status: '+(data.status||'unknown'));
-  status.textContent='● CONTENT READY';
- }catch(error){
-  status.textContent='WAITING FOR FIRST RUN';
-  automationEl('trafficPackTime').textContent=error.message+'. Use the Run Traffic Engine link after deployment.';
- }
-}
-loadTrafficCampaigns();
-newsEl('newsRefresh')?.addEventListener('click',loadNewsDashboard);
-// Keep the admin dashboard synchronized without manual refresh.
-loadNewsDashboard();
-setInterval(()=>{if(!document.hidden)loadNewsDashboard();},5*60*1000);
-document.addEventListener('visibilitychange',()=>{if(!document.hidden)loadNewsDashboard();});
-</script>
-</body></html>+(Number(item.revenue)||0).toFixed(4)+'</td></tr>';
+   return '<tr><td>'+automationEsc(item.date||'—')+'</td><td>'+n.toLocaleString()+'</td><td>'+k.toLocaleString()+'</td><td>'+rate.toFixed(2)+'%</td><td>'+(Number(item.cpm)||0).toFixed(4)+'</td><td>$'+(Number(item.revenue)||0).toFixed(4)+'</td></tr>';
   }).join('')||'<tr><td colspan="6" class="empty">No daily Adsterra statistics have been reported yet.</td></tr>';
   status.textContent='● API REPORT CONNECTED';
  }catch(error){
